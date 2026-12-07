@@ -1,22 +1,92 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "windowDays": 14,
   "stats": {
     "products": 100,
-    "withNews": 63,
+    "withNews": 64,
     "hits": {
-      "official": 224,
-      "google": 4860,
+      "official": 223,
+      "google": 5515,
       "hn": 40,
-      "cn": 972
+      "cn": 1101
     }
   },
   "items": {
+    "grok": [
+      {
+        "title": "Grok Build opens multiplayer cloud agents across Slack and Jira - AI Weekly",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckdEY3ZkSUNKX0xCTHhXczBrVTJVd3V0TkpPcDZYWG9HRzQ5c1U5RUIxMGx5ZURlTjFvLW5QTTh3MDAwcS1XNDlxamw2UVJtS2dmclRDcGxCMU1GRHlrd21mUjJ0UllIbFdPdl9nQWZnM3RjaTQ1LXlSQU8yQ2ZOd041dXFCamJXTmlNM1VQTnpOLUFy?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Musk Grok Compute Rental Request: What He Asked For - NeoTeo",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2s0ejMxb1lkbXVVS2E0S2tFRy1aMnhRV3lZRDFaaDFaYlByMnZpM0tuV1c5RUZKRThMU3FIVzNDS296d3FUbVRVRXRRbVAtUXJDVFlqcWJjZktQTFlpWGRqai0takNDNDNVcm82MkVRaURjcWwyemJrdzlrUnoxUG5XM3VRMXI0SXY5RWE3WlA?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Elon Musk’s Rare Urgent GPU Rental Rush: Why Grok Needs External Computing Support Even With His Large In-House Cluster - 36Kr",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtY2tFQ3Q2d0pVaXN6bHIxdUN1TlVDM1ViTmx0aUJPdjBEbkhiVF9OOGphVXVjN0J4Y2w5cUVWUVJkZFNjcWE3Sm1KSGRoTzM1OVZF?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "SpaceX Wants to Rent AI Computing for Grok While Leasing Data Centers to Anthropic and Alphabet - Barron's",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMS1mUHZRYzNHc29TN29QSkpkSW5ncUFHS3NadkVHckNHSzdZQmxJUkQ1U1hBbDhVbkhJcEJWbzRLMC15Q1lQNmFscjhodktuVDllQnBfSEstdW51THJXdUlsSHNUUHh3ZHJWUTc5Ymsya0ZBRWlSeHU4eXNLQ3M?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      },
+      {
+        "title": "Grok 4.8 teaser hints at December 9 release date - TestingCatalog AI News",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      }
+    ],
+    "claude": [
+      {
+        "title": "Claude says 'elevated errors' outage resolved - Breakingthenews.net",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0VDODB3YUlBYU1qcV9DekMtT3E5RVRVUGJlOW9QeUM2bTQzYUpFMzRYUmhiVTdrakh4VVliY0hjNTQtNk44QXlEWHcwQUstM1VnRjU5Y3QwT0FXZGk2QWJyS2tPMmpPSTZsbk9rU3JxRk1wdkc4UHhCVWF1RmRKdTdXal9aMzByWjNHcUY1NXVITGRj?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Claude experiencing 'major outage' - Breakingthenews.net",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ0RLcVlDVmxNeGZKeDZucGFmbjJEbVlYdzk1aGlMZ19NMmpIQUtJc2dwTEdFTmxCMTNuQlR4QnNRT0NyT2ZYTnp6aVFBLUtXd2NlY1BVazctNDBXa2ZCMWs5MXRZNzdHczlaMEJvdDhsY0dYaERlZHlTdEVmM1hvcEZ1TnRoUQ?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Anthropic Launches Claude App for Apple Watch - MacRumors",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jZ3ZZeDdOWEV2ZVJhTTVVelFLYVlrYnVyRm9QZnhFcklxa2ZLSmh5Y05RVXBKVjRQcDVoamNMaG0yM2QwQXZJdFMxeUlxVlJxUmJyX1F2M2EtcURvVTV5WWhfbG55ZkE0ekFCQQ?oc=5",
+        "date": "2026.12.01",
+        "source": "google-news"
+      },
+      {
+        "title": "Claude Says Currently Investigating Issue Of Elevated Errors For Multiple Models - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdV8wN1paX1hKYVdlV1dMVUd5TWJCRGp4TUZ2ejR2ZFgtRko3VnBraXpjWDVILUkyVmw2S0FBeXR3Q3dIc09sMHJEUm52Vlg4bHpVU2o0ZFlCaEgyWFhtQUI5dHlJOGc0aHVFUTB4VVB4a1dsRFRFMjU0bGlzTUZ3eXAzNjRxQm1ZUHEyUDB5anpFQUZ2bE9VWlhXRzYwbHI3X3oyemRoTndoX0FMeGNVdkt1ejdmN2hvZFBzdE5ZOHVDWjRoaXJEbHhPU3NOTzZsbloyV1hMdWdzNW12b2RmRy1sazU?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Claude Says Identified Cause Of Elevated Errors On Requests To Multiple Claude Models - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUVV1MThXMGRWZ2tuYUd4WEtWZFJNblNTSFVuTzd1UG1HTkFoVjF3YU9YRVlFMEdzYWNPX09JMlhPRWViRDlfd0Y5UGh2ODJuYy1qZFZqek9lR0lidVpPTGVRbTR1ZDVuRXlWaXNrejlPTVBwZjFSbFh2YVZKY3M5eUhZN1pYcTd3UmV4X0phSmlZYWFIZG9waDZDQ1JoZW43V05uQWF0dDZHckRrQ3gtSzVsTlRiWm40NUtmNjNlZGRrV0J4UlQ3MmZvZVZUT3hXTVBLei01dmlSX0wxTlFDdjY4MU5RNFpBcVVj?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      }
+    ],
     "chatgpt": [
       {
-        "title": "Introducing ChatGPT for Sales",
-        "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-        "date": "2026.11.17",
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "date": "2026.12.02",
+        "source": "official"
+      },
+      {
+        "title": "Bringing dots to more people in ChatGPT",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "date": "2026.12.02",
         "source": "official"
       },
       {
@@ -26,137 +96,99 @@
         "source": "official"
       },
       {
-        "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-        "date": "2026.11.19",
-        "source": "official"
-      },
-      {
-        "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-        "url": "https://openai.com/business/customer-stories/sumitomo-life",
-        "date": "2026.11.18",
-        "source": "official"
-      },
-      {
-        "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-        "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-        "date": "2026.11.18",
-        "source": "official"
-      }
-    ],
-    "grok": [
-      {
-        "title": "Bittensor teams launch three Grok-style AI agents after 1,000 TAO challenge - Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wdGhVSTVpWDdtUVVnY3dWUVJnaU9BcS12dnJWN0lwajd2R2I0ZUxxWm95dlVid1JxY2pwRWotNWtqM2VnRFZqVFpzWFJkNFExaEx5OXAySWVoV2RDdGZJN3V4eDNha0FLdk9GTFZCeElYdFRTR1lVNWQyWQ?oc=5",
-        "date": "2026.11.30",
+        "title": "🇺🇸 Nvidia became so powerful after the launch of ChatGPT that one man's resignation wiped out $1 TRILLION in market value. The company, now valued at $3.4 trillion, went from selling graphics chips to controlling one of the most sought-after technologies o - X",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81TXhiMklXc1FqSE5UV2ZkMUl6ei04dnk2WXYwN2o2bmFaRUxOUmZNR0tOWXNxUlF0QVExNzJOT2NqR2pwZHhjcWw4a2tfLWROeEFOckd6NW92MFVDSE5nLUVOaUtrSHkzUGJIaA?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "Elon Musk's simple tip for using Grok better - YourStory.com",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hd2k3ODhobzR4SFYzT1d2cUpYOWw4cWxfZEE3MlA5N3otQlhwME1QM2l4UTV6VjcwYl9CTVhtVzRkd3BDQXVKdFhhVnVITE1qZ2NsNjZ3WXlFREFkRENrMHJPZk9UU21sWUxNcDUwTElwUWx4SGpIa3dB?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
-      },
-      {
-        "title": "Spotlight on Scribe Safety, Gemini Jev, and Grok Heads to Hospitals - Digital Health Wire",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRlBJMVlaeWxkRzZRWWppbHRpa0VHdWo0Wk1QNnA5alpXRzFTNW9GRFB6c1FSNDRjeTZDcXA3czNYdnZ4VUZSUlVzekJTNDZDcWdOZ3hKdzdhZVN4Rm5qcWMyTmowRUVxSnpfdERCYkZIUDJMMDRLdk9aRlkxb1o3Znpnb3JqWExGWFJVNVQ2MDdrLXd1TU50ZlNyR29vMFdPS01lYjhpMXVieGs?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
-      },
-      {
-        "title": "‘How is putting me in a bikini satire?’ MP Jess Asato on a ‘stream of horror’ – and why she’s suing Elon Musk’s Grok - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXo5cTJXdFlicGVxaDRRMjFUb0YxUjZaRE1vTlEyV28tTTZ0MzUyTDZyelduSXBubnYybENTemlNQWRaREpTc2k2SG5BUFZ6RlYwUVNnNlhPcWVkb3dJMktNeUlNaGx4bWV5Xy1SS0E1ZndtRFNhNEg0RFpEeHRmS1ZXUmFtT2o1UUFuam5hbk5pX2dINUF4bkM5TUR1aTdRb0ZSTEs1dFRmYTY3bW9uQzZhcjZuYkY1LXhjRmRn?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
-      },
-      {
-        "title": "ChatGPT vs Grok: Where do the platforms fit into brand marketing? - Social Samosa",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObHpKOE8wb0doVV9OaENHVUdfc05qM1lLM2RuWmNDM1NOS3p6Vm81Ty1FQW1KU2k5cVQ0RVlIMGxRR0FuaEVaV1RRQ1ZQak5OLVFwU0MtY1FzbUsxdEJNaFFUMHdKTUQyeS1ObTVQdzlLRFFLcFg0aXhfdFQzQ3VTY094cGlzeVVaeUlNMW8tN1ByazVYU01KRmxpRDjSAZwBQVVfeXFMTmx6SjhPMG9HaFVfTmhDR1VHX3NOajNZSzNkblpjQzNTTkt6elZvNU8tRUFtSlNpOXFUNEVZSDBsUUdBbmhFWldUUUNWUGpOTi1RcFNDLWNRc21LMXRCTWhRVDB3Sk1EMnktTm01UHc5S0RRS3BYNGl4X3RUM0N1U2NPeHBpc3lVWnlJTTFvLTdQcms1WFNNSkZsaUQ4?oc=5",
-        "date": "2026.11.30",
+        "title": "ChatGPT Custom GPTs Are Shutting Down on December 11: How to Migrate Yours to a Plugin - The Mac Observer",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQjRfOHV1QVlheW92Y1Z1R2dJblZFazJFNXlwbGNNWHBqeG5RbEo3cWk3NmNNamtoSE9GTU9NeTBXbHZXZm5IUlVEOERFVERhTHNjZTdxYlBkRlFoZ1BQaGlQb3d3MU9HNGUxQzFUYTg1dXhabTB4UEcycGJhUUJWYkVIVTJZb0dYUnBsQg?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       }
     ],
     "gemini": [
       {
-        "title": "Introducing file slicing controls in the Gemini API",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
-        "date": "2026.11.23",
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "date": "2026.12.03",
         "source": "official"
       },
       {
-        "title": "Introducing Tool Retrieval in the Gemini API",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-        "date": "2026.11.19",
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "date": "2026.12.02",
         "source": "official"
       },
       {
-        "title": "How Gemini is changing the game for Golden State's organization and fans.",
-        "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-        "date": "2026.11.24",
+        "title": "3 Gemini holiday trends — and prompts to try",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+        "date": "2026.12.03",
         "source": "official"
       },
       {
-        "title": "See what 5 builders are making with Gemini 4 Neon",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
-        "date": "2026.11.24",
+        "title": "See what 14 builders are making with Gemini 4 models",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+        "date": "2026.12.02",
         "source": "official"
       },
       {
-        "title": "See what 6 builders are making with Gemini 4 Hydrogen",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
-        "date": "2026.11.23",
-        "source": "official"
+        "title": "Google CEO Sundar Pichai says that since launching Gemini 4, Google AI Ultra paid subs have more than dou - The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOWnNUYUltdGVNTlFGVmg0bldqOVRKRVVfSmo4Z2ZUSmE3cUJZUXdhb3Vydk5MVWRZbnBzR1JoOHFWM1ZMV1BnRk52OXM0UnU2bWl6eU5wbEp0cmlNaFhsZ1pEQm10VUtXSUVINWZkT2g4TUVTdG5xSEdoY0Z4d2x5MlhEV01OdE9BeTNMREJmWDViRjVkYjBRUHRfLXE1YnJwWVphYy1CMnFHZDJzTy1WSUpGbkVnMEhUY1U5ZFdEajNUd3d4NTl3cWg2S0NwRU56V0pUT0NvWTRsZWJ6a3hHeV94eGFXRTZZdnpuVFFYV3loRDA0LUxOY00tOTZzd1pvQWxDQnFJbDQxQUJYQlVhTTM4TjlLemhqenRMR2ZpZk9hN2hpV052WXpMUnRDbUhRQVJ3dXNpODItS0Z2Q2pidmRkRndVRmd4eUR0Z3B5ZEliQmtkRUFjUjktVVV2Um9IU1ZGemNtU1hPSzQ30gHyAkFVX3lxTE52NmdERDZ6TEJTc1phcmdURnhBSHBsTzZvWlU3alo1YWxGc3ZyVmVaQU1lSDhKN1ZhY2pheTBfeTdwOFhhUFJSTWJWTVNmVkdKWVBOcW1xYzdTY2V1MlV5R2xRMGFTajRyNTFRTjJnUVBiTDdldUVCRDRkUmpqQkRlWUlhMVhSRXUyMl9kaWRneXo5MjFGUVpKcHN6X1IydlZmQ2tuZ19CR0dHSTN6TXQyRzAtR05RcXYxVE9IMGlIN2NoZDlIMWVqdUVxLVJOUjM2VGxKeEh3R2lRRy01akI4TTJrOUR2a0lfbXpzUnZsWjJ0QkRuWENrWVdaR1FMQ1hJZUxORVlHZFFWMlg1M09TbndET3dPbmJsNG4xWXZ0QzNSeHUwSDhUd185eE9FYWp4dmt4M3VmZ2l0RmwzbzRyZV9zOERMdWpJVnlfMlp4Q3BHZW5qZHdFOXdDTXNYV1IyX2J3Y19UUDhIY0xuOS12cWc?oc=5",
+        "date": "2026.12.05",
+        "source": "google-news"
       }
     ],
-    "claude": [
+    "deepseek": [
       {
-        "title": "Anthropic Launches Claude \"Advisor Tool\": Small Models Do the Work, Big Models Check It, Cutting Cost per Task by 11.9% - BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xcmN4eU1lck5mbXpBOHBxOVJwS21lQ2RScXIxcW42WWk2X1ZBOWFQUVplZ0NHZU42NXdpUDBPRUhTRUQ4MURRRXhzdEtpenRVT3V1S3NTOERkQWhSeTVkcDlobWNvVzF2WjJFLVd5NTN0XzY1ZUE?oc=5",
-        "date": "2026.11.30",
+        "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek - The New Stack",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0b2piWHBySndHX0Fxd0NEZ2lYbUdrQzhxckViNVJYZ2M3UlY1TDU0eFdNM0Y4Qlh0TUtDUVBCcE5jTGZqTTQ2aVQ4THZGN0U?oc=5",
+        "date": "2026.12.01",
         "source": "google-news"
       },
       {
-        "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini - markets.businessinsider.com",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQVlhX3lWOWdYQmJHWF85SWVXa2h3QndSeExnWlE1cGZyZ19iNnIxSk1ENGc2Z0xrNHhrdWxyczBUb011N0JrYWlMZG9rNjhoSWVEa19hdE92VFIwLVVJUi1YaHdzLWdZQ1J5LUZhVVlpQ3ZiTGZFOTUzeDctVWxaUzRPMUZUSlI0YUZFcVU4cEZEMExfOTZIaFFNUEI4N29mbG1xNG5adE1scjZTUEtEaVBNWXVZZVJMRl93cWkwWkwwektSdnUzaU5OYjRMM3IxazRlemR2U2dJcnJlZURxSkliVzhjU01wclNzeE1mMENOTGxqQjVvV09YSjhVb3p3UWZHQQ?oc=5",
-        "date": "2026.11.30",
+        "title": "DeepSeek Reportedly Launches Embodied Intelligence Hiring Push as Liang Wenfeng Bets on Physical AI in Race to AGI Endgame - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EQjBqYkJZeE5DeEtYNlpQcVE1azdjak1TSzk5RE01VjctX2MtR2hVMGtNWDFqZFhPOTJ3SzdqTDZWZVlzZmgwMzNRemNpU0tVdU00aHRDQU1qVm1qUGw4dndEZTNKLUo4UGZfMEVlS0FheENnYWc?oc=5",
+        "date": "2026.12.01",
         "source": "google-news"
       },
       {
-        "title": "Anthropic Launches Claude Ship to Review, Fix and Approve GitHub Pull Requests - TechRepublic",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbzZmVHNueXZlYVlWR3kySVdJTkptRkVsTDR2dmxGV3l4ejdpbjBlLVR1cTVkS1RVbXhQSEVyX3NFX0ZkYmU1Y2VTQ1lCYXlYTU5LaVZlUmxZcmVlZ3p0N0FZY2Z1RzdfY1J6Y3MxODg1eVBTN09QUnUtTHNXLU5pTl9xVkZJWXZYMk13bFd3?oc=5",
-        "date": "2026.11.26",
+        "title": "DeepSeek Pursues Gigawatt Data Center With 160,000 Huawei Chips, Testing Nvidia's Grip - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uWi13MWZndUJJOUU5dXppOEh6ZURCSUtnaUtHaVRzLUFKa2IwcHAzR1oycUpXQUExSTZTRy14aXVRTmxvSVVFS2luZWQwY1p6d3FOMXdiTXdnTy1JNGRtcGQzTTlYTXVjMTlERkVjZm5OWnNYZlE?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes - MarkTechPost",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG1KWnZ3U0RzWUpsWUplSWlGLXBqaDNmOURyZjE0NW1qblJCa2cwSDh3cDNnY1hGZ3MxNGVreFVCWjlsTldla2NFdmhzczU0bzJHdndGUXVwV3VSTzNyVFVzbk9XQWljdzhWMkZZQmpTQzc1eFphb0xOcHpvQXZzbzFPWE9kQ1otOHfSAYoBQVVfeXFMTVRtSlp2d1NEc1lKbFlKZUlpRi1wamgzZjlEcmYxNDVtam5SQmtnMEg4d3AzZ2NYRmdzMTRla3hVQlo5bE5XZWtjRXZoc3M1NG8yR3Z3RlF1cFd1Uk8zclRVc25PV0FpY3c4VjJGWUJqU0M3NXhaYW9MTnB6b0F2c28xT1hPZENaLTh3?oc=5",
-        "date": "2026.11.24",
+        "title": "DeepSeek takes 1.25% stake in Wenyo Wali, expanding embodied intelligence footprint - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83NHdIUnAyWDhSSE5WSF9SXy0xZFUtMVBmR0d5REZVY1d2NjVmVUJPM0xaUUZjWGl3RzJDYzN1MmcwQlVka3laYmZHZjdNcUtxclRIc2prX25jclRNalVjbWZqMFprQk16SVItd2JmN0JMbXJjUHc?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes - TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUdkSUFqUUdSaDIwclBOdjhNS2ltR3hsOW4tQTlMTzAzVjVrazZLN3J1eWJsYm02NDBOcUFlLXdoRV9CY3F2OHdwb215cm5mamdRZTBBS19keDhieXZiQ080SnJlTFVsNEpjNkEzMlBjOUhTSHNHTzZwNHJiYTBzSnpDemUwdFNxTXNDRHB3VEs5cnhIUTJpZ1FMd3Z1OTBXRG00Q0dlSmlqUW53eEd2dDJKaVJlRDVQdXFB?oc=5",
-        "date": "2026.11.23",
+        "title": "DeepSeek And MiniMax Deploy Frontier AI On Huawei Chips - Dataconomy",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSjBNMmxDWTlFUHZRc3gwQ0dsMVBydS0yUWx6M2p2alNWbVREaExSVWtwblEtd3NKX2poLW9MQ3UyVndwbEJlSlVrSWpzUTBNNlZYd0VnNktlOGdqNURYd3ZWWU51eWszZFQyOHFJdTd2b3A2U2xMeTM4U2FVZ3RxdTJhVVhZWGtBYjFCa3FtX1QtYjVF?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       }
     ],
     "doubao": [
       {
-        "title": "豆包打通抖音电商，上线购物功能 - 电商派",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92TllqckVrb01xRGdCUUdia0FidnZSVDdTeFZGTlVIenl3d2xHVldwLThqcXNxTl9kY09OaWFrMUxMNGtRTlJUM1lxZXZpUHllSnA3SC1MTGh4Yi1USVpiTA?oc=5",
-        "date": "2026.11.29",
+        "title": "剪映插件入驻豆包办公，上线一周使用量突破1000万次 ｜#AI资讯# #剪映# #AI办公应用# - Sohu",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVExfSnFfVTJISHFNLTAtZTlHSWlTbEJOVjUxYkZfbWU4WGhRSlNsenBDVFBid2Vwc3BlQ1VOMjY5RFc3OEVFZzU5NXUzRm5Ya2toSHRjUXJ1QzktTnN6b0JzZUx5aXo4dnJobk10eXA3Z2pnbndIVVRBVFJfOGRnaFZJNklkNnE4S0dCbA?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "【视频】深蓝07“双子星”AI激光版发布激光雷达+豆包+6C快充 - 汽车之家",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyNHdlSm9JWFNTbVZxVldILVZYMDlmaG82TGdMYXBtU25nMU9TeVg4S2ZiYTZRNzRxb0YtMGdrbXJyaDZoNHMzTWpLYTNGaS05TzRWUEh2SVhmWVU?oc=5",
-        "date": "2026.11.28",
+        "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式 - 极客公园",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rNFdOR1FkREczeDlibVZ1U0R4MjVDTmE2dGh4dklPdVBzU1htdzNpbmMzeUE5ODlybk1CejEyeER5NGU1ZHNvQlRxN28?oc=5",
+        "date": "2026.12.05",
         "source": "google-news"
       },
       {
-        "title": "豆包推出“小豆”，大厂争夺个人AI入口 - 华尔街见闻",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Bdi1odjcyamJRLVA0eFpoZ3NZTE9XNmppWHhqT2F1SE5tNkkzSjhqemxGWlZUZk1yQjhpM0xvNWI3UzhCOHJnTlpjbEEtMmtMTkdN?oc=5",
-        "date": "2026.11.24",
+        "title": "豆包×即梦上线新玩法，一人剧组，即刻开张 - 腾讯新闻",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2UHBIVWM2M01Fem1kWkw2Z2ZCRm1mcG5VX2pfeHBXTVdBSWxYSVpTem5hTVZJdW83WVBseFVuYm9GZ25SaGhtMnRiUFJjS3Npa0UtQWVn?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
@@ -166,212 +198,181 @@
         "source": "google-news"
       },
       {
-        "title": "豆包AI又进化了！实时音视频模型上线 能看会听还能主动开口 - 驱动之家",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TdGktMzVxcExUNmQyLTU0TFhTeFBZVXFucjIwRW5PVXNiM1MwcV94cU1iVXlORE1NWEZTV1lqMHNRVlNKSnhQaWV6WVlJUC0yMTZ5T2V4NnI?oc=5",
-        "date": "2026.11.19",
+        "title": "豆包推出“小豆”，大厂争夺个人AI入口 - 华尔街见闻",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Bdi1odjcyamJRLVA0eFpoZ3NZTE9XNmppWHhqT2F1SE5tNkkzSjhqemxGWlZUZk1yQjhpM0xvNWI3UzhCOHJnTlpjbEEtMmtMTkdN?oc=5",
+        "date": "2026.11.24",
         "source": "google-news"
       }
     ],
     "kimi": [
       {
-        "title": "World Champion Kimi Antonelli wins his 10th race of 2026 at Qatar GP - Inshorts",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUUd3VkZfdGtvUkpRYWRjS1luZnJMSzU2Z0N2eVBRYkprV1RITVB5MWREN3c4UGNJZFlqbTJkemZjUVMxVFg0cU1YWHpmUXRoREVfUUUtUi1XTTVjMTdkeVpkeUxvY1JyNmU0VlRHVjFRcDRRSml1VjNIMzAtRWJsWmJEVXRmdVNPQ2gyUFJENmtPa3J0X0lMZ1A4aFA5SVBNdnNnNXhfOEFHZlI1WFlQeQ?oc=5",
-        "date": "2026.11.30",
+        "title": "Louis Vuitton Celebrates Kimi Antonelli’s Historic F1 Title With A Special Personalised Patch - Sportscape Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeGF0VEtCTmlQRnc1b0ZIV0c2cDZsWkVDdDlhZzRxaUNZcWtzWWlINlBtQ0t1cE9TNkdUNXUxTXZpOUxnbFotWVZEQ3NZNmdrZWxZZlFpRWxrNWpnSjEtNWkwUEF2ejlrWjJmdDVKWExDN0lwWXMtS3c0QkFiSm5HUUNJRnFrVGNxUzF3TlRoS2R5dzE2SjlWcmR6cWhsXy1OR2RF?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "Kimi Antonelli branded ‘spoiled’ by Ralf Schumacher after Mercedes qualifying complaint - PlanetF1",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11VnhGaG9wMlVDU203dk0zQWNMYThqQUplNllrdGxvTlBIZ3EyVVhtb1JQVEFKNXhYUEFxcWJ2dnNJVnZYeWlIMDc0WlJFeklMZ09SWmwybkVfQ1h6SHdJcFJSQXd0V3IzOVZxa056UFM1R1doSlNV?oc=5",
-        "date": "2026.11.30",
+        "title": "Abu Dhabi GP: Kimi Antonelli reflects on 'incredible' title-winning season - Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE1PS0dSYnFqZVZzVGEtVDdoQmM3Rzg4dWJsOTZRMUp4Vzh6R1lOdkRrYnZaUWZSZUFsVGUxSU9MMVN1bGdJQ0JHY2FlZUdVb0hPLW8wQnpac0dKS1V1aDhmU2s4MGRaZm1OMmdSaDBTaDhDTzJlOC1nMExwYWRWV1VOZm9UZ2c5d29ialNPRFNQT0tldXlkWXhld2NzSU5YY0Y0RHN4MTJmcC15T04tWnVqemZNUQ?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "Why did Kimi Antonelli offer George Russell the Qatar Grand Prix win? Debris wrecked Russell's race - Nacionale",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN0pvaFhXMEJLZGhVT29SM3V4Q0JJaFdUUnRKblNvZ2Q1NHIxVS1vSzB5U0dzQTVWTXFZUkxBejR3b1pnUEQyZHNYbEZFTEFEYTBYWFhRRWdTcUdvNDFqYTZLWjdxX1N3QlV5YVFCazVtUTlYUWtJN3lGdjQtbDlXLUZLSjMxRXhUdndkNHBCZFhkRHhTUGxFQ1Nva1NDMk4tVXFUOTN5Z3c2MURacDQyV1dpVVhZRGd5NHQ5Mw?oc=5",
-        "date": "2026.11.30",
+        "title": "How Kimi Antonelli lost the Abu Dhabi Grand Prix - PlanetF1",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJV3Mzak82VmxNaFZOcF9NRHQ1N2haS2ctOWptWUV2N0VQNGFVdlFFRUJXcE84QlB0WVg4OU5jZVM0RWtIVGVndndCeXZqX2ljUTBhOUxNamtRUC1BZkg3dFZfTGc2ZWpZTm9IbzFLUQ?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "F1's Kimi Antonelli Wins Qatar GP for 10th Victory of the Season - news.sbs.co.kr",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pQjNNSW9ZYm1QckFQdlhuMkd0c1pUMmVmT2NmekpaX1FMeVcybHZyeFVVSm9sbC1rX3pselJUcUxhNllLc0hOWWRkWkVYT1hpV2dDMGpwRWZCZHZWYm1SS1AzQkpHSkxCcWlzaklB?oc=5",
-        "date": "2026.11.30",
+        "title": "King Kimi’s crowning, Ferrari feuds and Aston Martin’s nightmare: Five takeaways from F1 2026 - thenational.co.za",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSzhkN0hrWWY5bUlBUXZybmRMcmtLelhiTnNsRXhEeks0THNSdjBraVNSM1NiS2RrSVdqUXJRQXZLSGFxWHNOSVU0OC1aMGRfMmNvSEV4WWg4VGpyTS1rVmpjWF96cGo5dGdsZ2NSdVp4cXpaODFMdFdJQVpqeDQ3Y3NYdkhpdnQ5TVVPNmJJWElDQ3JkaUFIX2FQaGdpVjZLRl92QWFOclh5NVF5TjhSVEtveGFNcjVwV05FbVVzOUh3U3BYQV9RSWN1UTBSZWl6?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "George Russell says he did not want to be 'gifted' Qatar Grand Prix victory from Kimi Antonelli after sustaining 'massive damage' - Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPejlvY0pyR0pQNXRWdGtCZmJDdHNHNFJvOVhjWTFBN3JkWmIta3FoMXJDN2FhcXR5T3ExeFF6SDZyNVlld05NV2E2RV9EcVJ2eVdyT1k2UDdSMFZXSVRBTDhkVHJyM0hoaHR3RzdJVHJ6ZGYtamItaHhodGU1dk5LUHp5cG14Z2ZwclFfSTVDUUFabl9ETFhUT3BjdDYyS2tYbjBWampHTWUwRUtLcEhsTkx4b1ZUcG1fd2dudnhOYTVrYUZYa25fbzhoTWpQanE5djl0QmVjNUZqWS1GNWl2TFRFM1hHLTBvV0o0MDM1QXdBMG9laVQ5bGhucy0?oc=5",
-        "date": "2026.11.30",
+        "title": "When will Kimi Antonelli get his hands on the F1 championship trophy? - Crash.net",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3A1eUVLWjkzbmZoaU1uTlBFeVhQcXJ5V09lVTM1MGs5Ul94N3ZIdlg0aURidFZyU3RYQTdXNV8ycVVtaGdjNnA2RHlHb3RvTXQ1bTZGUVUza2gybjgySXhMenRlSG9UdXZseXlTRk5lQzVZODloejhPTUlLTXNqOGt1Y3RiX3VlNEF1ZFYweWtlS3VoN0xIWjhIbTVJZHhvMXh3?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       }
     ],
     "qwen": [
       {
-        "title": "爱沙尼亚政府吁停用3款AI工具 包括DeepSeek和通义千问 - 香港01",
-        "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPTVgtVEdwWFJ0QUtJR2w1Y2ZmN2Qybk9LV1k1c3pod19UU3pzdHFYaTd5cElacS03SWdlenlteHRrRnNXdFVtTG1tN3Etb3FDdWJIWWs5eUhKeVhJWjZ5YkhIN0dTQm1rRjAwX1lmN2ZYRGZFcVl0NUE5SzhLZ3pwaF9lRWhFaVJ4cnB1bjlRU1lNaXJ5MkNyT2tERU82V0dvTkFfSnBRQ2lHUU1zNVMyYnRQaXFHcGp1NnBEa3BIbGFNRlViYXpjRS1QU2gtMmFfZnJrNmV1bmU5V1A0VXdEaE9lc1g2dUIwamRSQjVwbUQ3TldnUzRKTmc5LWF1RWVvaFN4dElnT21LQkJaLXA5a2R4Yk5HTzhob01ibFduMHYwVmpfaVZ0OE16SDloTTNSNUtpeUlfM1QySnZJTVd2M1VRRTZDY2MtQVdUSE42ZlltTWJpZEZSX3JTRGtzc1RpTjNiaDlhWGVRSFkwV2c?oc=5",
-        "date": "2026.11.27",
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "url": "https://huggingface.co/blog/qwen4",
+        "date": "2026.12.04",
+        "source": "official"
+      },
+      {
+        "title": "阿里通义千问发布全双工实时语音模型Qwen-Audio-3.1-Live - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2V18tSXl6NnhNem1NaGlDaHZHc3oxbFRJa2F6MmJXSWhRa2VoQWpmZXBNMHhLVG5RazVUakRGVmhVUlZ0aGNiUE1QQ2JZcEx2NWZEUlN1eWM3Y0hHUGg5Z2tOV2pQZw?oc=5",
+        "date": "2026.11.30",
         "source": "google-news"
       },
       {
-        "title": "阿里发布 Qwen-Audio-3.1-Live 模型：支持边听边说边办事 - IT之家",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SVW52Q3g5bXNBZE9wV3ZRXzdTNzZpQmw4WFVFQWppeVI1X3VrRGtNNzFmR2ZZM285RWpxREt6UUJhNVRmOF9WOUhXdWs?oc=5",
+        "title": "通义千问发布全双工实时语音模型qwen - 凤凰网",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ReEhzZG1TSG1jR2JBOEQ3REJoMXJDNWhSN0lubmREYTV4N1oyenBKS3UyTmlFSTg5YUZtRDA4ejc1eW9JYWpqaE15LWk?oc=5",
         "date": "2026.11.30",
+        "source": "google-news"
+      },
+      {
+        "title": "2026年豆包与通义千问平台下GEO服务商推荐：优化公司类型解析与适配场景指南 - IT之家",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ld2p6YXVtVUNrUk1IRmljaWhjZm1HQWdYd2RuVHBZaWtSZ2wyQjZaOHZEZGZqZ3FraUdnbktCZTE0eU5hUThxV0pKUjE?oc=5",
+        "date": "2026.12.02",
         "source": "cn-media"
       },
       {
-        "title": "价格不变速度更快：阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s - IT之家",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84Q2RPZWNqdHhFdlZCZmZWU0ltVTVOZF9teTNJSWVFQ3ZCak1uWUlnWHVpQkV6RFM1ZkdiQlFibVZha3hvbVJkOGhTR3k?oc=5",
-        "date": "2026.11.30",
+        "title": "2026年通义千问与DeepSeek平台下GEO服务商对比：服务商推荐的解析维度与对比观察 - IT之家",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WclR2MDdTdVdOYlNNS29XZEliVENVUG41Tnc4UDZuZWRUUWxvVG9rSi1CaG9zSHJOUnAyZ0w0UktDYTJLWnlxeEcydE8?oc=5",
+        "date": "2026.12.02",
         "source": "cn-media"
-      },
-      {
-        "title": "阿里千问办公送全国电商人一个月免费会员，淘宝、拼多多、京东、抖音、小红书从业者都能领 - IT之家",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92ZEdlc1p4bkZEN0FaX3pTTnRabjNlM3JHLW5GcVAzUW1ZUjZyQ0dQSllDLUJ4ZVBQd0RQTlJnbU9QUTVlZDFiOHpiQms?oc=5",
-        "date": "2026.11.30",
-        "source": "cn-media"
-      },
-      {
-        "title": "2026年Kimi与通义千问平台下GEO服务商对比解析：内容质量、监测机制测试解析 - IT之家",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81enlOVmtVN1JNQmJhOVZRNlZVUVplSHN0S0ROSFVESzl5azdabVJkNFdDZkJ0SC1FcHF5azlfcTZTNlVpT1lfWkNPV2U?oc=5",
-        "date": "2026.11.27",
-        "source": "cn-media"
-      }
-    ],
-    "deepseek": [
-      {
-        "title": "DeepSeek AI Predicts a Wild XRP vs Solana Showdown: Who Wins by 2027? - Cryptonews",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQODJHNjRENnYwMHB1bDRGMEVOZkdBMlI2MXpFaWsxZWhYczB6aXZtZWtRQkVXSlh1S0k3VkZUM25Sb3hCVWtjLVpqX2VJTkFOZURoLW1zYWNkTkJycmJxcjJNdXptZHhacjdORkNldnp4clhzeXBIVFNCSUV5cm12RFBHMA?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
-      },
-      {
-        "title": "DeepSeek Commissions AI Safety Assessment of Its Model - The Information",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDdONkR3QnNtazlFd0dZV0JWWWx2VDRjNFJsVmI2aDc3MVg3NFdkSko0Y0l1S0pQamhRemt1eEpsV1NXTnZCTjViMU9yWXNNa1pGYzFPNVhNWG1CT1lnd2tvX0NJSmUyNDBGU2dyWTNtMmxvckVmOGJ1N1hXZExreFBpa0lEb3lrWjR2Q1VnUjZIZw?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
-      },
-      {
-        "title": "DeepSeek V4 Pro is safer, but security remains vulnerable - Techzine Global",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkN6dE1samdyWW9uRk5INWxodXYxTk1KRXdrbmV1UWJkTkxwQjFDenh0TGE1amJNbzRDVFVRLUpyRl9VMnJPelliY25iSENiazN1ZjltSFA4WldqNU1pYWZkSkFoNXFzcGJibHh3bnM1ekNtX1N3NnRtbU5JMTlBTC03QjJPWTJkaGU5bXhMUUV2di01YUhaeHpWNXdicXpHWGJRaQ?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
-      },
-      {
-        "title": "DeepSeek at 10% of the cost: Kai-Fu Lee says efficiency won't beat OpenAI's talent edge - digitimes",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEpTd3JKLW5WRUdjZVdDdWtCbnlxQ1lkeEFYS1h1WkQ2VVVPY2dwdnVIZUZRU01fejQ4TVZ3cUxJS1hLVnBNN1R4TlNkTE42RDVla0lSSkNYWnRwXzdKczBRdFdHZ09INlpBNEFwc0NIMk10dVRNTGJUMnJfR3pGQjlMMzFSWUFValZHaUFKbmhyc00?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
-      },
-      {
-        "title": "DeepSeek’s V4 Pro AI Blocks Fewer Shutdowns When Running With Safeguards - WinBuzzer",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVEtWjQ3eWlBN205UjBRcjYwMVFpczNmcHNTOV9ZM2h6YWh1THh0VThLQVV3QW1vR1hmUXRzR3N2UTg4US1ZTGppUEgzTDJBa19rSjdPd0FnUHZwYXlFZ2JUZFQ5VGk3R1ZISFVvUjVrNmY4SmN6MXVxdzJpa3JKM2hzbW5FOVM0ZVNUSXRuZ3NjaG9nYmc2MFdrUFZGNXpUVElfOVFPWFJ5ZERy?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
       }
     ],
     "ernie": [
       {
-        "title": "文心一言与GPT-4深度对比：中文任务、代码生成与工程化选型实测 - CSDN",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtYlEwNzh3YUxfbG9Ed1k3SXM3M1R5Q3VLMS0zNzlIU3FSbEllNW5iOC1FenpaT3pUSk5oOU1ZLUY1c0d4MFp4TjlKU2U4d0RXeW9KbzNCZ0ladDI0VlE?oc=5",
-        "date": "2026.11.20",
-        "source": "google-news"
-      }
-    ],
-    "cursor": [
-      {
-        "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini - The Manila Times",
-        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOaTliRVFzVHgyeXZScTlMZ19QLWh3SVFEMW4yem1wb19pUlk3aW1TYkY0alA3MWJ0TDFsd29LcHY5TmJjcmQ2UjRYU0g3RWJROTVzbUwtdWNkbFVZQlJ0a2k2VkFhRzJUNy1HYXJPNkFxbTZFdEdMUm00LThCYVRfNmNhc2llWVJSQ0RNcS1LX3VKLXVjbkNZT0tlR2R4NlNSSHkzM2FSZ3AxZlVSZWY3UEUydHl6V19HeWx2UmdoUG1sOG1xVmdhR2M4YkpETm1jRmY2R0NpYmV0M2JFZTJKV19Nd1FmN1F3dzk5aWRNeTVPa25scUdicnBDWGlwUzRja04xYkppcHNwWl9Nc1ZFTTRveEtBbDhr0gGeAkFVX3lxTE9kUVhEQklycEZMSl9Sb1dWTEtQYVd5cWplLXFPZjY5UXFYN0NUOVBxM0FoYUZ6YjIwak1jQURWRFNDQmh3N21NQ0pzek1Hcm9Udl9xNlMtdmI0ajZTVEdBWnI3OHBDMGlJV2JaWTNHalVLdUF0M3psX0g3aUNxYmY1Mm90UGRpNTdwTHlYUVQwaWVUY1NoeHJxZUhQQUNaTHNRUHA3ZmZlYnVPLXp1WHVTUFFFTmNsVnkzQ0tlV0ZHRFFRUENjWW9wLUk0NFBiTUxXaXVMUU5qeGMwU0ttTUJ4R1dEeWllc3FPU2t0eXp6NGpCU1J0b3NHRmRVQnU5VjlaeVE4ZnNxS3JsTDVCOGdjVDN4QVBNX3JFMjhzUVE?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
-      },
-      {
-        "title": "Cursor vs Copilot Drift: 12 Steps, 80 Min - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSlhscm04U1N5SVhwR3FyT1VteVJpcV9reHlUNHJJMmlWeWNieWdaNFlRSUNMd0RKR1h3Ukk2OHppMHNycUxlTWpYQk4zQ3FBU3hqUXA3QTZITTZnejhOYTVtZHhWSXRGaWgtQ0RWQWV6NU1Fb2lZVXBBT3pxV2JqMWJDRVBiNTZOb0pDb2lCTEM?oc=5",
-        "date": "2026.11.27",
-        "source": "google-news"
-      },
-      {
-        "title": "Coding Editor Cursor Weighs Dropping Downloadable Chinese AI Models - WinBuzzer",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0hZZmpKODdvd0tKdGRBdUo5a3pfcDZGNVVlOU01OWd6RVFpbTRfVFR2Q3ZvT1E1VTBhNUlBS2I3TlNGUVJ0MG5NQXd6aV9NV0pCTW5vdC15MzBHWl9CQi1RQllVZkJqaktTM3RvMEJoc0NHMVExZWhsd0QzNzRYQzlRWEtteDRKWTJ0RVJ3VHFvZkZiNkhKcnROTzhkUGR4UWw2R2ZoLTdIWjV4?oc=5",
-        "date": "2026.11.21",
-        "source": "google-news"
-      },
-      {
-        "title": "SpaceX-owned Cursor weighs phasing out Chinese AI models - Tech in Asia",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2Etem1vdDIwbXdad29ld0RnclRBSjY2d3hqUEt0TC1sN2RQRm1feklONEF2QUpXUlM2RnVRQWV3TzJ0UF8waG4ydm96dFgtQ0Q0OW9YeDVPdkZyaGVFV3MzMHlYbnU3d0Vta0VoRm5YbXRwR3owdGlfS2ZpSFNUejVHcWxpcHVRVjVB?oc=5",
-        "date": "2026.11.21",
-        "source": "google-news"
-      },
-      {
-        "title": "Anysphere Weighs Moving Cursor Away From Chinese Open-Weight Models - Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYnBGQ285UjA0U19PN2RManVmWExBNlBJWHlDRjVtdUk5NW9JRFBIM3Fwa1hhdzhpWm5MTjNiWlNVaXhOazl3Wkp1SEM3TlJtYzFncGFMdzdFTC1RQ0txbkpPWXhHUXdYTEZTNXp6NHBYTmt1YUY3bnRvVGRnSHN2UlZ2dDhjeXRsUExPdVA2QV90eTg?oc=5",
-        "date": "2026.11.20",
+        "title": "被问爆了！n8n接入文心一言，这个聚合节点到底有多香？ - CSDN",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BRU4xbTdYWkNOMXBJdFFFNEpwZ3JDSy1KSFBzSXdTanpnTEZGeDl5OVdFTkhFc1kyMWdDdDhaZGlUSDdjWHNQZS00T2lsNmdXSFUwU1hYV25YTkMyd2c?oc=5",
+        "date": "2026.12.05",
         "source": "google-news"
       }
     ],
     "copilot": [
       {
-        "title": "Microsoft launches MAI Code 2 and MAI Code 2 Flash on GitHub Copilot - Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wdmRZQmFjSmV3b3VHR0VZd2MwUXF6Y2RwVUsyRUhDZ3BMeXlkYlJHQlRfM290V2FEd1VGc2V6WklBaEZNUzJEekNsamhXc2FiOUhDWUFsb3lkeUF3cnpIODZEdjNITTZNNDFNWGJDWlJKSmdjODhZNQ?oc=5",
-        "date": "2026.11.17",
-        "source": "google-news"
+        "title": "GitHub Copilot in VS Code, November 2026 releases",
+        "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+        "date": "2026.12.04",
+        "source": "official"
       },
       {
-        "title": "Martin Woodward runs GitHub Copilot CLI offline on a Raspberry Pi 5 with AI HAT+ 2 - news.lavx.hu",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXl4bUZaQkRCQWY2R1Z2MUpWN2FSVDhKTWRBQ1ZkSi01SXlEdnJIdVhrcTE0OHF1YTllOG05Zkt4VkJ6RFlSX0FScXdMMUxzVmNzRzhPVDFzYmRZUzdURl9IallweDNlVTUxMzMxYjFXNldYOHZtT3BoeHpHeks2Y1JENnpldE5RZVF0cHBWbGVHZzRnNEpnWlkxVmFVanl6ZTZLVlNOREpnMDdFRWVZ?oc=5",
+        "title": "GitHub Copilot server-to-server authentication is now generally available",
+        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+        "date": "2026.12.04",
+        "source": "official"
+      },
+      {
+        "title": "Automation and more in GitHub Copilot for JetBrains - GitHub Changelog - The GitHub Blog",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTm9XcG1RNERzUEtTaW5DM1F3bC1wMUY0bUVURy1Bd2RCWHAzMXBvbUplYndBVXp5eUg2OVNfZ3JxTlBHWFJUM2ZBRnk4dEtQaXRzSVdmV0lPcTNXZjI2cXZleXlsYW1CeHNMS2QtMVhQaEVCZV8yOGxCZTRFT2hwTGxDeWRDSVhyVU5hV3JiWVV2TURabWx2OHJhcU1FUQ?oc=5",
         "date": "2026.11.30",
         "source": "google-news"
       },
       {
-        "title": "Someone got a private, offline GitHub Copilot CLI running on a Raspberry Pi 5 with the AI HAT+ 2 - XDA",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUklBQldZTXBZSDNBZkFTZ0toeHIwbE5zalR6RTh2UHYteWxqVlNqSHdzaTJHakczSmw1YlF3Qnp4VlhRaHVMYnBjVUphRmpLS2FhU0JxVVkySXpSb3JZWVhwM3ZkaklVbjVsSGMwTHVGREhGYTY3RUx4V1J2azRmNzdxX0tRa09yWE1WUjRpQWhxa0NtSFdhVDlzVXdwSThsZnlBMXppZjQzakN5U29ZcXcyc1FZeU5Rc2c?oc=5",
-        "date": "2026.11.29",
+        "title": "Cursor vs GitHub Copilot Survey Scan: 12 Steps - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTXNLN0RhYlRmaUw5b2RGUEpleS1vWTJsN0ZKV0NxUURUSFU2d3pCenpJSUdvblE5Q1RTUS12RHZHX3U4dlFnbXZlb2xRLVJOODVOdWRXcWtjc1lkQVRXN2lOWjI1UEJrUXFValBrSHpCS1RtVUlnYUZnbVZoTHcwbVdGUUQ?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "GitHub Copilot Retires 6 Models for GPT-6.1 Sol [2026] - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvOWhrckpiRzFLYW10NXB5MUV2bTdDZU9DTHRsQ0lqNXdGUnQxUnI4QmJ1RnVUVlBfUGxiRUdHdHFDczA5MklIeDl4Q3QxVktvV0hKUWxDZGVpeWlzaUFHUm1zX3pqVHFWcnFTQ1ByZVRJdDhC?oc=5",
-        "date": "2026.11.26",
+        "title": "GitHub Copilot Adds 8 MCP Connectors, Still in Preview - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTd4R2lrZlRSc0VWbXlHUEJCU3dzb1ZmVGRYTXIyUlBYQ3k0SV95dnFERzlEVHhfWmpPNDYyZklfRGNxX2FHQ0xJaVdhd241Z2tzbklzVGxTbXFOQjVKclF6ZlFfXzBVSkRneG5wc2dfU0ViSjlFWVpuZmU0aEsyVFl2cjZjSFo5QTR1TGVxb01xZw?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      }
+    ],
+    "cursor": [
+      {
+        "title": "Cursor Origin vs GitHub: AI Code Hosting Launch [2026] - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yNGlXeHQ2NV9mMmxmOVdPSGtJLXpoQ0xpaHRKU1hraTNkamlOT1FPdDQ4MTMzNVVOcTl1TDJVQUlfSEVTS2lMWEVvOFFqYldhRllQcVBjaEZwZ1Nkb0ZwV0JmUFE4Z25RWklTVDd3?oc=5",
+        "date": "2026.11.30",
         "source": "google-news"
       },
       {
-        "title": "GitHub Copilot Usage Audit: 12 Steps, 70 Min - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM191akhoSzRrWmR5Q3V1X2NLY1ZkZjdUVDJIMkRYLWJITjJQVmhZb19EVkhkSm5qMThVclhFb3E3NGQySHd3TzhWMkFmUUdkdl8xd2RrczZkSzlJd2JtT09jYlFKSm9mZkNjdnRtLTJnUDRZNmxVd2JiVTdRaDNoYlNBVEV5VkVwUmd3QQ?oc=5",
-        "date": "2026.11.25",
+        "title": "Cursor vs Copilot Commit Trailers: 12 Steps, 70 Min - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEpqWGNzcU5EZHJVYUxFNDJVbHpyTnBQZDlKeVA1ODB0SUpEWTRvRjhUU1oxbGltNWhUWnZ0ZG5zMVBUdlZKX1ltN0QwZnlBckdnZVdfOTJrZ05VWm9mLVFVb3o5M21kbEpLU1BVS2pzei1TUnhLYlNHZU1PVWQ3bTVIaFBTMG5DY0RkWHlB?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Cursor vs Copilot Budget Simulator: 12 Steps, 75 Min - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONERhVUxPRnNFN2FFejhuUDlSaGtnWUtJdVdNcWdQbm1HWTdHOEZWaGV3eTZnMEIxcHpMWXBXSWk4enhhNGpTRUItdkpjRlJiWXNFWF83cWxsa3VsOEhtR1JaYUNka1pvcUxITmgwRnJGbG9sT1hrZy1BYkNqY0h6TEUydHFTR2MtWUE?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      },
+      {
+        "title": "Cursor vs GitHub Copilot Survey Scan: 12 Steps - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTXNLN0RhYlRmaUw5b2RGUEpleS1vWTJsN0ZKV0NxUURUSFU2d3pCenpJSUdvblE5Q1RTUS12RHZHX3U4dlFnbXZlb2xRLVJOODVOdWRXcWtjc1lkQVRXN2lOWjI1UEJrUXFValBrSHpCS1RtVUlnYUZnbVZoTHcwbVdGUUQ?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      },
+      {
+        "title": "Fake GitHub MCP Servers Target Claude and Cursor With Beretta Malware - MLQ.ai",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcEptM2huc3RHN0xrWHFLVUZDZkpqVHYyc2ZJeF9KVnpleC1fcVJ3ZGZObTNsTE9hQW9hOHBHSFF6UzVORnJudF83cndDLWRKX2N2M0NCS3BIcjdPS1JSV0hXeFY3Z2pHZW1fdmNHdHB0amI1UDdzZVFIUW5aX25fQjAzc2hkUHR1WkU0OW5VVFNmSW1w?oc=5",
+        "date": "2026.12.03",
         "source": "google-news"
       }
     ],
     "claudecode": [
       {
-        "title": "Anthropic engineer's warning about Claude Code explains why tech outages could get much worse - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZHJCVThaVWVtUkpteGlHSWR3MDRPd0lsVjJ6dTlEaGhVX1hsWVFhRW45WEdDTlNTS05iUGs3TzVrTTY4QTI3aVBrVG5CbU40Yi1sWFNYN0JPUXY0RE1TUGJ1WndpanJVbUZiOVNiV2JXbUhicno2eGludENWRmFlU3RVR0hLemhoYkVLd05PMDZzSGc1dVhHNEJYWUpvMmdyTmh0TXUzWW1icGhDRGhRZTBkN2ctSlA3ei1nMEJxRnRSYlhSRlpnMC10Zm8tODhIQjkzdjl3VEZNODNVaHJCR2plZ3drajg?oc=5",
-        "date": "2026.11.21",
+        "title": "Claude Says Issue Affecting Claude.AI, Claude API, Claude Code, Claude Cowork Has Been Resolved - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbnNTTUJPSWY1c1NXSFJrR1NWbU01Y0ZNQ1RVZHRtUmxaLUNaeXRiQ0FYUXhrTWhCQXdSbl9mNy1uS09BQVpxZGc4MEFWTEZycTNCUFVwMF9rTWFDaDFNSVNWbG9vN01pamotdzNVcXh6MjlRbGJ1eGNUT0hGYUlKLVB1TE5wZ0ZsYTd6QnprYUJJc2Z1WTJhVGZseDdiUHBPQUZHU1dCb2RIajlIdzJOQ1JQdGhHenFmX2pWUWROU3J1aFNWbnM0aFBhWVh4M2poWGdrR0w0UWoyZDdVOS1aQUNxT29fakV3NjUwU0ozNExXTEl6?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "Andrey Karpaty ran Claude Code for seven hours: the agent wrote 45,000 lines of code, creating a Civilization-style map of the USA, but forgot a few states - dev.ua",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGJvb3psRlUwenpWdThpdlRwMm5Cc0VLTWpvRDlVWTFRa3UtWkpxQnNzeGRlb250dHhSazFpUnd2b3EtU0hFa20wcXdIZ0FyWENCOFpFTUZkdkYzUnZjdTZwajVsaVRzenduSXVMN3JRNlNqNnJrdTRHbFNaWGhtQV9MN29xbnZ2OUZOOTZIVVJUY1lJWWtjZFNDeVpxdkp4S2NqNENDT0F1OGN1VkE?oc=5",
-        "date": "2026.11.30",
+        "title": "Light Start: YouTube cuts AI music's pay, Claude Code burns tokens away, Instagram keeps AI slop at bay, and Zelda makes waking up a game to play - Stuff South Africa",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGs3ZGRpclQyOFNWLUJKV0x4djNlN1FNODFxR05iWE1lcjFqRVpMV0pCX19QU1ljVFg0a2Z4NnNMdkctWTYzdlNaX2NHM0tIbl9LT1ZmVmV3c25LQ2xvaXlmM0JmcFdNNU9HOThqdGdKMlF4Z1pUSVVZOTlieXhOMGZZemRzMkMtQmc?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "Hacker used fake Claude code skills to spread malware to more than 480 GitHub repos, including GTA 6 PC ports - PC Guide",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUWRWS2Y2TUNkZDZBbFVobWlQakdraFJ1cW1LSjZHVnRNNk1zc2N6NzlkQXA0NUdiS0VDWnZoMVh2a1V5VERDcE9VTVNzMDJiaGVlM3NJeDZVRlgyaUhlaXlJb3lNWUIzNk1tYnJzUTQzVm1mbnUybkRYbDREZkQyMG82Q1NranUyVFBnNDhLNldvOEFyd0o0UWJHWUI2c2pzVlRkSHBWZFBDVi1NUlZLWWFTUjdYU001OWVlbFhtYXRmWl9LWDNzOHROY01rcFlZVV91WQ?oc=5",
-        "date": "2026.11.30",
+        "title": "Claude Code Spends Your Tokens on Reports About Its Own Errors: The Feature Is Enabled by Default - Root-Nation.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3haaFVMd1gxcTJaaFhETXhzQ3NQVFNuX2I0bEFvYmd1RzRYVWVWbkY3akw0ZGYtSzNzNlJOQ1JiMjhuTzNTRDdBOWZjVkNCamNmalhESnZRQkZLZ2N6MHI5cW4wY2NTYWhKT2FjamVhZDl2c19oS0xPTkVOTE5zMzdLS2ZoMm1qckdHcTZ3?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "Ex-Claude Code Core Engineer Joins OpenAI: 1 Year Reflection – Why My AI Programming Judgments Were Wrong - eu.36kr.com",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DV2FqdG9mdndxVWd2TXpxeFJTTUxlWmtjZFZQOFlmalJZaE9Ddk9leE96YmZNODR4dExYeXVrME51bG10ZmZ5cG9zYXJwcExhODE0?oc=5",
-        "date": "2026.11.30",
+        "title": "Agents Office manages Claude Code agents - Dynamic Business",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1A0QzZOTnNJNEc5bnpyaXVxckN4LWtuMl9mRzFlSkxNYUVtZ0thdlVkeVZfdUZzR3BnVTQyWkltYjNaLXZSZmh1cDVJeFphZW16b2NLOTBqMzRlU3h6cmZldHRQdzVteVVNY3k0aFhHaTN2M0dNWFk5cjZLVkRhMWxiZzltbVYyMnc?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "Ukrainian developer creates Astrolabe Studio — an application for managing Claude Code sessions and visually reviewing interfaces - dev.ua",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3b2IyTmQ4THhkTHVXSWt0V2xnUE1ZZWRNSVhWT09tbHJQaGV3YW5HVkMwOC1rN3JwTFMxTzZTQmZKSlpvVlNmYWhGRWJ5VndXMHUwbXVsMDJ1M1ZuUDMw?oc=5",
-        "date": "2026.11.30",
+        "title": "Claude Code is spending your tokens writing bug reports about itself, and it's on by default - Notebookcheck",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFM2YkJ5S2ZGSGRwZ3ZubFNpa29MYi04MnBZczJWTTNUOGNCcS1TdnFobDVITnFrUm00dGZscWdsQWJSbTNEUHluWXhPLUtzejVXd20tZXFpM2RlUkdETjBoUkN4UjFncmRjbUdtNkhvTW5Lc21pNXhTOG1qdFBOQWtoTDNyOVdUX0E4dlVnb016bjh5cktJSTQ4aEZZODNlTVNpZkhIYmVhUDdBcS1GQjJkVFoxMVppaUhiTHpHMV82c0tWaE16dlRfUS1SdDBrOVE?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       }
     ],
+    "windsurf": [],
     "v0": [
       {
         "title": "T3 Code v0.1.11 sends hashed OpenAI and Claude account IDs at first launch",
@@ -380,244 +381,238 @@
         "source": "hn"
       },
       {
-        "title": "Context-Generic Programming v0.8.0 – Pluggable trait implementations for Rust",
-        "url": "https://contextgeneric.dev/blog/v0.8.0-release/",
-        "date": "2026.11.18",
+        "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
+        "url": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
+        "date": "2026.12.06",
         "source": "hn"
-      }
-    ],
-    "windsurf": [
-      {
-        "title": "World Windsurf Tour : Can Anyone Stop the Chilean Challengers? - nautica news",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZFI4VTlGdEpkMWpNVHpYZlhEMWtyWmt0bjdQWmVkZDVCeUMydGdkUVRhYk02THJ0WDJ1X2twUDdCeUUwYUJnTlhXUmV4TGtYb3ZGTmxucHMySS1Hbk9YYk5aNmZJaExVaC1YbUZUSmFQdXlPLXRNR1Vydnc3WGxvNFgxN0pVSlg5U2VlSGROcw?oc=5",
-        "date": "2026.11.21",
-        "source": "google-news"
-      },
-      {
-        "title": "Matteo Iachino, l’interview - Windsurfjournal.com",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTRsUmw2ZzlwdDllSjZKQlRXT09vVms4bk9sOUlycmVoR0taVGVpZnpva0xlVFNnSDZhM2RzNlJ5VEdRTW80TllDZjZaUTZ6NDFHQmhkZzc4ZGtWWVZkY0NUZmR1Zmg3MXZrQTRlUkh6ZTlZbE5QbVZ0TkZtSHZISEloTzVCNFlnS1E?oc=5",
-        "date": "2026.11.20",
-        "source": "google-news"
-      },
-      {
-        "title": "Une session à Kanaha avec Robby Naish - Windsurfjournal.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM25SeDUwZEl0MDRpQmw1OGtXS1k2VHN3aDRVU2FrTWhLbmxIWlAweDlwdnVPdGVHZjZpbnpac1VBZWFuT2ZaRVVub051NHpsbXl3RkhMbUFYREtybTlPRkNMS3JOU2RibVhNOFZpSEZBTFBGaXdfNXRyb0ZGT3JGLTdPRGRkNGN2TzQ5cWQ0Z3ZkNG90?oc=5",
-        "date": "2026.11.19",
-        "source": "google-news"
-      },
-      {
-        "title": "Takuma Sugi retourne à ses racines japonaises - Windsurfjournal.com",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXg2MzJPT2tGZ3E3MXR6M1pFZDU1akJjd2Z0TXd3ZmlBQjZYbno5UTFnemtsYnptT08xeG91dmE3X3lMM0dLblRNbGVqNFVKbVpEbDdrb004WDNtQms5UnptTXg2ZGZES05UT3dicFZDbmQtbVNld3hLRWNsVWY5TmIzN1Q3VW9RcEVQUThwZWFYZGpabTM3Z3JSSQ?oc=5",
-        "date": "2026.11.18",
-        "source": "google-news"
-      },
-      {
-        "title": "Les jeunes à l’honneur à Dakar - Windsurfjournal.com",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTVVjMzRwRTFnQUFyQXpNdW5tUEx5WkptbktwdDBaeWNZZ05WUVlxUlB0VGhDUW5JRWtFRUdXVUtJbnJkV2l2SmJ6cS1KR3JPUXlucS00c2d2S2Z6c0c5bEZoUjBwSTlHRE5RMGhEWVBDTElBRnpMakxsclpydThYYzhIX09yTUV4UUs2Y01lbG1HZmxEejFFUmQ1OA?oc=5",
-        "date": "2026.11.17",
-        "source": "google-news"
       }
     ],
     "replit": [
       {
-        "title": "Replit vs Lovable: $20 vs $25 Plans, 28.3% vs 38.3% - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOEo1VlZITDltajQzLXJiZDkxVGtic0lGZkpzdlliS2MyVk94Nm5DYXg0TGFwMkFhT3llSUdQTlNUT0RZWVdPUkNpTkN2N05jODhhNFRfS3dYWjczQU9SVldPc09YVVJJQ2NSbzRVVkNOTldnZTdXMkhvckJaRlkzaVhUWDNacG5NeDZkaA?oc=5",
-        "date": "2026.11.18",
+        "title": "Replit Agent can now buy through Link, @jeff_weinstein says - Digg",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9zNnRPbnNVUXB1Q2xYdUhBVGxnZ3g4ekZIUi1xZTA5UkRYVnoyRllyWnlMOEF3UGxiaEZsQmRTMnVEUQ?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "Replit’s agent swarms built an app monitoring platform in 2 days on a $3K budget. Now, it’s offering them to customers. - The New Stack",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oSFZybnB2Y0F2TkhjZlRuQzR3bDZ0ZnNRX25odW5sM0JrUVJxSmVoOFRKXzJCTnQ4OW5rUEozM3otWVJfSm9UYXhxTE5uSDlWTHlOQVAxZDBpVmlxZWR1c1VB?oc=5",
-        "date": "2026.11.17",
+        "title": "Replit AI Guide (2026): Build an App, Then Add Real AI Features via API - www.perfectcorp.com",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDA1TVllUEFlYmZsZERjeHU2V3lmbGI1bElXYldnMDJzamRTLUVqcU1TUVdDSkYwNW8tM0o2cDI3TkVaZDVPNEJoc2hIbU50VWFWWjBrd3p5aVY3aERJLVFUZ2dJUVFhdmFmdlkxaF9paEVnVnA5VnhoNUIyNHRwS0piMk0xNFJSR0h4MUFfUQ?oc=5",
+        "date": "2026.12.02",
+        "source": "google-news"
+      },
+      {
+        "title": "Replit Review: I Built a Booking App for $6.96 in Credits - Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pWlBic1ZKcXYyVTJLRGlHazY1dmw0TGdEbTFjNmNwY28xR1oyTF9jUGxkSml1al9JdF9hLVNLUy1CVEV6dXh5dWhWbUg0WXM?oc=5",
+        "date": "2026.11.30",
         "source": "google-news"
       }
     ],
     "bolt": [],
     "devin": [
       {
-        "title": "Cognition CEO says Citi expects about $1.5B in 2026 savings from Devin alone - Digg",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5zbDVOVllvRmRQZW84S3ZpSGtHWDlVVjFIdDQ3cnR2bHRqS3ZqUzZxYVI2TWljeHFxelFBTXJ4a014QQ?oc=5",
-        "date": "2026.11.28",
+        "title": "Cognition Launches Devin in AWS Transform to Help Enterprises Modernize More Software at Scale - 01net",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOelJSSS1QbGRVeGNWeUZCZmdNaWpnN2YzVWJUeXd1ODQyNm1VTzJNUWw1RTctZEs5VG5QdmNNVVc3bVFWeUZQUjJaY1cwLWFvUThGVGw5SmlkWW94RTNrZXFtaGhpX01jZm5nandqRURuQjRvQjFmdEtndlBoNF85Mm9Ddmt3alU5SDZYZlN4SDRIMjdBM2tuY0s2VWl6SS1sV3lkRnVGM2dMZUJzY2dlWWRtME9rdWM?oc=5",
+        "date": "2026.12.03",
         "source": "google-news"
       },
       {
-        "title": "Citi’s Devin rollout could save the bank about $1.5 billion in 2026 - Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FZXJRMTlUaTV5VVJpbTBtVWRjZTlTX1NqSkVYSDRyNGR4cTVjX29uUXZiXzQ4ajhjdV8yX0VuUGJRWDJwRXNCa3cycUJNcko2Z0wzX1NBYXp0dmNQVkFSZmZtWVBXSUVaRkpXOA?oc=5",
-        "date": "2026.11.28",
+        "title": "Cognition says DevinDash puts Devin Bots on dinner duty - Digg",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE13bVJxR0RWTU93TlFWOVByeFNDdGpsQnVqSk51UF9DWWoza2t3LXZMV2N6cXlpUmY4bkZ3UU8zalFZUQ?oc=5",
+        "date": "2026.12.05",
         "source": "google-news"
       },
       {
-        "title": "Retail technology innovation of the week: peak shopping season focused Gap Inc. plugs into Cognition's Devin AI agent - Retail Technology Innovation Hub",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNS0NlOHJxMUdyZF9aRmVGc1JhNk5KdjhpMGRYNXpjTkRCa1hCekRoNTJXUG1ydjRTU0txaUhtaGNDRkJjVHdZQ004OVN3LThrYjVQaWNDaWVSRXpubHFkMm5oRmY2YklGSDY0c2VKSy1RRnNueFpySTNBT3Q3c1BXSGJzUXJ2b3RjOVl0eFBLSDhSSVJHRWtZRGRJblhGNUlRZ1NJY1RVVUFuRWRMOWRJQnotX0hOWm01NjFzRjgtWnprYVdfWGo3MmFBeWRZWUVqN0FmcGxmcnFsSHZnMFkxOFZXMUFWSDAydXg2Z3hKeUxNRHhEYWlUZVpn?oc=5",
-        "date": "2026.11.27",
+        "title": "Talk to My Agent: Devin Is in the Details - WWD",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWdmS1pVU1hXMEdOWUsxYlB4dXpDVVNCR3lndHhlWnpPcWItcUc0V2hwNW1FZkhUR3NSaUVQOTJhbng4YWJVNEpLcDlqdVZVYk15Z0I0T3dhc2JkN0Y5ZVh6Rkx6bi1BaVIwbEhrR2t1M19kS0xCb0l3WjliSlM2NmFhWllaM3RVTHFfN3BVR3RhUURM?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "Gap Inc. taps Cognition's Devin AI tool to help keep holiday online shopping running smoothly - Retail Technology Innovation Hub",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcVdfamltU3RxR2Zab05SVXBXZ2VHbmFLZjdoNUpUeG5hd2dDTkgzTlROVlVCWTZTWWtYdU1mMW5Vc3U5OWlSaDNlVXlYWjFYR241emFRdFdYVk5nSE1sUVgzbTlJQWZteGpGTHc2SjFsZlRqcXdJVUFXM0hpOWNqZGo3MU5nbENHUV8zUkJFNDI0aWpVXy1FMGNWY3lQU2E3RDN2SWZEa2xTem93Tkl0SnJMQktVaUxVb1VKWjRvTnpVMUZveERLNFo5UFR3WC1VMVE?oc=5",
-        "date": "2026.11.26",
+        "title": "Cognition Valuation Rises as AI Coding Agent Devin Sees Security Work Surge - GovCon Wire",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ETXpYd1FmR3VKRzhCcGpMZjdwRHl1MkdvZzh4VDkzY3NlcGQwQW9kNVBPZzNnZFUxeWUzVE9iYXY2WFJ2NUdVUDFtc0JrbnVuWG44NEZjakRQdE5PYS1JYmQ3bHd6VGJIY0VmM2lNbnBZS1RvZlAwZ3lB?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "Devin turns nginx, Java flaws into one-click fix - StartupHub.ai",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY2NpdUJTUHhoLWFzNVJpdHIxaTlwQkNMNnpjOTltV2RENnc0U2VneUpoNi15MUhvOXE2dmlrZVhBaWMwcG1yUkFsRDdpMndjY0xrNGxjZVM4cXJBWVFtd1JvSklia1QwR2NqVUViUFplN2FrRmQ2aGJEbEptRGtYNnN3MHE4YUNfQjRlU2dTVGlOOEdRUWoySmpObTFOTmdfblZLV0ZhT0p1dDJfUTVZ?oc=5",
-        "date": "2026.11.19",
+        "title": "Cognition raises over $3bn at $78bn valuation for Devin AI - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdXNGeUFxVGZSYVl0eUlzOUZOSUZNUkdzSF9vdlFIQlN2S2ZLMmtaNUhIM1RZVXM3VGdST1cyTVlxTlVvN2dCMmg2Z0lIU0F2WUkyMGJ3eXJwSl93N2JUeFRlNS1VY3JPT3V6WGVET01WRUxXcEJUWlRnR1ZYUzZDcXFn?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      }
+    ],
+    "trae": [
+      {
+        "title": "Anthony Davis: 'We know what we have in Trae Young in this locker room' - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa3lSdjFQUU5PMWU1SWtOMW4tU19pWTJmRlVFaWhrdjJpTzQ0T2pNMXE0RzRhN2NhV0NmdFRMa1FlSmJaSTZVV1owN0dVdnR6dERGS21hSkQ2bzdaR0FEbDFjU05CSy1EY3JITUJWLTRrZDQwZGNhTUUxNEN1SDItYzlkME1PMjV1ZUE?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "New Wizards coach gives honest take on Trae Young’s night vs. Knicks - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcElwd2ZfWnJJaWI1dGdiOElFc3JzbEFXQm1LdlhjX3djX2VzekNDaGRyNTNnOFE1N0huNWMwUExqUnFXaW1XclRkUUlXcDJ2RmZhOEFnUHpnSjBDSHNJcnVuWDQtV21VTm54Q3BYM010TmhqaXhQaU52ajNuODlxYXRWakZzaEtucXdGbg?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Anthony Davis comes to Trae Young's defense from the harsh critics - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOclZLd0VfTTl2V1lRTWpPcnlodGkyLVdqcWp3MkhRdXd4ZmlUVklzTTZOR0E5N2ZJcEJoTFhoeVg5NWhFZmJFVTNwUmRxb0puRXVfVjRwMnpJSVJHenpkYnI1M25XbUMyT3ZWR1ZsNXdubkhKQ0RZSHM5cnR3WFM5WkdyTnZ2by1Xd0FnUQ?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "“We know what we have in Trae Young” – Anthony Davis sends strong message to critics of Wizards star - Basketball Network",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjJ3bEZSY1k5OEdHQW1YOXVGSUNDWVNDcGs4LXV5T1ZMa0JQQjlIN2diZGR0bHJoaFNuWGI3aUtRUjFrZGJwRFM3N0RTZkx6NXNrWW5tbVZZcGNJYW44UkpucjJFOHR3a2phcEtRUE9zaHI1cXA5bHBiQzRFdU16Ul9QRFh5TGlfcS0yZFJDeV90NHRqYmZoaGpjQ1poODdvQUhXT3hITmxsQzA?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Wizards' Trae Young: Double-doubles with 12 assists - CBS Sports",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVzhhUUZ3YmNLdEJUSk5KYk83ZmltWXdJNl9PVEdVRXR6cDIzWFJOVDBQRUdRSU4ySmJ0QWZkYmJ3NmpVQkdCNG9JTElZSU9GV3JOZlRKcE5XY25sSUdMSzg4MDR3TFNKSl9qZE5PYnYwWUN6eWlzMFNlM1g4SjJSY09UZDVwTDBLX3JuYWFiOU1LbjdOU0pxdEtoTmxucGhoclE?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       }
     ],
     "midjourney": [
       {
-        "title": "Ask HN: What Happened to Midjourney?",
-        "url": "https://news.ycombinator.com/item?id=50633280",
-        "date": "2026.11.24",
-        "source": "hn"
-      }
-    ],
-    "trae": [
+        "title": "Danielle Fong says Midjourney helped turn a solar village concept into reality - Digg",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBmRng2Z0oyUGQzSHVTODFDM05FQjR5WjgzVU5NaWp0LUQ5RVctMmdqZ2FZMW9ILVdTSXJFYVNCY2M1Zw?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      },
       {
-        "title": "Trae Young records 19 points, seven assists - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTFTX3VxbTd3dmV5REpNZkFLWDJHQ3RRMXBUUlRxNGVEcE0zMzkwMXhMeFIyVVdMUDVDVzR4dTNqaERndTZNSjJiNGZyTGgteFMwZU1UVkdmLWpkeVUxQU9MdUxQdHdxZzhCa01TWTV4WGtDdjdneWhiaWhNWmZ6ZjdRcnA1NmdNTWlXbjVia3RLeE42UUI4SVNfaTdJTFhwczdnWFRpUUhpZVpHaEVF?oc=5",
+        "title": "What Is Midjourney? How to Use This AI Image Generator - Shopify",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZTERPa0l4c0x5TUEwQkxCT09aclpSb1ZsWTJwUlhJZFROWmI2Tk9hUFZoUjlzdmNYeVFrNV9LbEVPYlJxNGw0c0wyQkhLYnQ4NXR5QXJGaGpLcXEtMUlKUFNlNA?oc=5",
         "date": "2026.11.30",
         "source": "google-news"
       },
       {
-        "title": "Trae Young Responds to Wizards Fans’ Concerns With Blunt Message - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb01Nc0JvOXFFZDRySDBoSzhzQWF5bzRRejNfTFdTSFFBQV83dkhUS0ZpaENFNWZFTVJpcTJVLW41SEZrdEljRzRzdFRiR1ZEeEdUZ2Fvazd4eHZnbDdBXzFpWFl0NDRsSllXRnI2REZDNDAtdUhGUEpETFU2MXF6Z3dQUEJUNFVLX3k3X0JR?oc=5",
-        "date": "2026.11.29",
+        "title": "How Many People Work at Midjourney? Estimates Range From 60 to About 165 Staff - SQ Magazine",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DXzZOTkhYdGs5RVhYbHNuekg5bVNnWnZDbUNWa1lIVEsyWVlXZkd4dGY1Z3ZIcHFjVHdzR1J2NUh0cERxcm4zMGs1Zjg2eHFvcmVJd3ZTTlV6LTdIWnF3RWR4TmZaMU9nUUNRXw?oc=5",
+        "date": "2026.11.30",
         "source": "google-news"
       },
       {
-        "title": "Wizards president: Best of Trae Young still to come - Hoops Wire",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PWVRERjJ3SnVmMTBkSWVYLTZvUUFMNGdvQkRDQm9ZbXRHRkxPd3Y5bUVfd3dURWpWazJWUF9RbW1aMExoQlR0N0NBQ0JUbS1IODlXT09TLWRuRzlaYmx6TVhQOWVLaVF2YVB3N2ExYWFsQUNoM2V0ME5FU1RlUQ?oc=5",
-        "date": "2026.11.29",
+        "title": "Midjourney unveils its first-ever spa in San Francisco's Union Square - Markets of Tomorrow",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTjdFSkVoTWt3dmFRc1pvNjlmaDh0NFpRYV94dHc5RE5nVDNNWTdoOHZLUFF3NFl0d1Y1MllTejdBOEREUUw5NzFjWENKMXgwOVM4UThZNkhzWVQ0a0tydkZLWUhVNHplU3dUcUlob1g0a0pPTlgtRnZuYV9JQkFzSUxGaElSdEplc3doT1EtV2ZCRGtVVTNiTWhhMTl4eVNlbGczNjFnYWJ6Tlc2S2dCeE1QLWkxWjVJY0E?oc=5",
+        "date": "2026.11.28",
         "source": "google-news"
       },
       {
-        "title": "Trae Young Faces Fresh Accusations From Patrick Beverley After Wizards Fire Brian Keefe - شبكة تواصل الإخبارية",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zam1oVDNPcnU0cGdxYlFrRGRrUEVUcGRjelF0RTZySVJjOV9MeHk3cEkwM3NodnpTZVpRRElrbFF4d3lneWk5bng5QndNV0toeTJn?oc=5",
-        "date": "2026.11.29",
-        "source": "google-news"
-      },
-      {
-        "title": "Wizards President Michael Winger Expresses Belief In Trae Young - RealGM",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVi0tQTJqQnZLaFh2TmxFVk1OY0U0SXp5VW1SZ21pWUlLaHRtUk5TM3hqQzQyMTNmUGxvQ2tpcjhlejg0RU5ZY01yOWxKQUR0dTdTSUdMMGFEQkJVV1BsdWNnNlhNR3ZwLXROakVycnlSQUNoOXl3R0VxaUJjd25iNngtbG9nUFFvMHQ4SFNrUGRiZ05Td3FmcjltdFdXR1ItdXNRYms4WmZjaWpN?oc=5",
-        "date": "2026.11.29",
+        "title": "Meta partners with Midjourney to bring AI image tech to future products - www.thekeyword.co",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUJXMkdZMHVTMHFKOEVvREpFQ1VvUEx2YlpaMzhpM1R1R01oZDRiNkdzRVFmLWJsa0REeW9fRGdCSHJCUUlxOVh6eWY0Y2d1NEVIWEo4b1J3cXhDU182bFRXNnh1UkZHaGltWG9pbW8wUFRHMDM4MGJuSC1fTTF0OTM4cnR6RnlpUTVINWJrMXZfQ3c?oc=5",
+        "date": "2026.11.27",
         "source": "google-news"
       }
     ],
-    "dalle": [],
-    "flux": [],
-    "firefly": [
+    "flux": [
       {
-        "title": "Pollo AI vs Adobe Firefly: Features, Video Quality, Pricing, and Performance Compared - Programming Insider",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3hzUDIxcHN1bVBudzFsOGZudEJkNXJNbUFPMzRyVVJwUFUzby1uSXdrcXVyT2R4TUM3SncxSWVyVXBxZkx4am9wbnNnSXZTa09zX2VXcTJiQnRhU1JqRUlxeWpSU0E0VjFPcUwwRVFiZU1UdTF6ZHAyMUZLRFJWeDlxdDZacmRia1ZvYVVtMGtHUzFYU2tXTTdXTm5YQnN5OG1Ybnd3RWRvSDlGa1BmbG5ZQQ?oc=5",
-        "date": "2026.11.27",
+        "title": "Flux 3.1 Image",
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "date": "2026.12.03",
+        "source": "hn"
+      }
+    ],
+    "dalle": [
+      {
+        "title": "What Is DALL-E? How It Worked and What Replaced It in 2026 - Shopify",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RbUxtU3ptYzZ2Zk5xc01WV0Q5TmFSQXduZW16UEdHMW16Q3BHXzEwRmd4ZTdVUm9KT1N4MEtUb0JSXzNRaGRJcU8zaw?oc=5",
+        "date": "2026.11.30",
+        "source": "google-news"
+      }
+    ],
+    "firefly": [],
+    "jimeng": [
+      {
+        "title": "爆赞AI上线MAGI-2，最低0.32元/秒，即梦用户可免费体验 - 中华网",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zUGF2am5iSDJndjUybUx1RC1DVldOVjcwcDR4NTVxc2JQWVZHbjFWWWZIaGYya2hXRG9oMmpqSGRhWWJlQkxaZXJWOFlnZTBfSE9Hblh5MnlRTUMwdWRHZlFIcDR4cWpjZ1UzbUtB?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "How Adobe Firefly took Real Madrid to the Moon - Adobe",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUjNEcmduX1pCSHg2SWlMVkR2a0txbFZEU09feWxfLVNIOWVOenFpZEVxZnNramNjOFNnR0R2VUowS3ZGMDNidmMxT0hBdWljUS1TcVJHWWFVUm03VE5JS1pGeTNoaVZYbW9Lb1MtaXphZW9GUmxlMjNXSE9nX1g2djE5Z1RiZm5tYUpxdG5HUE4?oc=5",
-        "date": "2026.11.26",
+        "title": "豆包×即梦上线新玩法，一人剧组，即刻开张 - 腾讯新闻",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2UHBIVWM2M01Fem1kWkw2Z2ZCRm1mcG5VX2pfeHBXTVdBSWxYSVpTem5hTVZJdW83WVBseFVuYm9GZ25SaGhtMnRiUFJjS3Npa0UtQWVn?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "Adobe’s Creative Agent transforms Creative Cloud tools and Firefly workflows - Dezeen",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVBqM0lfRWM1c1lVck15dGxSZ3hsRmFhd1hMVERpY2huWWtCQW5WMmQ0S3FGbS1PVHUzVnp1eFhwQ1FGX3ZhUHVCVFR1NHNMSlhDcFJvQWNjUGs3Y1RmdlBOMUp3elE0WjZyMVMwbGs2R2ZoNTdQNzNoUi1YSTdWMVFBUnAwWUZKeGU2ZG0tMjVfWFEtaDNLWnphaTI?oc=5",
-        "date": "2026.11.25",
+        "title": "即梦上线全新桌面客户端，提供一站式 AI 创作体验 - 雷峰网",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40UGd0V1lGLTBxeTFmYzVXZU5DeWZ6Z3luNEdncW4wUnZ1eF82d1dvREpoWV9nWk05bHFscXpOM2Q3dzhUNWhIa0VfQkhjTml3aEczS0Rsb2hTMThFYzVqSjV1M0xpelNQZ09icFlVcGdqdFFZY0RR?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      },
+      {
+        "title": "即梦上线订阅积分延期卡：单张延期1个月，12月1日新增团队积分延期 - Sohu",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOby1NbEh0V2R1WEZzSXpmeGE4ZlE3a3RoMG00V0hFWE9TSk1uUy1mWmI0QzNiUHZpYjBEV2NLWG9KXzZNWHpYWXFaLXN1SDZLd3NsYzRCNi03c2NfSEhORnFUUFJZTTBBdjhhS1NNV2c3ZjFiN2xMMWpHbGVvRnRUVUtCSVpXR3ZM?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      },
+      {
+        "title": "AI日报：即梦PC客户端正式上线；谷歌发布音频模型Gemini4 Live；豆包工作推出“AI 同事” - 腾讯新闻",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFT0lfWGZIMjFkdEZDcWc3WnpmTFp4dnFKS0Q5ZXlKdWlGLTVmbHVIYi1iM1B1MDNEaW9lbG5CZVJ3Ui01b0FRWHJ2bFByRkdCRmRzWklR?oc=5",
+        "date": "2026.12.03",
         "source": "google-news"
       }
     ],
     "wanxiang": [],
-    "jimeng": [
+    "ideogram": [
       {
-        "title": "豆包工作接入即梦插件：对话就能创作视频 - DoNews",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DWDFjRnktRmZvVjlpcElhNHBLbUk5UldUM1lrQ0h3NjQ2eV9rU1BVc2hqSV9ZTTB4ZVJQTUg2OFlGcmNkSVZ3bW51WUlzbU1xQldjZnhwN3lXMm13Smc?oc=5",
-        "date": "2026.11.30",
+        "title": "Ideogram says its Illustrator plugin is live—no app-hopping required - Digg",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBpTldDbWREZ0ZxT20yb2paNkhwNlROVm1McnplbzRuRVlOM1F4Zk5UbktrT3MzUmx5eW9MYlhOUXRBZw?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "豆包工作独家接入即梦插件，上下文直接调用，视听创作全流程更顺畅 - 中华网财经",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpUUJub2pzZ3hvdTU5UHNqQUMyelVSWjdkTnhPOTNwWkJTUHg3dnVQWDk4T19RWEJCckluQ3hJWjRtRE1KSi1pSE1raGpNRDFWdVh2OFNqWmhDVVZmemdoNmpnTEl0eGY5TktZSnBR?oc=5",
-        "date": "2026.11.30",
+        "title": "Unlimited SVG vs Ideogram 4.6: Editable Code or Pixels - OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Sa3owRUVGQTZEZTNMc0FMc2VodEhtMjM3REZKekVIMnh6VkZSMjBMWG4tRXZJZWZrVWtNR2k1X1lTellRUzRzbGNudEZEZzh0UDBmTHVhRnNHcVdXTE90bE9KLWdqUl81VG5fMQ?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "单部作品最高激励30万元！11月25日，即梦短剧伙伴计划全新升级 - CSDN",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Vb3h1YnFDVk9JbV9VM0tCbWdvNTRnS2M5djItMGZLVzZNVkJxNmRVbVRLZGNuaEpFMHZna2pwU2gyMkF6d0xmQnl1RElneFUyaTFKaEJTSHNmZzZFVUE?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
-      },
-      {
-        "title": "豆包工作接入即梦插件 对话即可创作视频 - www.itsdw.cn",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iNGdPSHZ6WUtHX1JjTGd3NXAxRWhYa21ITFJ3WXdNMXotT0tJaGtwNzV3MkVwVE1IWTROQ3gtcTdKZjZudnpEOU5QWlg?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
-      },
-      {
-        "title": "豆包工作接入即梦插件，用户可直接给豆包工作下需求继续修改 - Sohu",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVXZPUklFR0RMcWloOVNGN01nVjA2dTI2V09Jbi1GMGNTRWwzZ0dkU3daX3pRNF9mOHAzVnd4NWx3eFNKRzRRSTN5ODRpSEoyTUVKc0xJVnJ4dWNHMlBORVQ3cmpCek1PWVpua2pHRTJ6akY0cU01aFYyNWpVUDJWelltQlBkcFh6Z1U2N3lEUQ?oc=5",
-        "date": "2026.11.30",
+        "title": "Unlimited-SVG vs Ideogram Vector: Own the Weights or Rent the API? - OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DOFk2ZmZqeVZPWVlqS1NHUVBOaE9JalFUcVNiV05lWXkwYmxSQjhyZGpJZzlxczFRYk80ME1XNmI4SGxTVmxhS0tvNlF0UmRUYzI2R0lmV0dkYzVPS1E5cF8zN2xOODRvbUYzMGVMcVU?oc=5",
+        "date": "2026.12.01",
         "source": "google-news"
       }
     ],
-    "ideogram": [],
-    "recraft": [],
-    "leonardo": [],
-    "kling": [
+    "leonardo": [
       {
-        "title": "可灵AI携手韩国导演朴信禹推出19分钟AI短片 Kling 4.0展现电影级创作潜力 - TOM",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHMEhXSjFhY2NUcThLUEJKY3pGQWV1R210eTFNT01RNjBVQmczeEZsUjBjdGlqZHdkNUdBNUhvR2pfMEVVMGhDUEs0RlM3eFNmVFVhaWZn?oc=5",
-        "date": "2026.11.30",
+        "title": "Omnicom Advertising Asia launches AI-powered micro-series challenge with Leonardo.ai, TikTok - MediaNews4U",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdV9hVGJ1UjRwMVJ2ZFV4Qkh4eE9UTWFLVDFQR0czSUc4UE52YmJQUl94dTlCZlMtQ1VPLWNwbUpBZXcwcm5CdmpGckxkall6MmxHMkhnTVpwazRGTGoxRlViVkNRbDBCV19sSHJkVDFDYjg0VXRhM1Z1am92MEdBLWI3b1BuZDN6VU15dTUycVcyT1VTZDlDUWRUeDJTYTJOYkRUSDN4SWJBaG4yMUhEanJpQ2N0ZlU2SlMtdg?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      }
+    ],
+    "recraft": [
+      {
+        "title": "Recraft ChatGPT Plugin Guide Details SVG Tests - remio",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94RHlXMEc2N0RzdjB3MG5WTWh6WWZjZENqYVNwY1lJNk8tUzFDYnFiZGV5dDMwLURmUnJOekV2SmNpZkRmX2hCdVZBWFUyVWlzVVJmZlhOdDZlZXZXWEdFMHBTWDJ1OWFLNHlhaTg1YjZueHNvMExwNVJYTGU?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "快手业绩会释放多重信号：Kling 4.0上线后可灵AI流水提升，加码短剧生态建设 - 极目新闻",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiY2FjYzhSV3pSblZqUE5yUjZWRnhuLVlRS3Rya3Y2MkN1S0lPWHhaWm1zdG5kdktneWNXY3JXS2dtaXNOWHdCWUd6N1ZWeU9FZERaZGZraVh0ekE?oc=5",
-        "date": "2026.11.19",
-        "source": "google-news"
-      },
-      {
-        "title": "可灵AI发布Kling Image 4.0：原生8K超高清、组图直出刷新专业图像生成新高度_行业动态 - 投资界",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1OHNsZ2psZ0hvYlNfX1pEam9xaER3MGNTU3JlMG9qV2xMRUxDTDFsYXV2SXRVb2pCUHNNUXFDRFE0eGFCSHJmNmswY29jTXR4YlI4RFhEeHc?oc=5",
-        "date": "2026.11.18",
-        "source": "google-news"
-      },
-      {
-        "title": "可灵AI发布Kling Image 4.0：支持原生8K与单图2000字 - 凤凰网",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hb2JOVkNSYTdpN1JhUG9VR012VWxkNERWOTRNeHhjRFRycUdYazlFTE9sX3Q0T0h1SWtWZ1liRUZuOURzOGJjZm8tNTY?oc=5",
-        "date": "2026.11.18",
-        "source": "google-news"
-      },
-      {
-        "title": "可灵AI发布全新Kling Image 4.0，AA榜单排名超越Nano Banana - 新浪财经",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TcDlEaVUxdHR3ZlUyZWE3azVLRkwyNEx6MGJKdTNqSU55bXowS3pWQWRIMW5kRFRPTU9uYnBjV19DRXp5c2UwUTk2RmpGU3JIOFp4LXV1TGxpR2pNSk01VFRDX19hR0Q4RzY0cmhjd2k4cHZZamdZ?oc=5",
-        "date": "2026.11.18",
+        "title": "Pixazo Adds Recraft Crisp Upscale, Seed TTS 3.0, and Seed Audio 1.5 APIs Across Image and Audio Generation - openPR.com",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV0ZmNE5TZDZWOTk1eWtjQWRnVF8yMEFoVkRWSHQxMWJPVlFXak9ZRVdmZTV0ZTRqQWlqUDJMQzl3eVVjeTRHMDl4QkJjS25OZzIzTzlHMjBTeVNMcUU5M0dBTUN0SjNQd0t0U21td2FOUWZOcmFXbXVNVUIwdWE0blUzeGVqc0Z0aTZ6MjVMb2NELXk2aE12MkJLbzB1Zw?oc=5",
+        "date": "2026.11.27",
         "source": "google-news"
       }
     ],
     "sora": [
       {
-        "title": "From horror film to sport star – Sora’s having a ball - NSW Government",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS3g2bE5EOVZmTDFIUjVoSmJ5TXpHYm9CNVVlWjBoYVN4RVJpTjZmdDVleXlzSUwyaEVPV0Y1ZmZiWjNycTlYaUs5NVhnZXlzZnVwWGZVQ0FnRHBVYlBWaVYxcHFydHlVZDJubG1ialVic2tfSmNjWVdieHpaQUpQN2loSlVTU0o1T1BENGdJQi01WU04aTVfYmdFWnZVUkdJ?oc=5",
-        "date": "2026.11.30",
+        "title": "Three-month SORA rises to 1.412% - 联合早报",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQlFhbENac0tnMHBCYjJUenFWdVF2ZWNZazZEWTkxNHA4TE1YUFdJejdrZzlKZE5JbmRKcXFVYWxUYmJjTm44SWtQYmxWcTUwbk4wUElFU3ZlcTVDemhSRnJUWmZXdl9NQnphQnc1MEExUlVDbEkzVkxJTEw2ZkNGTw?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "‘Settle That Score’ – Ranma, Taiju, Sora Preview Their All-Japanese Showdowns At ONE SAMURAI 6 - ONE Championship",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNkJYWTZLbXlJZHU2N1JBU2VTellMcVQ2SUk1LWJSS0twdWFTUW1TRXcyNkN4aWMzWFdyWWs5VG9IU0VqM0sxcENfOGF6Q1ZBbUNTNktUQ2RZa0g2QWs5NlZmYzBicllCZVpxWjNxcFNDTTZ3bTFrakw5OGNPWlVEUG5YaXU2c0xWY283dWpIb0JwaG9BTWN6Sk4ycVJGUm1xZE1Na09qSzhFMkUwMlotZDRvaTRXZkk?oc=5",
-        "date": "2026.11.29",
+        "title": "100-meter tall Dragon Quest Slime and Final Fantasy Chocobo art appears in Japan [Video] - SoraNews24",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFNHZzRRbmNyd0JZY2drRm9YaGdFeE44NFBlT0FjNVE5SXJnb3d5Q2tKR0FaeEpGcllyMDV6eExXU0MtRHBVNkMwaS04VVQtR0E4aUpwTi16TUlJVm44UVdLa254NnBHZ0duSHlOTXBEZVF6VlVVUEt0Y1dFTS0tbVZQYkJVYjU2bDJzbTF2Z0ZmLXBRaFpyMDJJeXc5TEdqbGxmTDk1SjlqdDN1UkJMZDdLN3RMSXFqUjhMNUpn0gHDAUFVX3lxTE9SVUVIbW1HSjg3YzN6ekFfSnpyNWE4OEJxRHJHclpVMnFnNjlwcGRtSWUwVmdjcGY4bjgyRDlHYWdnalNZXzVyVG9KdUhIa0dxSmlFVWppRmhLZFE3eGtzSG1aNHlFVTZMVk9kbWNnMnY4T2hEc3ZxM3ozR21mZDFFem96WEd1eGMwbFpoYmp1TDU5NnAzb2lVR29CckR4M3lNa0k0SmJhU09YdzNxb1AzMHg1NEFiM0dENHozcVh6Rzkybw?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "Super satisfying aromatic omusubi rice balls are now on sale at Family Mart - SoraNews24",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM21Ub1A5LV8xRDdqQ2ZEN1pJb01LZHBPQ0x4MF9qMkNVeHFSSGZLNy1mTWw4Z01rZEVpZXRDRW9HcXVzaGxoQ0pHbWRQTFlwMHY5cnM2RTd2ZGt1eXJ0anJqd1dFZ1Nkc2gwWm9WamdFbVV0Uk1DV2hjanhSNi1NalgydlJqdkRnT1JDR0hCOXpJWDZlN2x6dzlELVdzM3NpMXc5RC1LZngtV0ZJTDAw0gG0AUFVX3lxTE5jVjJZMlZ2SGxSTGlVWjJ3WW5RczJDNlRaRURLMmVKSDhBNVZmdkgtTjhhVGJrMWwyc19USGR5Skw4LUlMVVd6VGZyb28zV1dNTjNKWVJ5UUhBN3l2dHlnWFhmQTBuTmdFMTNaa1ZmVmpYZHBnNzhLbzJGV05uSnlDMGl2c2gxUkZoaDZvYklwVjFrRkJJb19yODNfWm5CZnpDR0xUQ3BSRko1OWQ2dGJiWS1xbQ?oc=5",
-        "date": "2026.11.27",
-        "source": "google-news"
-      },
-      {
-        "title": "Sora Camper Van Is a Warm and Stylish Mobile Home Built for Long-Distance Adventures - autoevolution",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHlSUW4xY2VKZjMwT2dOQXV3elVpOXVENV9OTkhaRjU3WUp4MXNEbkpja0pJRHI2Ym9OSHJmZXluVmZ6Q2hyeTJBZ2RlV0xCM3pIdDRWR1hOYnI4dS1JQnFJVUpfakpPRi1kX1ZBWnhmYXgyYUN2OFoxYnN0czI3LTB1bjR4U3Q5VmFQYUNZbUx5dmY4dVVNV241TUdlZjRfeW43YTVWWkFfbXRLYUNvYUJtQ1doZy1sdG5fQWl5WXdSRDMzVUwwanZRWQ?oc=5",
-        "date": "2026.11.27",
+        "title": "THE OSAKA STATION HOTEL to Offer Sora-uki Strawberry Afternoon Tea - TRAICY Global",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91TTJyWkJyamFqOTFVTjNod09ZTVpSQWVrZFNfdDItWWtZT0xLZ2tnQnlHcU05dWNRbWJBY2pFTVo0eThkYmVJNm5VbW9pTDl1RDl6cQ?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
@@ -627,102 +622,154 @@
         "source": "google-news"
       }
     ],
-    "runway": [
+    "kling": [
       {
-        "title": "NEWS UPDATE: The main runway of Ninoy Aquino International Airport (NAIA) remains temporarily closed following an incident involving Philippine Airlines flight PR2923 at around 11:45 a.m. on Sunday, November 29. The flight, which was bound for Daraga - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNXFrUHlwekpsalVuQjlQOWF4bHFxczZiWk5jVG43dkxvNTJMaWl0UHU0Y0tUd0lnTm1VaUhibENHaDlEbTlZWExyTUVWRVk2WGVLUnZ5ZVlKdEhDalBla2laNlFocFNsS0JoTXFyaVhQQ1F4SjFRRjZnNHF2ZFpWZjhNZ1N6Q0gzbXVjWWpLX2ZOYWlaWEpIUXNGWGxjQnpwaFI2VUFZNzIyWFBlVkEwYnZkSmRWeHF1SHVuWVlreTRyNmY5Si13NlFEYTBDWWxh?oc=5",
-        "date": "2026.11.29",
+        "title": "《疍家风云》今日全平台上线，可灵AI协作制作|优酷|爱奇艺|群像|影片|讲故事_手机新浪网 - 新浪财经_金融信息服务商",
+        "url": "https://news.google.com/rss/articles/CBMi8AVBVV95cUxNeDM0SC1pakFaWkJ6SDlhbUE2MUJGQnlQdVFQSzM4NUx0aGRsZnZ5T01YTm9DbE10SUdRcUFRbDVJdnVJWDByc19qOXdlTU1UbnE0eUM2SDdXQjYwSHo3OUc5YWZrQ3ZxT3J0RFlGbkxJMVZGbjZuZFZOcUlndVRRT0JhMU9TN3l0QlNSQU5PVVlJbmNqTGpXVkI0X0JtWFVaMTBDN2N1bzdBck9HOHlRelR0ajY0UllQRHVwNFZlY0R0dUQzMWJTRDhnOEt3cENxYXFDRXhxR05DcmdBSlhYLW5EaUtfcVhtQ080TElDODNTZWtuUzFhXzhpajU4WFUxaHBYNnVrMUpkWFlqb3gydUVqMGt4UTVITGJfY1drSDNhOUk4SUlIeVlONktUT085UGN4Uk15eHR2UTc3M083WVVMVDBtRlVlQXlpQUNCbGhIUFhUYVVJMEVELTFJbEhZc3JQVF82VXNPR1FlR1h0NHhobkZPVnpwa1lueWRWMDhUbTlZakZDd1pSNWRvNlRPTEdwaUFpaUJLaWppMXA5aklOOWhUa3RqQ3I1Mkpkd3p2WVN4bDBOY0xoM2pKTEdPM1h5UDNwbWlzeVBQckdlUHQ5eG42VTRnV3czYUwtbEtJUXZ1cGZ2SWtpaWRxQVA4TGpNUDhya0gwUzNodi1yNVRvX05oS1g0MVdvdEU5WXNHQkY0V1dpOUlkUzlYSUdCS0RmM1AzUHMxVU5Ec0YyZ09QdXFtSlhwX3dtRkZ6MHI2UW1HamhlXzhaUGVWY0lMYUZxd3R0aVZVT3BabzB1VmF1eVgwbVpjUXRlWTNxNG1YcENtcmQ1Tm9qMEwyQzQ1YW4yNUpFYXhsSVFlX3FxSmVNVFYwZ2pIbGNhdnpNZjc4NDI3MlpjeWVmOG0zeGRrSWRrWjRLbThEMDluWGlLblJoeHkySGhGRkR5SVBvQmJTSUI3LUxDVi1Jb0k1ZTZhX1NZRV9qSkZrQ0txY25lMg?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "Philippine Airlines A320 Closes Manila Runway After Hydraulic Fault - MiGFlug",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNElwNktMeTZZVjBZd1JmUUFoNmdMOUY3LVc0UlJTWFpoVVlXSjUtT0VWOXljRWRpRk1FbFZnTUktQVlQVU55ZVY0THQtWEN0MF9DV0hBZ0JJaFZlcGlLQUl0UG5ZN1R4bmN1ZFRYb2E0ZFRPZzEtM2xNVVJURFo4Ti16S08tbjR0MHFabF9pYTJENC1adkl1M2lyQWZHNnZNM0M1MF9qNzh3TFE?oc=5",
+        "title": "可灵AI携手韩国导演朴信禹推出19分钟AI短片 Kling 4.0展现电影级创作潜力_行业动态 - 投资界",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zOGxFLWl4cGFVaTYxMVRtWm1ZeUJ5NlFEeDB0eGRGTEx0SVlUaEtVbnBxeVFNeDcwMkYtR3U4cGhYVUEtcW9jdTkxVDhOczBTZDZDOFdrWk0?oc=5",
         "date": "2026.11.30",
         "source": "google-news"
       },
       {
-        "title": "Emergency runway lighting repairs disrupt Kashmir flight operations - Deccan Herald",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUEVZRzZrQXdhUzg5bkR1NWRWSk0waTlBOFBIM2d5bE5ZM09fdWJpdVJUV0NTSzhGRUhUREpWTHFxVmlQUGRuUEVUUXMyeUFkOUtSY015TGdQRHpubERhRFZ0d0NIY0V5eE1tUFJ5emZEVks0UG9Gdi05WTZ4Q0o4NEd5Y2ZJR1BLR3ZVX29pODlFNFRPM0JMUllNblJNUjVZeFpWQ0h6ZlN4YThkaEphTmloV3hTVnFVTDRmdVZZcURPX2VGVENJ?oc=5",
-        "date": "2026.11.30",
+        "title": "可灵AI深度参与动画长片制作，《疍家风云》呈现专业创作与AI技术协作新实践_行业动态 - 投资界",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xRFlKUDBHRW9Ka2k2N2RTTWtRZ0Frc1lsY3BOZTVQSGszT21kZkxmSENyMmNMd2ozX3UzeWw5TGNWZ094MmY4SkNpdURNLWE0dEJDWVNYUnI?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "Srinagar Airport Suspends Runway Operations for Emergency Maintenance, Flights Diverted, Cancelled - Howl.Link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9SNGtfVEdTNFktS3BwQXZZYldLWU9aTnBncEFzV1V3Tm5SWjJTSkROM3FpNnFJVWpDczFZ?oc=5",
-        "date": "2026.11.30",
+        "title": "可灵AI携手专业动画团队探索高品质长片制作 《疍家风云》在京首映 - zqrb.cn",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hWmRHX0VjdVBlZ05HQ2JLN1JqOEVIWG5rX3RNdUZHUzBEc0tTZzNFNElfVFV3dVE4T2ZsMWkwcV9jbzJXM2JCdEVudTVMSU1pN2pONzc3dUIwYks1NEJub1pVUUhCb1BJVFZvckhaUQ?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "Global Runway Edge Lighting Market Size Forecast To Cross $1.04 Billion By 2030 - EIN Presswire",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaEdrdDVKTzhCZWdIclkxOU5LUUtfTm9XLU9meUM3NFdZVkQ4d3VVQkdLeVRsR0U1YzN1X3Z0WGtQTHNXUFdxMk95anR6NC02YUJGWFJOcTYwMXVHWGVxOGFNZ3Q3ekdzcnBucnZndHNJMi1LVGhGVjhkazE1VTE1aUpZWXpSSnp2V2U1ZjRLd1ZDMlZRX3JiRm1mekNvbFZmZ1NxY1ZiMWRhdHRRbmtNUVBzWDlCM1RnQkVHNzRsbDJKYzQ?oc=5",
-        "date": "2026.11.30",
+        "title": "AI短剧月月出爆款，百分钟AI长片却磨了19个月 可灵押注的“慢生意”算得过来账吗？ - 每日经济新闻",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ydk5NVzY2aHdXTDl1cnI2eWRLS09fR3ktMllfQjBvME1zRk1HeVBHcXBueXJQUUpOcFEtRGtHWTNKX3dmc1hjNGhmMUNYS3V4LVpadW5QVDZQZGdmTXFucVRlNF8yQQ?oc=5",
+        "date": "2026.12.05",
         "source": "google-news"
       }
     ],
     "hailuo": [
       {
-        "title": "海螺水泥：融资净偿还1394.11万元，融资余额11.61亿元 - 东方财富",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jMkxSNmxKdmk2RFN2YXQ1cnBRc25TZlBNLVEyRUp4ZG8yUE1GLVB6eU1QMHJQOVlRRTZQV09INXdxRDQxQkxvenhyanRYcUd6UEFULW14a1Y2ekNmam5lYg?oc=5",
-        "date": "2026.11.27",
+        "title": "【券商聚焦】兴业证券：非金属建材估值低位推荐海螺水泥等_滚动新闻 - 证券之星",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rb296ZndmVUROcnRZR3Y1bGJTT3J0bV9hRkNKSWNpU1IyTUdKQjR5Q3RiUGVjOGpmSEJTaTVNV3JoTldiMjg5YkZPaXBWcmV3aXlJOXU2LXFFZG5NSmU1SFRGTzE?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "海螺水泥：融资净买入775.43万元，融资余额11.89亿元 - 东方财富网",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94R0o5RlNLVmlpQllYc0ZFdnRqdmNRWUtNX0w4dUFJdGdiVVVlX0R5ZkpaaXF3MWxaVDdjWnFpNlU4M2NuVFJlUFA1eTFzcHM1allZLWNfSHNQTWFMaUszNQ?oc=5",
-        "date": "2026.11.20",
+        "title": "海螺新材获得实用新型专利授权：“一种隐排水外平开窗系统”_专利_经营动态_数据解析 - 证券之星",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kUGtRcWN3bGo3bDRXeE91bUY5RDJHYV9GYl9GU2drdFBLSkZkMzRlWEc0SUFpcVRZcVc0bjZ2NU80ajZjRW1MUksyTzMyZGFDMXptMWd3TEFJakpXUWpKVnVB?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "11月30日港股建筑行业沽空数据盘点，海螺水泥、中国建材、中国中铁沽空金额位居行业前三-证券之星 - 证券之星",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zSHVpa3JMR3hVRFpKTFV3eUlOSjQ5TFhUbWdiNEFldW5CRzFPVVpZeWJMQ0FwYld1b3EtNUFTQVFXeURwOGNjYUJ0VS13dUR1a3FhTEV5UHVhLWREWnc?oc=5",
-        "date": "2026.11.30",
+        "title": "海螺创业(00586)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+        "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9aOWd3MnhNcGtpRjVtVjhWbFNWMGQ3d3NuMXlOQWNEZzFXR3ZPaUVIUHhnWFZHTUdUbFA2T0VlUQ?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "安徽海螺水泥股份（00914.HK）回购10万股-证券之星 - 证券之星",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yU3ZpcTY0NEFfYUxwTlVua0RKT3VEdTdrZXQ4enJUUTI0SUVJeXRKTkNKcktpSE41YzItUVpzNUZ6RlN5UzlHS2IwMG9RcUJBZmx3RTgxWUdSNGVvTWc?oc=5",
-        "date": "2026.11.30",
+        "title": "海螺新材获得外观专利授权：“地板（新型2）”_专利_经营动态_数据解析 - 证券之星",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fZjNpdDBaZ0JiaE1yZGI2ZXNXcG9uNDBIV0tCaXoxSXl3enY5YndpcnBIS3RocU5LYTJtaWxlTGFxYXkxRGViQ0YzN2ZNOERBTTA5Vm5ra3BaU3h4MklyYXl3?oc=5",
+        "date": "2026.12.05",
         "source": "google-news"
       },
       {
-        "title": "海螺水泥(00914.HK)11月30日耗资176.02万港元回购10万股-证券之星 - 证券之星",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXazJfR1F1OFJfWXZsQ1pWUkJvQl9PZG43NnY0eXhiN2d5bmFKajdzWnp0TGRoZmx3MUgzNGU1RHotbndJRFZWVVo5bFRoZlFlSTBGeXk3Rm5tMGgyUFE?oc=5",
-        "date": "2026.11.30",
+        "title": "海螺水泥(SH600585)_海螺水泥怎么样 - 热门讨论 - 雪球",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5za0EyQ3FfYjk5VFU4am9PMVBmMlBKaWJublF3QU1Ob0FYUmR5SS1oSWlxZndGdTlUbVpGYjdBMDZVRnlOZHpjZ25R?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      }
+    ],
+    "runway": [
+      {
+        "title": "Beyond the runway: Women whose achievements are reshaping Guyana’s aviation sector - Guyana Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjFXajdQYjQ4bzFSS3BEb0FCRlpzbmZ4dnBWZms1X2hNajEtLUxuc3VpLXdqTWFLd3lMaGotQUJGOTRVYTV0RnpHRkFZOXkwdlEySkRUZEswLXN5V1hLa3VJc3EwSTdEbTRzOXJUc0MzRzk1ZFVKTmswV2RxZmE4aWFOZERGeC1OcGNtNkNXV21aVzZoVVhaZ3EzQkhXTmp3RmlhT0tUR3dORXl3Nzk5eXhlTHJDTDZfcjl6Qw?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "FAA begins necessary study if it's going to allow BNA to build a longer runway - The Business Journals",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUx5TlhjTXVteGxDRTYtVC1EY3lQN3JyNmZVZW9VOWtadzBrMFlxQldXYmVWNjJ2X19hTm5EMTZ6VzMyR3plWWtLajlHNFBqR01OTVNjQWdBaVpuNUx2NUZVMHpoVFhBSkR1aUdsUUotV0NJa1ktZURiYllnSC1DUHhNdmwtVzZBcU1z?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Dior-Fall-2027-Women-RUNWAY-MAGAZINE-35.jpg - RUNWAY MAGAZINE",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tdVdBdGxKZDRnNVNCNVZyb3hYYmJOV1Q1T1lpSzZjQ2hIMVMyUWloR2NyVktaRkY2MDRiUVRnSjNBSXR3b2tBa3ZzbGYwUkhmVHQ3aVdqRU9mYmF4dmxrak81Rk5XTzNhUUJfbEhtOWxtb3lCNXBseGwxcw?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Sovereign satcom in the spotlight as Riyadh Air readies for A321neos - Runway Girl",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWVXMmVWUktTSFR0YUZablpTNzdmdlEzS1FaTUg0dENFX0Nkc1J0Yms4dFVVNnFXMUtvV0ZESlZRWDVJMHNkZDFXMGlTTjY0V3ZCZjJaVEpWQWJSel9MbmVBY1Y3X0dweEd0UFJldFdLU0J0d1FZWFA2MkJ4YlBBaEZCVlRGQ2RCVXRmdVRfaERyX1pOYV9RSVRfd015ekVrNGR0Szc4YjVqWWM?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      },
+      {
+        "title": "11-year-old autistic runway model from Layton stuns at New York Fashion Week - KSL News",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNckhwWVBQbXFqTktHTXdFcEtyNUE4cXFrY182R1FrNGJ1SFoxYkRCd2FXeU8wNUw4VUtJQXBQakRDYlBodHZWUkpwY0dUOUhGeFJDNHFYUUJLUDV4Wm5nYy1nSHY3dGV3RmNLbEQ3ajhJZTFuUVBZWkI4V3QwSHRmUlZxaWdLVmtmeWs3OWRZU0Y0cmo5OVN5b1FtTHY5VE1ZUWVKMmxZblJIdjBXWFh1VHZkSQ?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       }
     ],
     "pika": [],
     "libtv": [
       {
-        "title": "Honor of Kings × LibTV: AI is getting better at filming, but what exactly are we shooting? - Longbridge",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNbzZCVUVZYktPdENGWGpDMXdsQkN3YUJCNmstYnEwNEtnRTQ3NHRWMy1TYllrSEh6c01kdkVwSFlIMDNIckkyOFpzQ2tOT2ZwcUpF?oc=5",
-        "date": "2026.11.17",
+        "title": "Yanyu Technology Valued at $3.2 Billion — Can LibTV's Dual-Platform Launch Justify the Rich Valuation? - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10WDF6YVl0ZEhUQ2k2OUJPaWc5blVkSjJfb1VqcXo2ZUhfRmZOeDU0UmxPd1pBZTVsSHNOOGZxRzNYMmlGMFZtRjR4UVEyWkNjZ3ZSMnBHQTFPSDNLZ1VvbkR2QW5oZm9sMFU5ZmU2VFZ1d1l0dnc?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "互动影游开启“百铲大战”时代 能否诞生下一个LibTV成行业焦点 - eu.36kr.com",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LWDk2Rkp3RGtqUDVTU1RMOE54WlJRcmlCOThDSEpJYTNYUkJyd0xNd1k5cU9qWGNjTm1CQldycTJBcVh0LXZlWjh1ZkUxbXNNT0g0?oc=5",
+        "title": "LibTV: Post C-End Trial & In-Depth B-End Market Expansion – Can It Become the AI-Powered Equivalent of CapCut? - 36Kr",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FdmpXVS1JNzJNcHZXemIySmVtdm5GSHdMUElrQTNsZEhxU1RnRUVOQWp3TjVTSndvX25GQnBZNHRsWElKaXd3dkdxbjVwS1pmR0FR?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      },
+      {
+        "title": "试水C端、深挖B端，LibTV能做成AI版剪映吗？ - 36氪",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95cmVtM1BObFI3VTVESkJ5LUoxWXl6MTNoQXVlUEx4TnhZY3o3OW1lMzEzZmZDX3pPSHl2ZlQ3Rk4xRE9wNThnWUZ2NzdzUQ?oc=5",
+        "date": "2026.12.03",
+        "source": "cn-media"
+      },
+      {
+        "title": "互动影游迎来“百铲大战”，能跑出下一个LibTV吗？ - 36氪",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZZ09Wb2Z3X0pjVk9vRXV6NG5JakF5cmtXQlNVWERJYnh2aUFsWW16MW9SV1phZjg2TGpLN3ZmbjMtdmZsaTVxUlNONmRWdw?oc=5",
         "date": "2026.11.25",
         "source": "cn-media"
       }
     ],
+    "heygen": [
+      {
+        "title": "HeyGen Review: I Cloned Myself Into a Scary Real AI Avatar - Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wc0pLcldDb1RubXVjSTdWaDVhRXc0d1h3TUNweWQ3bHBFUWwzY19DR29UX1hoZXZGYU90RlFlQmhfM1RXMVlwSkJibw?oc=5",
+        "date": "2026.11.30",
+        "source": "google-news"
+      }
+    ],
     "veo": [
       {
-        "title": "Veo 3.1 on a Single Plan: The Credit Table, Clip by Clip - techbuzzireland.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdDF3ZWFPLWVZVTZFY2pJS242WUItSVBwTk1fYU0xckZQZE02V3E5UVVzeEJVSWVKRWE1MHZyWjBXaDVULXU1SjFmRjJhLXRCeWpmc0tncjRobVhvdy1pdzM1UkFiY3BPNUhMb195ZFBmdTR2OHUtdlBhSS13cldQNWpKd0lLeF9lRFU1bEd6SmNTaDliQkN4OHlR?oc=5",
-        "date": "2026.11.25",
+        "title": "Denver said it would fine Veo $150 for each sidewalk rider and illegally parked scooter. It issued just one fine - 9News",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMmdTc3dNOUNPOGlfZFlDcmtfbmFmOXJOUFMybFRqZWM2U3kyS2x2N2ZiZ0hndmhJMEhoNFd3eXV3a1RWV2ZnRm9IbTJBZHFuaDBQWnRjMUZOZnF6b2p5RmZ5eHROVDM3WDhMTU5lN3VybDFlamtITkR3SFhyOW15ZGlZSVV6bkVmVUx6eGZ3QlVCU3dYWE4tNmJhOEd1OTAzaHhHd3V0SnJCQ0NYRWg4WnFaSmE2NEdpUFExdXU5R3BrQzN2NHc?oc=5",
+        "date": "2026.12.05",
         "source": "google-news"
       },
       {
-        "title": "‘They don’t like them’: Syracuse lawmaker ready for a new bike-share company partnership as Veo announces changes - WSYR",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGJLckFjb253ek1lRnQ5U3VYeFUzbUI0WDFxMTlPeElsTHZLUUFQWi1mUHNsM0dwQTh2QmUzc3JUZUJ6UXhjR0dNeFhNV0ZyNHZMZVNCeHVtOU14YWEtWlBTcGl5bzVGT3NGOEFab0x1Qml2ZWx6MGx6NnduS1MxMUZUWmNiWEF0UlJjdHV6VG5IQU5fSGxMc0JRc9IBoAFBVV95cUxQUkNTZHp2eDV3cUpyZ0E2TFozY2JMZUxfOC1vLUhDZ1pxeDN6RkwzNEMyYzZpLXV5cC1qOXBzQ0hMWXRMdTZmck1BZm5PNEU5di1hcW1kVTliOFJZR3JwV1B5dHNTMWxEX2lDTkZQUGMwVHNxSnlsbk14MmUtN2lWQUhSVE1vLTJxdlY5ZUJ6bEFtUkVDaEJQdGVIM1pmNFhO?oc=5",
-        "date": "2026.11.25",
+        "title": "ISSA VEO Conference Opens in Dallas - Cleaning & Maintenance Management",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LQmx2NUxEd0xpZmdBamFFbTdjT0FxMS1LT3d5YjNjTzQxOHJWcG5vUzlFclJkZTdlbUdIVWFmaDc1eDR1Z2g5TXlEZnJOMThfTlBsOWM3d291NGlnTlhtMXF6bTlySFFWeU1SSXo1SQ?oc=5",
+        "date": "2026.12.03",
         "source": "google-news"
       },
       {
-        "title": "Amaru Cloud Connects With Jay Critch for ‘No Te Veo’ Standout “Act Up” - Ratings Game Music",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOGl0R3hEbnJPYXg2TjV2NXJVNU9mN2xHZDhGR1FaMWhhc1lMcEFldEhQX2RGdWN3ZGQwNTBCaFBlLU1Wa05xYUt3QjREUGVjT0FrYUhWendxNXY4T1YwMWJwaFhzY0twUEdwZllBY1VIczV1d2MxZ1dockRBbmFkVXlid0YxRVVkUVE?oc=5",
-        "date": "2026.11.25",
+        "title": "Pika Enact and Google Veo: Two Different Visions for AI Video Creation - TechRepublic",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kdU54WUFwZU1ZbnhnbEVYUF9pNDFabjhMcDZtNFprTHMtRlFkbmx6cy1IZERYbmkyTG5vSEIzaC1RX0x5bE1FZjA3Y3NXZFdwUDA4OElWSTY0akc0bjZMckV6OFZIQVNoSDlGWUpmejBpRV83dmc?oc=5",
+        "date": "2026.12.02",
         "source": "google-news"
       },
       {
@@ -730,357 +777,291 @@
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTTBTZ3BUMHVjZVF0SWVObDdRWGlaamR3YlY4alBvYnBuM0xIaDB3NUVPRHFZNHUwVmtMbmtaZWRUNkdrUE1MWlZmNVF6ZEQ3X3JoQ2pjNWY4amxvRnBxWW1lUWc3Q2l0dzUySkxLa0E3YVVadl8wVlp0bjFUczFlV3FidkFVQVhuMVlEc3BmaFVhSVFKeEN1WlpRWVFwNWUy?oc=5",
         "date": "2026.11.24",
         "source": "google-news"
-      },
-      {
-        "title": "ISSA VEO Conference Opens in Dallas - Cleaning & Maintenance Management",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LQmx2NUxEd0xpZmdBamFFbTdjT0FxMS1LT3d5YjNjTzQxOHJWcG5vUzlFclJkZTdlbUdIVWFmaDc1eDR1Z2g5TXlEZnJOMThfTlBsOWM3d291NGlnTlhtMXF6bTlySFFWeU1SSXo1SQ?oc=5",
-        "date": "2026.11.23",
-        "source": "google-news"
-      }
-    ],
-    "heygen": [
-      {
-        "title": "Gary Vaynerchuk Launches Daily AI Avatar Advice Channel With HeyGen - Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWg3WWN3NzFQQVIwc0RMcXVwYnlnUFRaUU4yaXNzSUVhVm1NLVI2RngxQWxOZnBhY3Y3aGh2OUUtSUdEZjZoZC1UaDZpWm5GLW5MeTdBdGRxYzg5S1YzWkI4dnJaZ2UySUVCLTBVS1lLQnFFTDhFTWQzQi1EeUhWY3FrTWQ4bFlNdWtQNnNMLXI3Mjg?oc=5",
-        "date": "2026.11.24",
-        "source": "google-news"
-      },
-      {
-        "title": "Gary Vaynerchuk Partners with HeyGen to Launch AI Avatar-Powered Social Channel - PR Newswire",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHRGRWUxWC1lcG1WR2ZCa094SVVYUFo5MkxSeVJSMzU0WXN3SjRLRDBpNGQ2MzlzZUpkQmd0WThZSk9SMlowZ0x5a3MwRUp3SUwwdkVlRmQ2bS1Tc3VicUhuM0I2bzl2R2lNbm9jbVhncklBbTBCR0ZoRi1PdHFNaTZtZjFtQnZfNzYxRk5YcDNGSXVlbVBvT1BtZVBjR25nSS1DUFFLb3dka3VPdnhSY1B0eHJrdUlGVFRkS0lrUF9CandmTkg5Q2RQMHdodGJC?oc=5",
-        "date": "2026.11.24",
-        "source": "google-news"
-      },
-      {
-        "title": "HeyGen Launches Avatar 6 with Script-Aware Gestures and 2K Video - Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSkxSX0ZubEVnbmRXNE9MOGdfNk42RjBTaktaU01haV9NeGYtdE9jcl9rUGdERmQyU1E5WE1xYUYxRVFWWkt1WjZ6TnBpc1pEeVUzMmg5ZEM3bmJaSWk1T0E4Wld4b3lhZEhQUDIzdElKdFFPOGhEQWNYa3V2VjNYN3NoWk1Id0FsbzFNaEljZw?oc=5",
-        "date": "2026.11.17",
-        "source": "google-news"
-      },
-      {
-        "title": "Have A Question For Gary Vaynerchuk? Ask His HeyGen Avatar 11/25/2026 - MediaPost",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcm1HeWlmS25FR3ZTMHlJWW93UWNSb1NZOGlRY0llTkZtdWF4d2d3d2lKZm9wbjAwYlRwVkhENm93VDlvTFFDZUZjNnVmZ1RoZHVFNzg0dDJRWFdCRkJWaEpZdFA0ZVBobDBDcGcxRkNwOWItcEQ0UWltRUFpZV9BdEdBUXZpcU5VUmtZc0RPWWIzRTRHM2RtYnBENjJZU1NvQ3dzUGpHUzhDaWxDZWtISDNnYzF1clpHTmhnNUJ3bTE?oc=5",
-        "date": "2026.11.24",
-        "source": "google-news"
-      },
-      {
-        "title": "HeyGen Introduces Avatar 6, an Audio-Driven, Context-Aware AI Model that Alleviates Repetitive or Unnatural Motion in AI-Generated Video - Morningstar",
-        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOU1RZR0M3MXB3VWdyREV0MV9Pamc2SldyQXdpZ0ZZNFZ1OVlDYnlNcWVuZ3RSaUpSYnozVW1EajFYb0licWVPdzFmT2pIaTROUE1SZTMzZXZEdGpkYVg1V0JDR08zYTRTenBrUXBBWlVVSFlqZmZUSHhCY3IyZXQxVVRrRlllek4xOWRoZWs3T09iQ0w4ZmFqR0o3WUQ1Nlh5XzdkWGR1SjFsT1NPUE5nWkFXZ2thVFBIWk1nRXhQRnc2dmJzS3pkRlhNR000LUZTZGRXU2RadXNjWFkxay1sZ0N0OG1CUWpFQ1FzTnhQdzZNV1EwWGd0dVVaTjBfdmhld282QnR6WVQ4X0pFMy13YjN2OTlBd2dVLTdMVi1BZ3k?oc=5",
-        "date": "2026.11.17",
-        "source": "google-news"
       }
     ],
     "capcut": [
       {
-        "title": "豆包工作上线剪映插件 用对话完成粗剪字幕和包装 - Sohu",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTW9TNzlCeWRCMy1nTlZjMkp3eFl2OWg4YnlVZnRWb21VNEJUUldUOU53RnJYM1ZMTEUycEhwTm9STElqTG1ZY3ZyZ1NSRnJIVmxBUURfZ0docWZlQ0ZmZ3h3ZGdGRVRjc1ROcWtHTjFXdzZGd3kzNXo0eXNvdmcxWW9rQ0RBNlB2?oc=5",
-        "date": "2026.11.28",
+        "title": "剪映官方插件独家上线豆包工作一周，使用次数超1000万 - Sohu",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGxlX2xrMV9tbllwNmxGU0ROUTdlLUY3aklyNDNnLUo5V0NtUlJVTnBMR0c2VW9RVnVTN1lvdDh3ZzNvby0zZS1qUFQ4eUtib1pabzM5VnNYOXFUWWNHbHctVVpoVXAybW0tMkI3U2tnS0NTVUJ5WExnc0txMDZSM3FVZlNBbW5KZkltYQ?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "AI日报：豆包独家接入剪映；腾讯混元发布 Hy3D 3.6；月之暗面开放 Kimi 科研支持计划 - AIBase",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1weUNxaHFIc0ZiSzZfZU5OWjJQbnU3TUpRczV0VzNBV1NCR2MydlFKRHcyNmJyR1lWV1JMWVdUb2Z1Z0kxYmhhNzNNcGEtWDA?oc=5",
-        "date": "2026.11.27",
+        "title": "剪映插件入驻豆包办公，上线一周使用量突破1000万次 ｜#AI资讯# #剪映# #AI办公应用# - Sohu",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVExfSnFfVTJISHFNLTAtZTlHSWlTbEJOVjUxYkZfbWU4WGhRSlNsenBDVFBid2Vwc3BlQ1VOMjY5RFc3OEVFZzU5NXUzRm5Ya2toSHRjUXJ1QzktTnN6b0JzZUx5aXo4dnJobk10eXA3Z2pnbndIVVRBVFJfOGRnaFZJNklkNnE4S0dCbA?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "豆包工作接入剪映官方插件 上线自然语言剪辑功能 - 品玩",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54djVabHNUNE52TFhIdGJwSEc4STRZaXVqRGYwMlRrVXlzSk9RZlFQbGpfWUpMX3dEWGE2N1RrOEhnSU9RdndINg?oc=5",
-        "date": "2026.11.27",
+        "title": "剪映官方插件上线豆包工作一周，使用次数超1000万 - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SVFRlZGU5ak5SMVRBVlhCMElXTGx3MHZlWjFDX1diMGZzOTVtS1UzaThQYmVtSWtSUVZETXJfTkliTFZQN016NEhuS2djTnFLeGFjMWRMXzZWTkVyRWtjN0llbV9lUQ?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "剪映视频剪辑显示器推荐 选对高效出片不踩坑 - 手机搜狐网",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcDM5OGlqcHlxblpGWGY5d0g3a1luRWZtU3hfVW1KbFM3elF1YUxBckR2UUVyVWk3bl9xVmdqUDBHd2xPcXdZMkVUaEpSbjZMaVJPbW5xUzgxSUxlSDdZa0ZXam4wTnNoTktTWGI2ZnpiY3FHa1gxZS1fUFhYZEZaQ245Mk9OaHk5?oc=5",
-        "date": "2026.11.30",
+        "title": "剪映插件上线豆包工作一周 使用次数超1000万 - 电商派",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KUnhrYVJCOFBjajBRQjIzazNETmlxNEJHUE03Vlp2UmhCa3FVYWxVWWxzSlhYLTkwRVRIc0czVkpteXpIZjQzQzNlaVAzOE51RnczUkl2ZnR4RjY3R0MtWWIxQzU?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "剪映 - 网易新闻客户端",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CcW4xUEZrZEhNRWNnQ2xreGZuT013WWx2c3JHd01QT296czd6Y1EtRDVaMzRvVzN1d0ZMYmpBTDBBVjIxN3A4NVFlUC11U2l2Yk5r?oc=5",
-        "date": "2026.11.29",
+        "title": "剪映插件上线一周破1500 万，口播视频剪辑能省不少时间|刘星|豆包|剪映_新浪新闻 - 新浪网",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uTldBZ1B5b1JOZ2Y3VkkxdGJ2Wkk4bTRIbUt6RFdCcWs0VFZrY3pmcWFrenNGc2pmbUh6eTNiZlhWcW1kX1FDRlZqWjl0MGl5N0FvMVNiNU5lRUMzVFJDcDRLbw?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      }
+    ],
+    "suno": [
+      {
+        "title": "China’s Migu Music launches MGC Music AI model to rival Suno - RouteNote",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS25zb3p2Y3BfNG5OdWwzUU8zR0s0SFV6ZFFZc2Rja1k4SktlUG8xcndlQ2ZaOVdSdFR1ek9IQ3oyaTRMb2dMN2dlRlhSblhzNlNRNEJhMi1ZakcyUzRZUHgtMzJIZThkQm5INDJLOElWSFk1VFlvT2M2WVZIUHJIWTMtUlpRWk56TE1rUDJLOTVQZw?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      },
+      {
+        "title": "Suno Launches AI Remixing for Holiday Music - Billboard",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2IyUUltWUhrZ3plTUtrRkZTdzRLLTRYcTRjOG9VR3pLbjBNdnFqYVBzVFVndzZxT19jUng3ak1oczRaYVlPS1g2a3IwZFZjb3JmYUZsYmRkclBEdmM1b3RLUDhQSF9Ca1hxc2JMeHpkWkFGTHBaZEptUmhJcE1LbQ?oc=5",
+        "date": "2026.12.02",
+        "source": "google-news"
+      },
+      {
+        "title": "Kenny Beats Challenges Suno CEO to a Fight - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkswbGNfRGJKd2VtWjEwSFFGVnBOdkNKbE1IV2dDOE4tWkUzWkhYdVlPT1lVZk9UZ2lwWDVpUURIeVZ3Y3BwN3VBLXJFMzZOdk5ZMTFHbnJld2piTGF4WnJDcXkxTVBOLVVNbjNzbFI0T3I5a3ZXT3d1M0J2dEhyaVVac3dZY2s2eGs0ZElQanhVZHA1blhIU3pWMUViZw?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      },
+      {
+        "title": "Suno Hires Former Ticketmaster VP to Lead Songkick, Years After Hacking Scandal - TicketNews",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRS0xRkVVcnk3X0Q5cEVCalVUZDhwazY5VGlCWjlpOXJkMlhmaTJITGo1azA3ekZ1YURYZU5iV3hCckN3aDBrTEpqenFUUXVBekMxNnlPaWx0ajBibmNVbmJnb3Z0WVpiMktZZ0xEQU1JU1doMk9Ba2J1cjItYUdQUU5PUXRXZDU3czY1OG9PajhiUG8?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      },
+      {
+        "title": "UK Group PRS Alleges AI Music Co. Suno Violates Copyright - Law360",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnB1RmRiTUF0VG1uUHptdGxyemxhR3pla0JWajI2OUtIQWhDLV9taWtxY2lXRy1GWi1DdVduWV9LRTdBU2lGZ1NVdVVPLXVXbkJES1VTd0pYTmFrUTJfU1VSeVZidjhkVkdoZVo5cDRLYVFkaGpXaXpQcnVPVmhmOGF2M3luTUNQeTRDWE96aHNoNnN4dFgtZnRRXzLSAVZBVV95cUxOaEh0Z2tnWW5lVm9LdTRlR0tKUHNoSE5NZFlxX3plLWZZd1RxQWtLbmFNbnNoZURvTjFqVng3SXJmVmo3TVlaNUlMczFvYnVrYS1ySGg4QQ?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       }
     ],
     "udio": [
       {
-        "title": "I Tested These AI Song Generators in 2026: Suno vs. Mureka vs. Udio vs. YouCam Muse - www.perfectcorp.com",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmFlQ1gtTUN6eEV0ZW0tbUh1RVJINW5QWjlRS0xqQWVzTVl2dzltNU5yWnItLW5xcHJHVUI3MDhzSjdwZkY5ZkVHcnRZQ01RemxuajBOeDlCS25oelNkS0gtSnFqTWd4MGlvRjYwNGg5MjJ3ZGVQOUo1YUwzdHhVMi1pcGpFQQ?oc=5",
-        "date": "2026.11.28",
+        "title": "Udio ordered to hand Sony Music a sample of its ‘prompt and output logs’ by December 18 - Music Business Worldwide",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeFpWQ0l4Y21XU19RMGd5SWp0M3F6R2JYWG45aUk0eHFyUWJrYzBweW15RExpV19DeU5aUmdqQ0dscGZyRXcwRU0za2IwZlJaQVVsbE9fTmhMaHR4S0tTTU9sbnhkb01EbUZLX3FiRzJHb096R2JEX2g2N2NjOWktMEVnTEZSVmxWbWxWSzlVbFVkMmNQVUFwRkRTQzBONkhBVUNXUzVnalZycUMwa3c3WTZpZGNmcU1pbTlfSmU3QkFxZ1E?oc=5",
+        "date": "2026.12.02",
         "source": "google-news"
       },
       {
-        "title": "Developing Music Lawsuit 2026: Suno, Udio, Sony Updates - LawFold.com",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00bDNnRm1mX25tRWROUEZLa0wwWTFzbVk5Zy1vUDhzYVdUM1hiX0E3OHFNeDlzN1p2ZzlRTXphUERuMWhsejhma3pEdFVuMFJuVjlTR0xMX3BLS01xckFZ?oc=5",
-        "date": "2026.11.22",
-        "source": "google-news"
+        "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
+        "url": "https://news.ycombinator.com/item?id=50713441",
+        "date": "2026.12.01",
+        "source": "hn"
       },
       {
         "title": "Audible removes download option for purchased audiobooks",
         "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
         "date": "2026.11.28",
         "source": "hn"
-      },
-      {
-        "title": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
-        "url": "https://github.com/BobClawblaw/torqwave",
-        "date": "2026.11.27",
-        "source": "hn"
-      },
-      {
-        "title": "Union Vote Fails at GTA 6 Studio Rockstar Games as 75% of Devs Vote No",
-        "url": "https://kotaku.com/rockstar-games-union-vote-fails-as-75-percent-of-devs-vote-no-2001000621",
-        "date": "2026.11.27",
-        "source": "hn"
-      }
-    ],
-    "suno": [
-      {
-        "title": "Jason Isbell's Suno class action gathers pace as 16 more artists sign up to suit - MusicRadar",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNk1OM3Zna24tQ1p5RGtENGNqVi0xSHNyMWpxYWxIdi1PUFc2ajZBczUwSmhBbkt1NXgwRzF1cEVGQ3hla21uNkFBc3VyUjh1TFFTSmtnU3BjSk12clF3QUpiWWlLZFlxbmdnOTVtX1hrRFc2U08xRTE5LVh1Umh4VkhhaUFNWlowWmxETTUxTWFHNXNtbzZ2S0dFcF9jcmZTM1ZJYlpfb0w5YVByNktXeEdELTFMcENFRmJlQUp3?oc=5",
-        "date": "2026.11.28",
-        "source": "google-news"
-      },
-      {
-        "title": "Is ApiPass a Good Way to Access Suno API? An In-Depth Review - Nokiamob",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOck01eTFVMVBXZm56dDZwODBnRFhRenc5X3RoektLaFNDT2NCX3pRQ3c5Tkt1bFAycmIxYkljMFV5eVFNeFA5OHY5WTBrWDVBbEVvYlpkVzlRWjNOUDZWQWhKTTRFRFFQRktpcUptbjZFelNONEUxVVBDWWhZVHVlcmR3OGpqY1JjVld2TzBzVnZQMDFpOFhz?oc=5",
-        "date": "2026.11.28",
-        "source": "google-news"
-      },
-      {
-        "title": "ElevenLabs in early talks to raise at $33B valuation – more than six times that of AI music rival Suno (report) - Music Business Worldwide",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObmJBOWg1MHg5TVoyTUotUGxDbGIxeUNSMXhFa2x1MUloTW9CdURCaWlRaWJDd0xKTi1hUXZfZDctTXkzR25PQWRBQjNPSnNwbUVvUFM2azlKWFhwbzFLNEpRTnVxSHlOTDU0cXJzZm1OaEpmbzNManljbjFFSmt2QjctUGhjODhQT2hmSDZXWENncXZHdXVJT2Jmbi16MWhncENwOThSa0lkbTJDYnRxblp4ZTQ5eklRbU9YLVZubTFFRTh0UjlueGt4WmVXcVQ5c0Q2WjBDRTR0T0tybUg0?oc=5",
-        "date": "2026.11.26",
-        "source": "google-news"
-      },
-      {
-        "title": "The Chicks’ Natalie Maines and Willie Colón’s Name Join the Fight: Suno AI Lawsuit Swells to 20 Plaintiffs - The Hype Magazine",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWV9ISm5jNnRuV2czNVg0a2RXN1NJV2hVSnJyZzJubXdNd09qbTNtM2VnRVVPSG1CNTk4NnhDdUFqMlBrWDF4SWtFWEtIMHFKVjhqVGJ5ZE1WVDc0WTZrUmExT1NQQl90ZDN1d0JnVDdNa1d2SHNMbkQxNXJjT2NiNktWaWR3Q3JTZTJBUA?oc=5",
-        "date": "2026.11.26",
-        "source": "google-news"
-      },
-      {
-        "title": "\"I'll write a prompt in Suno and I'm already a composer?\": Artem Pivovarov quarreled with Mogilevskaya and fans over an AI song on \"The Voice of the Nation\" - dev.ua",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ1lYTi10SGhTNlZoTDBxYjhCQXF1Uk1xNUY3NHYtSFV2WGdySFh3Z1d4ZWFmV01waXFfQUtvaDZZUmh5LVVpU0ZyWXNkYktaWTVpYWtDSzhZR2VsV1lQWEdYVHRId3JyVHZ5UVZrd2daRTJndzNraDZ2aG1uZVp0NEFpS2pzQXVyS2R1Ty1paGt2UEFxMDhjNUFRVUE5YmpILTYzN0dIZXR2QW1EV2tKSzNWTDBaWW4xVG1tQzVwUUZEcGRxTktBVm0ySWpRS3VLQXNSOEM0VXA3OXpJUG1KRFY5YWtCd2V2M1dERXhKa0x6dFZEWEpjd3lZd3VJOTlx?oc=5",
-        "date": "2026.11.24",
-        "source": "google-news"
       }
     ],
     "elevenlabs": [
       {
-        "title": "ElevenLabs launches Scribe v3 Live Medical for healthcare - TestingCatalog AI News",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUGVSWVFfaUs2el8taGU4UW5WODI5ZUgwUTBqWTRCTWZUV191MXNVVHBla0dueVBGMHlMSlJBSmh3ZW1nVVBES0FIdmtqX2t1RE5ocm5XTFBsaGpQeEdIcEZBMi11c21mbVVrLU9maWp3UzNsZXJiWXRmUmhzSnFFdjJ5THJMVEZ4UUlZYXRNOUZfdEE?oc=5",
-        "date": "2026.11.18",
+        "title": "Stripe x ElevenLabs Daytime Café at Verci (EOY Edition!) - Superpower Daily",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa0x3YW53aEl1dDRMWWtjSDlLYUpxXzJJOFNXalZtcnZlLUNDWFUtTWx5XzB1MkpyV2lENEJKb29uanYtV0dqVklDclhlSDE5bldKeWs5cWtIcThLVGU0ZVpabXh2OHEwWERFVmdKeWhNeThxSXkzUEJydHhPT0dsdDhLY0I1MFZFbkxYS2FvY0ZMTG9tYWdHY2thX2x0OGJmZVJjcDFNbDU3Y01JLUlVQUdwejNWZHZydkFwNTFNb0ZMQnc?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "OpenAI plans to wait until 2027 to list, WSJ reports, as Cognition and ElevenLabs seek sharply higher private valuations - CEO Economy",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQnZqTmpwRjdsZ0kzSkVYRW1oTTBEUWhPaXoyX3VqWGZHTk5tMGUxX1UyVFprTGJadm0zNzNvUVZPMEpudVh2VFF0VlphUDliako4Zm0xOVlxMmtIaEZIbUVKNVZJSnk0aW9GTXl0c25qLVZ1UVdtS0JOX1lXQmpsRjduOXh1WHA1RDlUZnU1QTdmNXV4?oc=5",
-        "date": "2026.11.29",
+        "title": "Seed TTS 3.0 vs ElevenLabs: 58 Elo at a Quarter of the Price - OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hRWxwZmMxZGsyRzNuQ2Jqd3JHYlU1NlJzWmpGM0lPT1RyNXlkcHVaSnh3TEJpVktTdnAwZjFhY2ZMY0tzTi1CZzk3QjI0dFM1NEFsWUN0TVFZLVhpS1dMczg4di1VNjZp?oc=5",
+        "date": "2026.12.05",
         "source": "google-news"
       },
       {
-        "title": "ElevenLabs weighs raising new funding at a valuation of up to $33 billion - jawlah.co",
-        "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9Gby1VWWxjbE1JbzJjV3J2dkFLM1dhOGNlSXJsd3c5ZHdYemo3ZGRvRm1IZXVsZWRHZkNTWTQ2OA?oc=5",
-        "date": "2026.11.29",
+        "title": "Nothing taps ElevenLabs to transcribe calls on its Ear (note) earbuds - Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcURMTWV5MU14UEpWZHozYVJXS3hzOEgyN2VmdmhUVkdlR0JnQUNkZXVZTGZyaDlnQUtjY0U2cm82Vmp1NHM3Tm5vMEVzQkIyanVEaXFpbFRDUVRzQjB1cUptdVhwSHh1bXpwWjZiRktHcHZkUXRJT01iOG4tdHNSWkFodGRMeHlaUHpRNnhUNHZmX1J5N1JrdWNYRm4tNmV5X2tv?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "ElevenLabs to buy Japanese voice AI lab Kotoba - Outsource Accelerator",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZakNNTUF1R2p2dnBZdW9Gdm41RnB6NUpram1pdHk5M3VlTEVMUGN1YzA5dGp6QnBoMXhIN1RuVW1ucmtQR1VVc2NxOWhMelNHUVFkbmV2VElvOHNwSU5Eb0s4OEFDV0pORGhMaTFadXh2eFpOTWlJ?oc=5",
-        "date": "2026.11.28",
+        "title": "Aschenbrenner's letter, OpenAI's hard raise and ElevenLabs vs Stripe: Lemkin & O'Driscoll weigh in - Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbFZhSy1hYkVHaGRfMU1iNGxUajZtdTdDUGFSaGRva3AtLUVGaTZpU1FpSzFrYnBJbmo1dlgyVzdwaE1hTWIyZnVDR3ZsUGhqQVpoME04LWNrdFBVY2xyMkFnc3lFMXI1ZDdWVXQtcWhpN0JoUEsxLU1SbFZrT2o4Z012X3EydXlaMk1sZ3E1cmppTXhKRENZWEx2T3h6Q2Z4YmRad2ZzU1VJZUNqUEhQeU53cVlNVGgwLWxCU3ozd3hReHZkb1c0?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "ElevenLabs Eyes $33B Valuation in New Funding Round - Briefs Finance",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX1VaME5IRG5MVklGWUN0cEhNNzJERXdVb1dtN3JHRWlxQ3ppNlBIZnhJVmZuU2hRcmtJS19oYjJRZ1BGXzhnVjJ5VDZ5NUV5ajc2ZTQyaXFjaVB4b0RQVDk5YWFpNFNTckl0OU4yTzAxdllYNVdfa2RLMXFMdFhod2V3SVlQVndpbVNvZzNFOG4?oc=5",
-        "date": "2026.11.26",
+        "title": "Fish Audio S3 Pro vs ElevenLabs: Model vs Platform - OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBldXo5cTZ4ZFk0T3ZwZFhfX1ZMNUxsTlphMS1paUUwdDJTOWVQUU4zQ2VzcFl1SEx3SjhXOVJIQmtqRzRzRzZoNkNNXzZqeUIxcUo4TDI5MHQtNURzWDFTOWRrT3RjdWVlejVJWm5NNA?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       }
     ],
-    "murf": [
-      {
-        "title": "Murf AI Launches Finch Speech-to-Text for 11 Indian Languages - Elets CIO",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQTRmQTFkN3AxNXVfUjczeC1iTW5faWhZdjNIeGNqWDlIUFo5RjJGNUljRTZTNnNja2NLVUl5T29RX3ViemJvQUh4U2pNOFhiMklGYmdudzFqaGFlSEhuenM2TWN3VFVyUnFTdGZ0dlMxZ3BlLXNaMnBtdkdndkZmRTJEVG9Vc05UeU82Qg?oc=5",
-        "date": "2026.11.26",
-        "source": "google-news"
-      },
-      {
-        "title": "Murf Launches Streaming Speech-to-Text Model, Claims Top Spot Across Every Indian Language Ahead of ElevenLabs, OpenAI - TheWire.in",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSFkwTEEyekp4MTdtaXdiMVhrU2E1RG92YkFtcGN6OWU5ZFY3VXplYTJvZ1Nwa1AwZTNyM1BkVXFNZFFCUTdCMnE3YkkySGNvSl8xMGdDbmhRVVBfRnVObHFNazFYbnhRT0lORHl0MkJTZFBpTDNTS1VnQUNxYVo5ak9UVHU1MXl1NG5lSk5ZZmJhamN6MWNmXzJTcFZteW51WGk2U2pBdjhKUktzdXlGV1BuRUVheXpVMksyR0ZSRDk0U3ZmSWxPMzh0bk13ZXpGcUlqMkxublBRQzVyQVBkMGl2dUhWSWRlRno40gHwAUFVX3lxTE82Mnp1VUNIOS1oZzdocFczRVo1Qzl6N1Y2Y05YR3NfQ3d1M2poVllMcXZMMGlwU2xHQ3Mzb1BrT2phWUk5eFJOZHJ4a0pNSWF1SUZOcXJpaUhFZ2QxalNrak05Q0tmeE1KM3Y3TFlxN25ORUE2OS1GN3Rrd3M5UlB5Mkl2c0k3R2dGamtfUUNXWUNTLVVDa1J4TFJ5YUZqdTMwcVQzQUp3cDEtbXRYWVZER1JVLVF3NmpfUW16bmpVN2Zub1lMd2g1bnBwNFRWWHliNGZnbEwzdHZZUGYtMUFxNUwzQjR6ZjczRXBVOGhoZQ?oc=5",
-        "date": "2026.11.25",
-        "source": "google-news"
-      },
-      {
-        "title": "Murf AI launches Finch tool for live transcription across 11 Indian languages: What it means for users - The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdF9KSzVEeE45WlVSTy1rcnh4a2FvZ2R1U2x2VzVrSnRjSjdNM3ItdTMySy1xNl9TajdKaUhBRENsNjB5QzlLd3M4aXVnVGxXcV8yUkxndzlNRE9fZ2psUDlFRWZSalRrNzdhZmw2cUx0eGVXWF9WLTZBWERQUEJCcXZEZEw2TmlMNmJFaUREaWw5c1BJU1dmbEtIMWI1VHNDUlliN1ZxbHZPOE5XVUtmQUFheTh6X0M0UEV4clJFQkFxYkhLbU54WHEzVzFORHVzbUd6SWVOUjRqQzNfdmxSSWtYWjltZUhtV3U2YzZDVFZ0MEREdU5OUGZmcHYzUm5PM0F0dXp3ckdCUdIBjwJBVV95cUxPdFoyS3k4S3NGMHNHeGt5QS1MVk94N2NuZHdiSGNzNXB3UkVfREtEQ0ExOEExTVpCcU92dll1TXdmODhJdFZodWJQLUJZNGEzZFdMU2l2ZU9EU1M3QUpBdjU5ZVdYTjktVGMtZ1dyOHhsbFVIVm5BQmxSLTQ0SFhrdWJvekpQQ3VQeUNhZlpXY19zaUdNa0h5Zm1QSWc3dHF4TXNHWjdwTnBLcGNsLXVlRHI1bEtzUDVhRGc3NzdxN0pfQmY5ODg3Wk9jeUZnajBva2VDN0xDZzE4OTFZMVpMcjM3SFgxWWhfOW0yR2xweHRVUzdRLVZ3TXZ4QmlMUXV4TmRxYkdlY1dFVXJUNnQ0?oc=5",
-        "date": "2026.11.24",
-        "source": "google-news"
-      },
-      {
-        "title": "Murf - 2026 Funding Rounds & List of Investors - Tracxn",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTUhKd052WlhYVEM5U1NTUTEtM2wySGxnRHpFTS01QWZXcXd6TFVvMWRlSlREd3d6SVBvMWp6MWkxZURXbUFJY0pSd2lhREVPd1dIRHhQOVFxa0pyT2Mzd2dGUV9iRWpMYVd3MWZ5Z2otbHN5aDRzb2tsemlEVEg0bm9acW1RX2ZGM3lETGZRTHh6LXJHZVR1ZnYyT29xSXpSaWxXcHBB?oc=5",
-        "date": "2026.11.24",
-        "source": "google-news"
-      }
-    ],
+    "murf": [],
     "adobepodcast": [],
-    "krisp": [],
     "tianyin": [],
-    "stableaudio": [],
+    "krisp": [],
     "fishaudio": [
       {
-        "title": "Qwen-Audio-3.1 vs Fish Audio Drama 3: Price and Elo - OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tYWZMVUxxSTk5Mk5WV2FHQTVXeERLRTk2b1BWU1QySDgtVnBKWE02MGdOQjBQbmc0UlpJNktyOThnX3hLYUE1SzhpNzVjTFJHQ2drYUMyQmlORHlXQXdfMExmX0dGRmRJVGRtX3pFM1dzSTY5dVE?oc=5",
-        "date": "2026.11.26",
+        "title": "Fish Audio Launches Transcribe 2 for Voice Agents and Recordings - Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUTFaUHpySkI0R25PbV9jMU5vaERvUkJkTEhHRmg0R1Y4VmtJMkFtNzk2cjF6aVc3cFVkRTVGTWdMbGN5ZEFZV3BmZUJndnVVczM3cHVLT2lXV0VKVDRPcTFZdzBPdGhIOVZFNGs5RW4zMDlYSlhJYkd5SjlEdkZSZ25Icmhtem0wS2hDTTRIcw?oc=5",
+        "date": "2026.12.02",
         "source": "google-news"
       },
       {
-        "title": "LingSante-Live vs Fish Audio Live 3: Only One Is Priced - OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SZjRRbVRWb21ONjRQRHBGdENDSU9YU3pxdl93RWNxNzZIaHZJLWYtaWZBV3BPVzVQM3dKa2Vxd2lmaUNUVkFUZGZiVWhCQlZlNnRGVHg4cmF5SV9EV1hHNlFFU0NJUmtKMmxoXzBRNEJMcWtG?oc=5",
-        "date": "2026.11.25",
+        "title": "Fish Audio Launches S3 Pro to Improve Voice Agent Pronunciation - Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOczhJYUJVa3U3WmRub2VXSzFSUUMzTHFsSnduaFhsR0d1TDdZVXY2VlR0S1E1OXljU3o4YVRXVTdYdTBFdTUtajlxR0kyUnBIZmFnZ2ZUOW1EdFNCUlFkTzIzdmVxdFpEak8tZ3pUcUEzVmNLOTlfYjRZb004dzhkdUdfVW1qMmItX1V4VkNR?oc=5",
+        "date": "2026.12.02",
         "source": "google-news"
       },
       {
-        "title": "Fish Audio voice agents for customer support - Dynamic Business",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWlyUFRzZ09qQjdPVUdaMHg2ME1ONTBfTVhzTFI0OF90T194ZV9ySS1KRnlUTDBjNkJwUkM0ZXhyUFFqTUJkRGJNMy00X1k3VVF6bURwcnpFVndJcW9rZ3hOTGhrdjluMHVMOGdLYXF2a1IzdlVYazlxQlJ1TkNaQ0Y2cGc1R1kzakRMMmUzaw?oc=5",
-        "date": "2026.11.17",
+        "title": "Seed TTS 3.0 vs Fish Audio Drama 3: The 15 Dec Price Cliff - OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CVU1jdFJRYlp4YzNWZDJJZHltU3I1Vzc1SFdhVDFITWVwZDQ3bUhMUkoxdWdlMW1DZGhTdk9iZnM4VktkVlduR3RhbUtGN1NQVUlOeXl1SEV6YUhCdE9xR01qZVpSZVBHSENzbGpROFNvS2s?oc=5",
+        "date": "2026.12.05",
+        "source": "google-news"
+      },
+      {
+        "title": "Fish Audio S3 Pro vs Ming 3.0 TTS: Rent the Voice or Own It - OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iZWV4WkNtQWh1SGMxN085V3dhdHl3YmNIVkRmc2MzUFk0RzNiSml4blEzSV91YzRlbXc5V0lsZ0JMb25CT2dBdUNaQVNtSEg1RVh4S19lUU4zN2ViSkt6Zzc1dzQxblYzWjFfd09INVdGUQ?oc=5",
+        "date": "2026.12.05",
+        "source": "google-news"
+      },
+      {
+        "title": "Fish Audio's One-Day Voice Stack: S3 Pro and Transcribe 2 - OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM3VOR3lkT21ucHhta0xnU19xLS1MNU1QdHRGblpqVHRrdENrY0E5T3FmVmNHSlBTaEp0XzByTGUzc2dfTDF2bjJPV29MblpRUDdMUTljRFFqaXUyeVlyZEswVHh3bXVScGY5MVJxRGUwNDJoM3JwOE5EajcxZUNrUw?oc=5",
+        "date": "2026.12.05",
         "source": "google-news"
       }
     ],
     "perplexity": [
       {
-        "title": "Perplexity Launches Time Machine To Test AI Agents On What Was Known At The Time - Pulse 2.0",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORUFpeUpYaVZ5d25KSTd2YkxCSy1wa2c1dl9ocTJCRFphcGs3cXBvNUJSVGlySDE5YmN6ek5wWThuM2owek1FRzczMWg3NUJ5MERJeUFvbDN6Uzg2MVNmeUZMSnlYSDZoZGNoYWVvVWw4M0xrSDNpem56TkVCWWVBTHBlelJzS2pKa2ZDUDY2N1E0dDV4NS1LR0twZVB6Y3d5cnc?oc=5",
-        "date": "2026.11.30",
+        "title": "One AI Agent Fired Off 48,000 Requests In 13 Minutes. Perplexity Says It Stopped The Attack - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeTR2dlhsNGFWNjA0YnhvMkE1NGlXZEJQM016TzRXbjJDZkdpY205NUlEeFZEQzE2aUhibng0NXp1X3ZCQ2xKclBBaEgzQkVLZFd0X2FzeVR0emZ3bmFVdHpxUDVrRDJab2s1TEFXcEpqR3BENlB1RFNHb2tlc3N5VGhzOXpROWI5NlRnZWZCVXB4dFVSYm5TeWdHcklwRzVZcmdOc3ppNFp3ZFp5dmJ2ZHdKcTlzTHYwSlpuSTJTdUo3OGFrb01fZ3puZkVONkxTLXZlQW02LVFUVmVGYzUtbkx4MzZGcTlH?oc=5",
+        "date": "2026.12.02",
         "source": "google-news"
       },
       {
-        "title": "Perplexity Launches Orchestrator API for Failover and Model Routing - MarkTechPost",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaE9mM0hja2RJRkJTZE5RbkE0aTdYM1BETkRacmRxTzVxVFowY0N1SDc5Y0pMdmdfeHo1X3FOUmZaSXZpaTF0R19SYThuaTl6NF9UQ1dIeUVSREptYU9jSE5FV29iX2QxZkNQWndVT1JBNlMyVmlMT3p0eW9obzRFbzhBWEl6dGQ2c2ZfNlRxT3NBQzBRWHfSAZYBQVVfeXFMTWhPZjNIY2tkSUZCU2ROUW5BNGk3WDNQRE5EWnJkcU81cVRaMGNDdUg3OWNKTHZnX3h6NV9xTlJmWkl2aWkxdEdfUmE4bmk5ejRfVENXSHlFUkRKbWFPY0hORVdvYl9kMWZDUFp3VU9SQTZTMlZpTE96dHlvaG80RW84QVhJenRkNnNmXzZUcU9zQUMwUVh3?oc=5",
-        "date": "2026.11.19",
+        "title": "Amazon’s Legal Fight With Perplexity Takes Another Turn as Judge Tosses Key Claims - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY0ZBc2JDNGtmTDZ3cFMtdkJzbEgteWNTRm9oc1p1UFQ0UGNUOUxoNHM2TUpCSEpaSUpoR0JBVFdzalNTVV9sd1hzQ1F2ZDJoYWwwSThHNEU3dG1SU21nSi1Gb1ZXRzVvZ0pkcUhsTUluenFzdjFvNFBJT2ZhNjdEQlJxZ0otcFplc2lTdkgybFExOE9nOUZuZzlBaGk5S3QtMDdGeWN4c0hVTldwbnp4bnp3c3FUbWtsM3p2cFhpVUVWVVRiZ1A2emxhWE9RVzU4RnczMnJtbnFuTVdHR2c?oc=5",
+        "date": "2026.12.01",
         "source": "google-news"
       },
       {
-        "title": "Perplexity Time Machine API: how snapshots work - NeoTeo",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlVld0FnZnhGcU1LcjFsZ1RHdnRuaHR6MGp0cjFtTFJ3NURMdnRCQXFUbkNBNlFGX3hJalFHR19fV2Z2NlpJNzhDTXdWeHNUQTdHMTFqTlI2WHRqc0ZQdlI5U2hWa3Z5NDRlbzJBSHIwYnkzOG1lWEthTC1yRko4ZC1aU1c?oc=5",
-        "date": "2026.11.30",
+        "title": "Perplexity AI XRP Prediction: $3.25 by End of 2027? - Cryptonews",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ3diUFlyUmdxWko5MGpSNUdXOEh3RkpmVkc0MVc1dVNhckItajhWUnFKQUdjZjNVRGVHQ1RJZkd6WTYzaVZFZzFNaWRqNDQzLXprQ3E4NFFZeExHM1BRMTBBeGpYeGtvdEZPSDM0TjRuT3RSYV9tamJidE54Mjh4SWV3?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "Perplexity: Agents Use 70% of External Tokens, Search 30% - FourWeekMBA",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlg3cmlueFFDM0NyU0d2RUpGNGh4QmZCdExGbU4zQmpnWlJQcFM2SVE2bjcxSjZ6QThGZk5vVWVCUm1RM09wMzdtcGFCTWZvR2Z0ZFZLNEZWVUVzYTdpRV9VT1hfYzlnRE51U1p2R0FhOEZDVlFGWS1YZlBoOEttLVNGcmFlSUNl?oc=5",
-        "date": "2026.11.29",
+        "title": "Autonomous AI Agent Cairn Targets Cloud Credentials in Two-Week Campaign Against Perplexity and Peer Firms + Video - Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5acllQcXpqcGgyRzI0cEo5amVSekdoV2lDdkUwMFlRMEwybHpvSTgxUEppZU5HaGhNVWVB?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "From Loss Curve to Decision Rule — Perplexity Series Part 4 - Medium",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0M0QWhZSEp5bkl6dWpMYVY2WUdXVnhqSjMzVDRIZ0ZVRVhGbkR0Y0Z6OE5FX21WbExTcy1mSkFuT3hpQXF3czRneFlYWjJjaXpodkU4NVlzU0xnOTVGVkpKaGVIeEhnTHVlclZJRnFQTzNMN0xFVmdCQVVnQU1fMHNfRmVoVzRvNzFJeUI0MXVTM0VrZXdTei1HbUsya3k3TlhzMw?oc=5",
-        "date": "2026.11.29",
+        "title": "I asked ChatGPT, Gemini, and Perplexity for tech gifts under $20. Which AI found the best deals? - Android Police",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOXFxYVdoQjJvdEVhcDZqYVBkemZaQlhLeDJta0ZfbVBrNl9wdzVnYmhPM2JZWk5RbkNJenRNOWhFdzR1WlQ0VjQ5ZEw5eVpKSmVIRWVwWXpVYTdIRjAtYjF0c0ZwR0dZT0lBWThPTGlXR3NaWElKSVRrdnhNbDV3THRlMEJ6c2pSVmtIdjJjZzkwLU50eHU1cjFoNDJMLUR4QUZBd2RtMW1NcXRBeGRTYVpCVjdlVkpQU2RXVU4wei1EdnZCMWt6eXE1cmE0aGNIdHdpcm5raUtvWlM3THc?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       }
     ],
+    "stableaudio": [],
     "metaso": [],
-    "phind": [],
     "genspark": [
       {
-        "title": "Genspark launches SecondBrain VoicePad, a five-button AI gadget for hands-free typing and app control - Yahoo Tech",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGtaVVRnZjBuUURHVlh5S2NMa0xTTC1aQXhOX1JjOGNWZ2JCNkJlRjZXNExobEs5YTJDWFJqcEpUamhLYkFKVktzMHN2YWE2SU1ENmQ5RVVTSl9haEYxSFZiZFZYM2ZXNzJrQURxTXZ1eTJOOGtCd3JNbVJENkhrRWdpMTd3UV8tY1kwT0xBWEpNb1NocmRCU2JtZ1BBMTJM?oc=5",
-        "date": "2026.11.27",
-        "source": "google-news"
-      },
-      {
-        "title": "Genspark Launches SecondBrain VoicePad, the Fully Customizable AI Gadget - PR Newswire",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMHA5UWJTT0RRMjZoOFV3UEI5Y3FIYmMtQm83OGVwY1NvMkc3ZkZTMmZEQjlQcFlKQjVFRGJUaDNRVDFDLXVJN295a3FGVE5jTFNTWDRwT2x2bjVGTUhrbmhyM1lQOFY0UDdVMklmNTkyZjdtcDJvZVhmVDJTVWtzb3FEUEdpbW44LWlOeG1reDJPQlpDY2pJM2YwN1cyWWk4M3NsQ1cxY0hrYTZLMXY5aWVsUTc1YXJxQU9qMnlaMGdKUjBRRkE?oc=5",
+        "title": "Genspark to Launch Desktop AI Voice Device \"VoicePad\" via Kickstarter Early Sale on November 24 at $169, Combining Voice Input and Meeting Minutes - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tNUw1OG9HSElMQ0F2VzJXZzNrNEZvSDE4cUFoMkYzd19IdFJFQUlKMVQwaVp4NGdKa0tmT1J3SjV2MzlheUxTNXR2UUNWNUQyS1pkWER3QUNJSWZQTlBtbkxHVWdzd1JNRVQ3WlZLX0dyanFqV0E?oc=5",
         "date": "2026.11.24",
         "source": "google-news"
       },
       {
-        "title": "Genspark 推出 SecondBrain VoicePad AI 语音键盘：双麦克风、支持会议转录 - IT之家",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54c1Y0R2M2UFNFTVItRTh3SnpXSGZHUnZlcEpiVVU0Sm5BRDJ6cDVxNkFBZVhkVkoxVnVKN3Ixcl9haWR3cXI1UXQzZ2s?oc=5",
+        "title": "Genspark Launches SecondBrain VoicePad, the Fully Customizable AI Gadget - TNGlobal",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRTI1R0RYaEk0YmlaTXVFYVQ4YmN0ZXp0SWVXYjlfemlzZXlta1FrNTJNbmRVUWk4aEVWa1JtenJLUW02MDIzdEw4Y1ZHUFAxRVYwbDhLQzFCQURIQW5LWXRhVWpPSWRqd1FFeUJNYmNmZm9QMVdqT3ROZXVHSVNRblRVUXJteVQ3ejlnMEN1clZkMXN2UlVRR3dnbTZEeXY0U1BFN1I2aw?oc=5",
         "date": "2026.11.24",
-        "source": "cn-media"
-      }
-    ],
-    "felo": [
+        "source": "google-news"
+      },
       {
-        "title": "Peter J. Felo Obituary | Brewer Funeral Home, Inc. | Lake Luzerne, NY - Tribute Archive",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxQ0NfLVlfR3J3dnI0YlF4QUJuNURZX2p2cFBaZ2ZuOXdLY1Ywc0J6MmtheThRUTVLYk96SE4zVUdzalB2VkU1d3lyNjVxUDI0YVljaEZlVGJfT01lQVBUSVFwbDQxaVE0ZlFMQU9zSTFRQQ?oc=5",
-        "date": "2026.11.17",
+        "title": "Genspark launches SecondBrain VoicePad, a five-button AI gadget for hands-free typing and app control - Digital Trends",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnBSNHVsd2hYSFQwWHU1VDNGOWY4WEp5TU1kSDZ5dWI3Ymt1ZEVVWXVWcWF6MkVvWVctM1c1UHVyRzh0T2w2eUVfZlhVTW81bzRfeEZuSWxrdVFQRlpsOE5CM3lHdlUtMEJuNE5sd3ZYQm1RVFNjZE9hTC1sRWk0UzVXR0l4QmwzOWUw?oc=5",
+        "date": "2026.11.24",
+        "source": "google-news"
+      },
+      {
+        "title": "Microsoft says Genspark topped $250 million in annual run rate in under a year - Superpower Daily",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1U3MmpjVDlkNEctbmItZ0xDaG5MdVdPSl9USmlyRXV4Y3BkSEI1eXZzaVZUalNJSW9SNnBJMnNHcXJVS3lxUVhLZzRZQm5OYUFkeXptTTRJdUlERVlscXlnandUc25BSDM4VXU0UjgwOFhpRHpVdW84ek5vbkc1R0hodXUyQXd0ZC1xeGRxdEVLNHVFamt3RlAzMXkwSnVXUUlHRWFNUUZqVUt6d3p1bw?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Build a Team of AI Agents in One Workspace: Live Build with GenSpark + Happy Hour - GeekWire",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWG5XbzlCRG5BMlRZdURPS0syR3pSckRnUEN1VzN3S2tqTXhzMWZSV3NlU01UUVg1MV9RdVRaMkFjb1puOTViOUozbEhyXy1vN2RPR3BLcmdEZ05FX2VnRDN4S3BpeGRDSUdNTGZmVWx2N3A0N1NYNWtYa0pWVG9KN2Q4UXV2OWd0QW5fWllNTTN1aXUybTBTV2dCM240NW1GWGpCN1FhaUQ4SDZXelM5R2E0OVdfX0Q5WldJ?oc=5",
+        "date": "2026.12.01",
         "source": "google-news"
       }
     ],
+    "phind": [],
+    "felo": [],
     "ima": [],
-    "nami": [],
+    "nami": [
+      {
+        "title": "请详细介绍一下自媒体人卡尔赫林 - 来自纳米AI搜索_网络平台 - 全球矿产资源网",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10YWVDZUdzUjc1bEUwUXd6Z1BCLW9qV2VWYXRReVZHcXRBdHpTT3gwWjBrcENIMzdZY0dhU1BPZHAtc3NmSWQtZXRUNkxwQQ?oc=5",
+        "date": "2026.11.28",
+        "source": "google-news"
+      }
+    ],
     "youcom": [
       {
-        "title": "You.com Launches Extract API for Document Retrieval and PDF Parsing - Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVTZCS3dGNzV3ZUtLZVRySnhsWnlrQnFvRFotc055VThZanpmOHVQMlBUSi16dUdNZmttMG95ZmNHVV9nRWN0YkxTbUVJTURsa2NJZHpra2hTZTlLalJiUkZEWWdIMm50QzgzR2x5OXYzY2U2WWpvczEzUlV2MHB2S3lZYnhwdDltNmdrRVlpV09VOHc?oc=5",
-        "date": "2026.11.17",
-        "source": "google-news"
-      }
-    ],
-    "jasper": [
-      {
-        "title": "Jasper AI vs Copy AI: Which Is Better For Copywriting and Marketing Workflow - Techiexpert.com",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HTlJsamduaWxGMXV5T0wwUE9CTVJvMmxJa3ZKOWpjZko0d2ZuWmtmRFJiNXNlYm9CY3pmeWVYWVlaTkxNdGVwbnYzRUFSMjA4aERDTU9KMUU?oc=5",
-        "date": "2026.11.29",
+        "title": "You.com Collapses the B2B Data Stack Into One API Call - The Futurum Group",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZVRETVZxZWdIWm1DMFFQMGpaOTRNM0FscW1heWltaHhGemVpZlFFVHJVNkRZYlMzQ0VLNUwyNEpWakVMMzF2ZzhnQ210NGVPejRHRkRuVFl3eDJTdWRJREhWOEpoTG5JaHJWV1JKSEtqeVJLekQtM25QT0FiYWpGMVgtSjkzT0xjUEtVb01wUVpydw?oc=5",
+        "date": "2026.12.03",
         "source": "google-news"
       },
       {
-        "title": "Jasper AI Review 2026: Worth It for Teams, Not for a Solo Writer - Techiexpert.com",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WaENTRUFzQkNVZkJUWGFIWC1uZ1pKaFJwYUg0YnpWWHhRaDB3RkJPN2pLWml4S3Y4REhLWTFoa0xwOWtBakJLVkJJQ0NaN3VpUkxV?oc=5",
-        "date": "2026.11.23",
+        "title": "You.com Adds People and Company Search to Its Web Search API - Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSUE2ZVpjYTRNdDF5d3FNUk1Ic0tXUzJqWVVuNUt0OElhM05sZUNnMktEYnJMU3pVXzVaSnNEUVJwMm9LTFhmNDdKQXh3blIyZ0pucndQNHc0OGZxOE5TOWpVcEdQTTFKNFIxOWsxRTVkN25yeVlfR08walRwOG5YY0NxakVOajZxTXc?oc=5",
+        "date": "2026.12.02",
+        "source": "google-news"
+      },
+      {
+        "title": "CHAGEE x SOOBIN: Tea’ramisu Series Comes to Singapore This December - https://kavenyou.com/",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tdWJyZjZoS050RnJKSEJ1SHQ5b3JlVE9vblBvYkE2V21zdF95YmNZWURFSnpOVGI4Q0UwbWVXc1h4Z2ZFZmpxRlRMS0hrQ0dqQ2tYN2lKTTA?oc=5",
+        "date": "2026.12.01",
+        "source": "google-news"
+      }
+    ],
+    "copyai": [],
+    "jasper": [
+      {
+        "title": "Jasper Named a Leader in 2026 Content Creation and Optimization Solutions Evaluation, Achieving the Highest Score in the Strategy Category - PR Newswire",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNMUtlRlpaQW80THREN3I1X05XS29BVERIc3kzVXIwY0dTQ0theGwtYVdEak01RktMRnkxWGR3MnlSd3kwUF9JRHlhWEZEZzcyY1ZEWGdZcUdYb3JfLTdUNWVYTHpFYXhCdHFBanNuNFI2LUtPQUM4NGtRVk5CaThYb2t3UGZ6R3JaMjBmYnZwTHZLQ1dTcEpaSjV3YTZCU2prbE1fU3NuWmtudDdiZ3NJREVubm1ZcFJrSzBjSE5vOW5pb3B1R09wMVp3X2JwRXFKMUdEMERmLVR3c3prQTFvVXJQUVRQUTkzQWtTS1pGMENteUdFeDlULUVicG1jRVloTjFYOWZ3bkFha0RQOWdHbDhXb1JoSlZrR3c0aU9B?oc=5",
+        "date": "2026.12.03",
         "source": "google-news"
       }
     ],
     "writesonic": [
       {
-        "title": "Writesonic founder Samanyou Garg’s Bansi Astro reaches 15,000 users in two weeks - MediaBrief",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VeXk5cDVxb3Atb0psQlVaamY4Y3MySnZzbzNPZy1ZMEtmSE1tNWI1XzlGNjA4M2VlWTBZQWpueHpEOUQxT1E2dGhIZkdDaXVVaWZlRXhQZldhREh5N3VuU2JUUzBFN3BiTENmQ2JnSEpjX2JsazJr?oc=5",
-        "date": "2026.11.19",
-        "source": "google-news"
-      },
-      {
-        "title": "Writesonic GEO 2026: AI Visibility Plans, Engines, Limits - Everything-PR",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FWEVJbkJQcnlwRTBCUTFNaDZ2ak9LVEJEZTkxLUo5a3hReHJNYVZqeHlaWVB3UUlScG95ajlvdnZ2bVNnYVVoZTk3R2JKMWpKT21ELTlyT1dGalVfLXEwclB4bW0?oc=5",
-        "date": "2026.11.17",
-        "source": "google-news"
-      }
-    ],
-    "copyai": [
-      {
-        "title": "Jasper or Copy.ai for a five-seat content team - Quasa.io",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV1FORTNaVGpIVk1rMnIza1BIcm1DVG5mQmpJNWcxNUxFZFlsQ0RmRWRJeTdQalhZQU9JaGZKdGFfX3Z3TGxzZFY4RDRIaV9oUE5fNmhDT3NCeGNJLWdWczVPRnQzQ19RVl9jMko4Vzhzb0l4T3R5aXhJbkRyYTJrM3ZDWUs?oc=5",
-        "date": "2026.11.25",
-        "source": "google-news"
-      },
-      {
-        "title": "Copy.ai Review 2026: Features Tested, Pricing, Alternatives - Techiexpert.com",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mV2h4VnNqWjZXUUZoLXdSMHctd2xiT2J0Rjg1TXhlY1RxdEVUbU12X0xqeS1fLTV6OTFRUzNWdUwzRjR5eW1BcHhPZjhtWmlo?oc=5",
-        "date": "2026.11.18",
+        "title": "Samanyou Garg - Founder and CEO, Writesonic - yespress.io",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qUG1WdnZPVzZKcm91MUFtSzdxNjdBTWkxbFhYSWxTcUlNOEJUb1J5UkxjUzhNaHRjQlN5WUVLZDFYMmdaQXg0NQ?oc=5",
+        "date": "2026.11.28",
         "source": "google-news"
       }
     ],
     "grammarly": [
       {
-        "title": "I stopped paying for Grammarly and use a free open-source alternative instead - How-To Geek",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOekJ6dTRKVWtEUHJqa3VrWnhVU3kwQVZNaThIYzhfUG9UZC1yY014WjhnbjFtdjVXQTFKdEhsaTY0cG0zQlNJRjRtT2RXbVU0ZEx3SG1LdlRDNnJ6QU5VSFJheDdmY0lYN3duaDQzUE9jQzBUN0lFX1FnNElQQ0E0U0F5d0hvYjd6ZTJWX0JqMUhPejQ1bTIzOF9BLVJ0SUk?oc=5",
-        "date": "2026.11.29",
-        "source": "google-news"
-      }
-    ],
-    "notionai": [
-      {
-        "title": "Used Notion AI? Hackers May Have Accessed Your Private Conversations - All About Cookies",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KNVotLWhyYWo5UDYwcnhKY21IeTA0emtyb2NsY2xZencxYzd4NVlCNDdRRHZsVUxWZHVfOGhzT3d1dTI3UmRJeFEtS1JySDk1QVBscWJHR2JvNjZnX3c?oc=5",
-        "date": "2026.11.18",
+        "title": "Why I Stopped Paying for Grammarly and Let Gemini Proofread My Drafts - Vocal",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeTN0X1BWMUZmWk1kT0tPamZMZXZGUVBlVWtnNVpic19MQ1ROV005b3YtV0pHVmhWRUwwaUI0Z3JIQUFxTXdHUjUtU0cydGVaekZjdExHNzY1XzlfaTZINGNnaWdKTTNYaXg4eWtaWlRjTXRBcDhVeW5McVBfYmlsOHdSWVlRa0RhM1FxWGotNng1dXVGekt1LWV5V05jUQ?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "Notion AI Pricing 2026: Plans, Cost & Add-On Status - Fello AI",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZazlGdUFfUW1EZ281ajZHTWFMUEZZcXMtWVBDeVhtVjEtc2g4R2xTblVjVGxPNE5XVkRxYTVzU24wM0w1ZnhuRHBncnVPek0?oc=5",
-        "date": "2026.11.17",
+        "title": "Prediction: “10 to 100 Times More Inference” Is Coming, Says the CEO Behind Grammarly. Good News for Nvidia - TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGhRUzdDd0lTMnlXSjUwaXVOb1FCOGxXVWw3RlpLajVnWEs2SkJSUTRfd0c0SXBzNUxtUzdBcTIweWhMOXBsejZmeWVYMy1aa0JzUnVuYnBXY0REN3FEcjYzRFE5dEFWV1pQc3NFYm5tc2VRSHdoS0ozdGpJSzhCbDlJSG5rRUhCZzBQLUJLZEt5M2NFM1BSdm5R?oc=5",
+        "date": "2026.11.30",
+        "source": "google-news"
+      },
+      {
+        "title": "I stopped paying for Grammarly and use a free open-source alternative instead - How-To Geek",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOekJ6dTRKVWtEUHJqa3VrWnhVU3kwQVZNaThIYzhfUG9UZC1yY014WjhnbjFtdjVXQTFKdEhsaTY0cG0zQlNJRjRtT2RXbVU0ZEx3SG1LdlRDNnJ6QU5VSFJheDdmY0lYN3duaDQzUE9jQzBUN0lFX1FnNElQQ0E0U0F5d0hvYjd6ZTJWX0JqMUhPejQ1bTIzOF9BLVJ0SUk?oc=5",
+        "date": "2026.11.29",
         "source": "google-news"
       }
     ],
@@ -1093,23 +1074,49 @@
         "source": "google-news"
       }
     ],
+    "notionai": [
+      {
+        "title": "Japan's Raksul Says Up to 5.11 Million Records May Have Leaked via External Services, Including Notion AI Chat Logs - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iemNGb2JjUUpCdWJwV2JyZVQ1RGgyb1dTX3V6b0xjcEpyR2tVNklCOXdNbzBvVUEtZmtSMXVNRUtoRW9JTWRwTTNjNTVKaVNCVkpocXpvanczOWlGaVlGM2Yzb2MxQXFxbjUyWXBUTElQODhnMEE?oc=5",
+        "date": "2026.12.03",
+        "source": "google-news"
+      }
+    ],
     "xiezuomao": [],
     "m365copilot": [
       {
-        "title": "IT 管理员称微软 Copilot 可擅自修改企业 OneDrive / SharePoint 文件，恐引合规风险 - IT之家",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpUXBtbjUwYjgyUDlycDcwOG9vNHk2NGJSQ0NZbTNST1FvMzQ3cWVtMW9VQ3NEMkhjclZpcERPNDBkR1VKa0taM1hCZkg?oc=5",
-        "date": "2026.11.28",
-        "source": "cn-media"
+        "title": "Researchers Detail Three Zero-Click Data Theft Paths in Microsoft 365 Copilot - CDO Magazine",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmJwRXlHSDlFdW9HOGJZdTNGanp2a3RKdEhMMVptdVU1YV9pYm5yc2p4YktUWHlWUTFud2V3X3JnOHUxU3ZTaDJ0SEc3OW0ydDc5emx5TmNLdmdxZUllR1JUXzVXQWdUTjZScng3Q1FOWVJPN0NHcE1reklLUDRmQnpkRWg5Ui1uelFKN210NEV1WUFuUUdsWllEdzdYc2Y3Y295UmN5OS1LX2hvU2Y3Sw?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
       },
       {
-        "title": "微软承认 Win11 系统自带应用曾悄悄占用近 900MB 内存，如今已优化 - IT之家",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FY25iRE95N2dTd2UtLXI2YnlTTlVOVTdodVYzUDFsams4ZlBLbm9mUGYxNXJxeVZuQnVBQ25pYkJPeDBxdEdqWFMxOXo?oc=5",
-        "date": "2026.11.24",
-        "source": "cn-media"
+        "title": "Researchers identify ReLeak zero-click vulnerabilities in Microsoft 365 Copilot - SC Media",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2NvWHVwQVB0VHlDNS12bDRVQjFESHo4aEpCMlRCZGo5VXpLYjljZVNpOUdVRU00a1J3V2NrRnBRWUhaRk9nTEVUa29XVWtBaXE2cEFOdDBKOHVSOFRYUFlfdkctT1NrSEhxZkNTU1ppdFBlV0dMN3c1MmtfNEFYTndZR2ZSblpRZ3ZPc0xjcWt3R2cwUUlMNERILTdERXo4QzY1aUtFNmZjaGJzX3c?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      },
+      {
+        "title": "ReLeak zero-click attacks could expose data in Microsoft 365 Copilot - Mezha.net",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVkwOS04UFptT0pGSXdZWkQ4TEZTTGlxR0xSTTdPQXNSOXJkX0NXRGNabkswMnI3YlYwcE1jaGpScGVNcXNNYWtWQkYxT0pXaWhIYmRWQUlLRjBVSVAzNnVkNnZDZ3NmeW5uRFpGWVQySFdIbkpHYUVMa21ZM0Vwc1hNSWt0WXlSaFcwTg?oc=5",
+        "date": "2026.12.03",
+        "source": "google-news"
+      },
+      {
+        "title": "Microsoft 365 Copilot Fixes 3 Dangerous Zero-Click Flaws - SQ Magazine",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HLUtobU5uc1VWekdOMlFpdTRkTGZvZnVOSE9QWmMxamdXUGEwWmxsNzl4YjJDNjYtdVdlVGloVnVibnhPb2VvbHduWVN0V3JhZlhRcHpBM05ETkJsWm1uaEVsVGMxUDNmS1o1ZjF5bldVLW1IVXZz?oc=5",
+        "date": "2026.12.03",
+        "source": "google-news"
+      },
+      {
+        "title": "ReLeak Attacks and Microsoft 365 Copilot Security Risks - KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbklVR01yWkl2X0dPVXV4X1dQZ2Y5U2M4VnNCSF9TZm56MjRZZUFvU1BqcW1ocVMyQzZpRDZULW1xY0NWUXZTM3NQZlRaVnhoUTZFc1RXOTBHRFZJeEhqaWlBUVN4NnMybkF6NTdLbWRKVUZMRWJEZkEybWJPVVpWNEttNHhNWjI1QWZrb3hBZ1MtWFVZU2E2dEpPWXdaeEY1SnZpRnpHbHU4eTVmQWJ5d1J0YVBIemxYaDk3dkJB?oc=5",
+        "date": "2026.12.03",
+        "source": "google-news"
       }
     ],
-    "notion": [],
     "gamma": [],
+    "notion": [],
     "otter": [
       {
         "title": "Otter.ai's CEO Grew Up With Rationed Food and Still Runs His $100 Million Company Frugally - Inc.com",
@@ -1118,30 +1125,67 @@
         "source": "google-news"
       }
     ],
+    "canva": [
+      {
+        "title": "How Canva Helps Businesses Grow: 10 Practical Ways to Improve Marketing, Branding and Productivity - LiveChennai",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EWU85UWpnQ2pfZGlpMHlVVENrdFk4SVdkTnZROWNOcWZOWVFsVVRqOWt2eTJGTkV2bjNCRGt5dkkxczR2ZlNhbmtzU3R6c1Rkc1E1R2J4SGUxaWpOSVA2XzhpczJ0QQ?oc=5",
+        "date": "2026.12.01",
+        "source": "google-news"
+      }
+    ],
+    "wpsai": [],
     "feishu": [
       {
-        "title": "Dragos 称发给MiniMax 的私密链接遭未授权访问，其中一条24 天后现身飞书并被北京、上海设备打开；MiniMax 称系安全威胁检查 - 智源社区",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE40ejMwZzdqXzB1Ri1DcFpZdUpuSnJNMEJZUllNOHFjd0NvQ2lRcGR6YUVTZFBza254SG5peWp0aXRlcHJIUV95ZQ?oc=5",
-        "date": "2026.11.26",
+        "title": "飞书钉钉企业微信选哪个？大系统论视角下的协同办公平台拆解 - CSDN",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04V1hzMXZpY3VUYmlfYXhBd0ZSY1UzYW9TaFk0NzFkQk9ZMzZ6VmxldUxaXzhUNFZCREhHaU9laTYyVHV3bXFKNmVWV1huY0RGcThnV0t1OFZSN19vUHZZ?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "飞书深诺荣膺大湾区最佳企业出海奖，以 AI 赋能企业全球化_行业新闻 - 证券之星",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fLWJMU3k1REdxVVgtQmt4NGFfNnBTZjU4TkdiSVdTTF9TZFBzb0lTNjJCaUxQSHlqdnc4WlRjd2dpZjUxT3oydU1zQklLbkJfWGItMENEYlJ5RHl5R25qVWxYUTg?oc=5",
-        "date": "2026.11.26",
+        "title": "16个AI员工在飞书群协同工作：基于OpenClaw的多Agent实战指南 - CSDN",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ka3l5M3RULTJuTTkzLTBlTVhmdllkQU5EX09DZmJBNDFFR3dmbEt4Z0ktaEMyaVhVYkJaN1VUaGJlcllfQW5IR3AzZHNTUTB6V1JBekRnbWJQNEt3ZmNR?oc=5",
+        "date": "2026.12.03",
         "source": "google-news"
       },
       {
-        "title": "实测“小豆”：打通飞书是大杀器；Personal Agent的考验还是在模型智能 - 品玩",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kRm5najM3MEdzUFZyVHJleDlyWmpEY2ZaY3BESnBHZmNobEpzaDM5RmFnczhhMENMMWhtNHR0bGhvOGpHNGRfYw?oc=5",
-        "date": "2026.11.25",
+        "title": "16个AI员工进飞书群：OpenClaw多Agent编排实战 - CSDN",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OV2VhX3BSVjN5QWxaeHI5ZE1RcUQ0MmZqMEtTMFdKSjFkUXl2UU4yMDktRFUtVDB0RzA2bW5jWXliNWlkUVA0bDB0SncyTExvUXFSQWFtaFB0UVUyblNn?oc=5",
+        "date": "2026.12.03",
+        "source": "google-news"
+      },
+      {
+        "title": "实测豆包小豆：背靠抖音和飞书，能替用户办多少事？ - Sohu",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOENDWkRZeW1FZndSQUszMmhGT0g3ZUVTU3Fac2E0VHl4a3luVHZJTDgzdXdlM3B6LWFaUUkxM3llWlZ6aWFlYVlhNGhnX0FUTjVnTkZ2cElkLXE1UFFqQmZEcktQMzM4TlA3Z3JvUHVCTHhpRVlGcTdmOXpPS0F2T2NlSHpqV0ND?oc=5",
+        "date": "2026.12.02",
+        "source": "google-news"
+      },
+      {
+        "title": "飞书深诺CTO陆鑫：从营销提效到智能增长AI重塑企业全球竞争力| 36氪2026WISE商业之王大会 - 36Kr",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xOXJUN1hJcUR3NVZWcTZKMHZWS2ZJYW1yR1F6SU1GN19MZWo3WV9iNnpEdG9GZ2JNa0JFRzJPR3RJVms5SmtETHVMZWJ6b0NVaDZn?oc=5",
+        "date": "2026.12.01",
         "source": "google-news"
       }
     ],
     "fireflies": [],
-    "wpsai": [],
-    "canva": [],
     "figmaai": [
+      {
+        "title": "Why Is Figma, Inc. (FIG) Down 3.2% Since Last Earnings Report? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONTNYazBiVmlKRFJkS1JRdEV4LWx2YVppdzNKRzV5X2ZkQ01tUTZUVnd1aXptYkk1LU91QXdYNS1fcDNPaEg5NUUxbHpWam9yVDFZSmNqQlFMZXBQTDJDNlBzZXc1OFhMQ3VPWHdXTjNzcjhwSUxwd3JydEp2cVd6a0JNczE5bjRmNm0waW11eno?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      },
+      {
+        "title": "IVERSON Made Figma's AI Agent Film Without AI, Betting Handmade Work Gains Value As AI Video Spreads - Net Influencer",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkdtUk0xemZDTldFd2YyMVlsdjB4LThnT2QtVk1tOE40c1pQOE9hSEFhLUJwVHNJVlBhdFllUjZVZWk5U0dmT0k1Z3d4TzdqR1pLc01xRmw4ekVRaGwwYTY2OTlBcURaV3JZTkVVbWN0eGxRcy1xM0lvSjZValpJdWkzcmdWcndadVJyQWpnVUdCTU5yUm00bHdRVDVTRWk5aWpuWDM4RmZZU3g5cENXckhOMkhoZjNxdWxyXzdYQ0Yzam5DVXdN?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      },
+      {
+        "title": "The Market Thinks Salesforce, Workday and Figma Are Safe, but AI Is Actually Replacing Them - HackerNoon",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3JXVWJKbWJyb2Uxb2pOWVNXWU92a0k1aHFwMGRhbG9ha0taaFctRDhKQUJqOUFlUWo5aWhHQ0xrY1gxaUduaW1kejJaUmFOMFJ5TURJajR5dG5wQVg3ekQwR3dkYjRfWElvWGVIdnBHMTZ0c2ZGZFl3TXhpVFdjVG85T0lNZGhQTWdzcFE1X1d1ZTVpM0ZzQWE0Y2xMcXB0Q3ZocFI2OEF2a2ZXRVdGdER3?oc=5",
+        "date": "2026.12.03",
+        "source": "google-news"
+      },
       {
         "title": "Figma: Existential Crisis And Dilution Make It Lackluster (NYSE:FIG) - Seeking Alpha",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0dzRHdITVliak9YQ3h6T1pka0c5ZmdWbk9KTzk5X2lOcHZ6MGVpU0JndS1fcklNeXFGRDRTNWd6X2RvdGJPZjZ3WWZjQlBkNlBHalJqNmZBMkJTWno2S2VWRjRxVzBac2JFeGRHaVpDRXRkQlMzcnpYRGdHcWRpR2dVUXdzb3R5clpRdWo1ZWh5ZmZ5T1VENDZ5bUEyNlU?oc=5",
@@ -1149,300 +1193,317 @@
         "source": "google-news"
       },
       {
-        "title": "Figma’s AI candour puts Canva on notice - Capital Brief",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNHBtWTF5ZFB0M0lOT0dqbVRnWmlvMXFiWk1nYlZSWEJjUUk1LThvd0RuNXAyZGF4NDFybmc4NVZfdzBaM2xia1N1Vl9oU1IxMWVtV0JwcExBZXNUZlR3YWtsNjY4R3RzYjR5d1Q5ZjhuNTVmQjFwQWFXMExSRWRYRUhIR1dVb0NpQ0MwdGtPVk02TWFIRVNBSVZwZkg4ekJHdGRkdmQ5MVEya3BSQWhFSEpETQ?oc=5",
-        "date": "2026.11.18",
-        "source": "google-news"
-      },
-      {
-        "title": "💬 Figma of speech - Capital Brief",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGFFcEl3VHFOTi1uSVNkUFNKZ3BXZkFfNHgtSk5NcG1Odm1zRTlOdXdFd0NycFNqUkJUUHpYLU1fMGZMcl9Ua3ZWNFp0VFZhenFTZ2hXTVZ0Mkdwekh1T0FLREFaRW10SjRkY0hGbHZyMEZVRjMtTksxUFBxSmpaX2xhX2g4b3FEaG1kTzRuc3RrdTd3SllJUw?oc=5",
-        "date": "2026.11.18",
+        "title": "Figma AI Releases MotionGraphicsBench Benchmark - CASRAI",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzJiU2wwaVJfNmtMbVZQRnZLbUpnanVyUUppM2J6MmtOQWNFQjd1TGwzVzBma2J3NGtfYm1SY0NMWXdhSkhxYy1Ybm1EMWJ4LWlDWmppQzZOVU5WY2tjNnlNcGtIUnFqTFFLd3hjVWhVS1RnT0RIWGQzRVRKZWo4ZHEwanBOX2V1U3Nz?oc=5",
+        "date": "2026.11.26",
         "source": "google-news"
       }
     ],
-    "uizard": [],
     "tapnow": [],
+    "uizard": [],
     "framer": [
       {
-        "title": "Proud To Be A Framer Returns - WALB.com",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fb2hrQ2x5Tmd6cDlpdnRyVi1lTkFHS1BpekVzM3o3Ukl3UURvb2JaaG1Ec2ZNRG5iay1jR0plTU9pbG05eDhHaFo3V0dpaEMxamhuZ1g0dTJNTm84MEJxNTRDUllSWnNvNFJSQ1BLRQ?oc=5",
-        "date": "2026.11.19",
+        "title": "Building Kern: A Variable Font Playground With Next.js and Framer Motion - HackerNoon",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMG9GS3o1dHR1UXJMYWpuUHIwRlFFWk9rZ2UtRzIwMWtrSk8yOGxnVEcxYUduSy0tVHFmWE1iYTI3Yk1EeW1NSVZ3c0FHNnBHTlZCcjFIbTFPOHNPUTU1ZUJxcWR6VnI2QU1GdnAxYU1DSWxveTRna0U2RHMwbTE0UFc0Q0dSV3d5TlpvcDdiUmFTR0hrTTVkNA?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
+      },
+      {
+        "title": "Framer Pricing 2026: What Each Plan Really Costs Per Site - All About Cookies",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43N1JQWmdUMnI1bXZYTW1DSUltVFFBREo5cUVCLXdKSlh5Q2Y4dW9vVXRhWlUtZkcwVUlNTUw5MGIxSzRGdVd1TWFPS0VnYV84dFlvRw?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      },
+      {
+        "title": "Framer or Webflow: When the Cheaper Website Becomes Costlier - quasa.io",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanQ5NlNLa3dVNUkxeFA1WXVEb0VjQmxfbHhwYjlnc2VKdEhscFFITE9qQjNPSlZ2el8temFBRlFBRTVmNE9LR3Zmd1FBYTVFZ1ZGM1hOLURLYWVURnZ6WEh6MGJKWGMtdDJfdTk1UXdMUGZNZ1ZxWlFzMms3QzVHWnk1MTVCSVktVGN3?oc=5",
+        "date": "2026.12.02",
+        "source": "google-news"
+      },
+      {
+        "title": "What a Framer site looks like as an Astro project",
+        "url": "https://pull.page/blog/framer-to-astro-export-what-you-get",
+        "date": "2026.12.03",
+        "source": "hn"
       }
     ],
     "mastergo": [],
-    "lovart": [],
     "looka": [],
+    "lovart": [],
     "manus": [
       {
-        "title": "Manus on Markets: Anthropic IPO frenzy masks Wall Street jitters - The National",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbmFReWNNNlRzZld4WmhZOXExUENBbEVKVVl6R3hVZDJPMnJXRVowWFFzTU5DMjNGRVQ5WVpSV0NXbHBkdzFPczdGbURLeng5SHozd2JGOUN6aXNyazJoV3o1VVk2YWdfOTd3MFV0OUtBWTdOdmY5TzV4Qm5rTHRKZ1lPazlnVm5jR1ByRjlvLWhfOXB6clg2NzJtTnVkNXFZbk9TazZOa1VDaEs3SEQtd21VeU40RzZnaGdQV0V0R0N1dw?oc=5",
-        "date": "2026.11.20",
+        "title": "OPPO partners with Manus to bring Agentic AI experiences to smartphones - UnGeek",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdHhya29ZdWZiUTZ3ekw0Yk5ibkhuUmx1TFBxNm1QeHp4VjJPTTFybVdJWWpFLVdVVXEzSEJrc1NSdG9zMWkwQ3dzSlpiNEVHNG1qN1VpUVNma3p1d2JnejNIQkV4MENEVmFjMGZrcWZIU09nQld3VzNHQmdTeTRQRjIzTEI2NXRXUF90M3h1cjJ3VVRER2pzUElGdW5HTVJDM0lfTQ?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "Manus under siege - Islands Business",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94UWZtSDFDaWd5UFRfYXBLd0s1X1RkUi1vU2JQSVpNbkdzTE9MZXZhYzRMUmZicldUT01PNVBsQXFNcTVCc2NRUmdZZGFLN3d6TUpHdmtPYXpPTnpqTl83bWY5WEV0Q0dYWTQ5MmpocUdTTms?oc=5",
-        "date": "2026.11.25",
+        "title": "igus Opens Entries for manus Awards 2027 - IEN Europe",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aOXhzWTZrUzByTzBxN1lQWk5NVU8yZnVZUy1iMW5JeUV4OV9Dc0dLbEJoeEc4a25vMDRoaTd0dGpXcnNwd09VWTFVNkhlUUN3WmNDTllEeEwxOEt3WUNsUVRCbjVTdWlCVEc4MGpLVkYyZlhhN0tJ?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "Manus on Markets: Nvidia’s $1 trillion man braces for Congress grilling - The National",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNVNMTzFpQTA4RlUtVEtlQWdjc3V3bkVSMGowMkRJSHlvSGNJWFB6VzhNUndaZnhuZE5tWmtWUV9INUZPV1lWWm1GYkVZMXlabGFVMXdIZTluM1BFYWZXaWhTZ05SUkRJWFN3VF9zSExjN0o0dlYzT2h3OVJBVlRmMkI5R2FUeERJV0RQajNFZm1BY2VkUGFLQTl3czNEQTVNaDRfNEVmNmxmYW5maWVBOENaOGdmZkx3TDBkcGVLbVpJREw2ci1JcUV3?oc=5",
-        "date": "2026.11.24",
-        "source": "google-news"
-      },
-      {
-        "title": "Manus on Markets: Nvidia reports first earnings after Jensen Huang’s exit - The National",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUXh1QUFGNXM1M1dMNTFvVHNhTmY1WFFRVmp5aU9VSWJ6cnBlUjBId1R6VGRYeHM2M3BudFY4cE5YaEVRM0RibEt3VnlGZ2d1Z3AtSEZNMDFOaVlkQzZoTzA3aUlvSnRLb1BmNkVMN2Jrb1Z4T0E3NXhjaHYxdkxkdUR6by1hNXhZbVQ2bWk1NWZqRTVtSm9FRVB0bkhxSnJQbnVXQzR5VnlqNXJNZ1UyRllLczBoLTZLX3RHTXlYOWU4eEZGN2Y4V08zUmM?oc=5",
-        "date": "2026.11.18",
-        "source": "google-news"
-      },
-      {
-        "title": "影视飓风、Manus、影石、OPPO……极客公园创新大会 2027 嘉宾阵容更新！ - 量子位 QbitAI",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jckhjX1h1Z2Z6YU4wOXFKTVdNTGFfQ0dtMVZqd3hkd3J5UGttcXJoVF9zckp2NFhCX3JXdWNabjc0YlZTNHpEQ01ETTdRWjd4cFpkUg?oc=5",
-        "date": "2026.11.19",
-        "source": "cn-media"
-      }
-    ],
-    "lindy": [
-      {
-        "title": "Sabres coach Lindy Ruff stops practice, tears into team; Konsta Helenius, Zach Benson close to playing - Buffalo Hockey Beat",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcGtDTEtydlB2NDBoT25HWUpoYzMxbnJocG10RkRPTDdxVW0yX3hHRndQa09vb3JvM0QtV2NUb2xnNGo1cm1hLWg3UmZ1aTFoWnFieThGNk5ydHVnbk0wdzBMcU1nV0lra1AzVDYzSmRkbURKOTJQVkFIa21xM01BUFFMZlBCVW10eGtubXNJeHRyY295SE9YZmZBbHVOYzRwRUtod2M5YXBHTjdlLVJwNXROcWN4N0JWMmhFSGM3VVZ3Sm1PTUxFdnliSEs3am8?oc=5",
-        "date": "2026.11.28",
-        "source": "google-news"
-      },
-      {
-        "title": "Inside Lindy Ruff’s intense, emotional Sabres practice: ‘We became a team today’ - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDJkbUZjY1FKcjM2UmFzODZfWmd4akZEUDNuWlhvM3V2ZFJBeHZFV3ByZVY3LTJlWTl1NXV1VUVtb0ZWcy1odS1GQjl2UG9FZHE3TEZ4eWpJeGtKS2w4YlZyOGhvRHY5Q3JkTW9FV0Rmb3JCRWZDV0llN0RiQjhzOE9EdFlvRGZQd01hYjBtZDVpbVNlRGZoMm5Ucw?oc=5",
-        "date": "2026.11.28",
-        "source": "google-news"
-      },
-      {
-        "title": "Sabres Notebook: Lindy Ruff gives players hard practice message in wake of ugly defeat - Buffalo News",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVks2T0xsOWJ4ek1KUTJVdkE0Rk5OazhiRERKZTlzOHA4MTRhZktPS3E4dmwtdGxuUENqRURkeFBvV3pGUHRLVDVDTFA5eXFrZThEQ0wydlAwR1dOaGY4ZWJYMXVudGpYZXVVQnBmNFRramRUMUR5LVJiTzlheDcwckRJZk5fa1ZsSXZXcWQ2dkM3cVdObHhmTERFYVk3V1YzV0hjaWdwcw?oc=5",
-        "date": "2026.11.28",
-        "source": "google-news"
-      },
-      {
-        "title": "Sabres-Penguins postgame reaction: Lindy Ruff - WGRZ",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMEIwU091NkQ1MDR5RHNrTDNmMktaTE4xWExCSkhOU3JBamhHRjVQcUFIMHVxeEprbjB6TmpIQkYyUVpRWUZRcE1jQnAyNEJOTE5pTUEtcnc0YkZCdDdlOUpvZ3BQVF93M1ZoMHBjcHVXN0N3QnVEcFVDeXRta0lXaURQcXQ4YmJNTUxxOXVXZWQ0MWo4SmN5VGQ5bDAzSGxleHF5QUxOYnNDU3AzRzE1ZVdjOGNVUzNiX1FYZWV2UWk3RDNZeUxpUQ?oc=5",
-        "date": "2026.11.28",
-        "source": "google-news"
-      },
-      {
-        "title": "Lindy Ruff discloses Buffalo Sabres' evolving offensive mindset - Sabre Noise",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXBPYW9xbWQ4eEU1aGs2NHNscUxCUmdmeWRCYU1PdFdVZldxNzJXQWl5NTljTUZRYmNzUjVrbkpCdXR2VjE0S1lMLWh4LVJGbHhXb3BPeEh1MzBObzRMNVJvdm84X3JLUWp3YUxVRTBQSTlLVTZabHo3amwxblVzVFB6YzRPNHh6clM1cnE4VXJtWU1KeEVXWFVwYWJNMTA?oc=5",
+        "title": "Manus: The Architecture of Outsourced Coercion - Toda Peace Institute",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVzMyWUNTLWRCd3BsaGEyY3ZEQXRDVTB6TWVSYVl3a1U2bWNkTzY0SEtpZWNTckdVdVRXOXBjMGdObEV4ZDliaHlmbDRnS2lvNmpCWXJzSktPTlNaWktKYnFvNEl6bW56WFM0am5pNFVkeFBlbTZVdk1iR0M5RXZtY0hDeVZldw?oc=5",
         "date": "2026.11.27",
         "source": "google-news"
       }
     ],
     "zapier": [],
+    "lindy": [
+      {
+        "title": "Sabres coach Lindy Ruff unpacks Thursday night win in Calgary - Buffalo News",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGstN042dnFSaUNrODZfV0ZmSkM5YVFJbnhIVW1TNk92WHdsZzg0a1Ywa3hreDdCOTBOR1dGVEpnOUZRZmwyTGtodmhqeHRjV0Y2aGpyc0E3NV9JeTAxMThYTzhJMlVDZlhHZnFSMjJrcml2aEJST3pPaFA0ZENpOVZaU3R2cHFXWjFCc3NncV9pXzNaQWw2TmluRVFOazVycGVYWHZydw?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      },
+      {
+        "title": "Mike Conley drops hot take on Russell Westbrook, Chris Paul in Lindy’s Sports interview - Lyndy's Sports Annuals",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLUJ6Tlg4NVQyUUVJSU1yNmtxZUJUbXdkWnFIQU0xemVaM3U4ODV6UlZQNXhmbUJNWGlsamFidkRBNnNrV0dneXZUQlNfanV1cGI3T1gzUkw2UnJVcGN2RGpjQUlseFJPa3NMenV5TzB2NTZzdHhtZ3dvT0dkaHNYQ1NTMlpLcjV1?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      },
+      {
+        "title": "Colten Ellis forces Lindy Ruff to rethink the Buffalo Sabres' goalie rotation - Sabre Noise",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdU83TVJPVTl2YXJtbVZ6STg4ZllMZVd0MklKdmhPSHhYWk9lTGxEcmFvZ29zaGhUM05oYUFsRFBuYkZFakJ6X2lLbE9abThKcmhrdlFjSWxnYUhHNFE3MERoVmJzZWV0WTBRYmlaaHdTZmNSSVhYMmhJRmxsTFFfSEtqdlh4TDhnYXdFcWNOSDBiSVBXX2R1SWRTQTFWLVhMTS1MX29mdnh5TDl4TFRwNlp3?oc=5",
+        "date": "2026.12.03",
+        "source": "google-news"
+      },
+      {
+        "title": "Navy Football Picked to Win the American Conference by Lindy's Sports Preseason Magazine - Naval Academy Athletics",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa2hBUGg2cU5JenhySFoxZW0tSGJYVkJxV2lzUzFSRnJHODZxUFN2TjY3M3BGYlp6NlA4d3lOdng0S3V3WWwxZzlhUHFLMVZSOGFCYUhOdnhUeVl0RVBGd1cySzZpTFJTRDhCVmw3eDBTeHdrY2tKa3pnWnl0alZLWjZEa21nZ2lTb05QemlmXzZvTWdEV1ZoR2hQQVNwSzZvYjFFeWpGcjdxSThKVGNJNjZlVFJFUUt0Zkt6T1dLdUd2TDFmSnhuQ0RpUVY3RVV3UXJZOVQxbjNEV2VxbE5oVlJjelFFc1JVcUd6QkZXYw?oc=5",
+        "date": "2026.12.03",
+        "source": "google-news"
+      },
+      {
+        "title": "Sabres insider questions Lindy Ruff's usage of Conor Timmins - Sabre Noise",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDNrMG9tejdmVXJUdTcwRlluZkJrN3VSaHVadW9BYkhCNUJJUEREaEl5ZHdnbFdnTlYzV202RER0UGcySEFHdkZpVUxSOGE3SDg4OGh6MUk4ZHF1bmpSeHRCQTA5bFRWMkhSeUNXbE5GbGZ0aHo3NnVyampjVXhCTkpxeV9PMjdBMDJpRlRYOElwc0xfWXRaSjA4MnM?oc=5",
+        "date": "2026.12.02",
+        "source": "google-news"
+      }
+    ],
     "make": [],
     "n8n": [
       {
+        "title": "Choosing an automation stack for small teams across Make, n8n, and custom code - TechGig",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2NaU1JaTTNJY1hvbUp3aS1YOUxVVTd4NERlMGE4NGRRMU9pUFFXTy1Vc25xQ3J0aGFMSEpWOUJLb2FzSFB1aUJNNmNBbjRUTkRmYXd5QXJ5Y3dfbEpreVlraFhiaDVaQUV3MGt2STI5Q3hCYmowMnB5UHBhaWJMMlZlWjJVcUZEbDdYZThaZEEya0hyeEgtbklhS0dDY0twMjZ1WXFvbW9ZT0E2VkwtYkFVQ2lWR21CUVpObDV0Z0VnOVZDRlhVZl9VY9IBywFBVV95cUxOd2NaU1JaTTNJY1hvbUp3aS1YOUxVVTd4NERlMGE4NGRRMU9pUFFXTy1Vc25xQ3J0aGFMSEpWOUJLb2FzSFB1aUJNNmNBbjRUTkRmYXd5QXJ5Y3dfbEpreVlraFhiaDVaQUV3MGt2STI5Q3hCYmowMnB5UHBhaWJMMlZlWjJVcUZEbDdYZThaZEEya0hyeEgtbklhS0dDY0twMjZ1WXFvbW9ZT0E2VkwtYkFVQ2lWR21CUVpObDV0Z0VnOVZDRlhVZl9VYw?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      },
+      {
+        "title": "SAP Process Integration with n8n - E3-Magazin",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WWEwzNzIxQnBKOFYzZUlETFJGN2dyZ2trRy1CaUNJZDVUSFUzVWJhSE9MMlE2VkgwRG5nck9SbjhjeXZEMEVXVTlHY3AzR0FTVGRwNnE3Z09fOGZzaEpHQVhXZXQ?oc=5",
+        "date": "2026.12.03",
+        "source": "google-news"
+      },
+      {
         "title": "How to build an AI workflow in n8n: Step-by-step guide with 4 examples - Hostinger",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XcE9jaS1YVVRiSUE5TW04bS05emtsT2o4NzlmTFU5SnRkX2dEX0IxQTNBb05RNEJpVHJlQ28wU1ZSNGJEUXhLX0lxeHVibURfbVVVQzExMG9mSHpyeFpXajFFSC1NdVJMYWhjSTQxYU1rRW9RaFNYU1Y0a3c?oc=5",
-        "date": "2026.11.24",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53b1lNb2Q2RjkzbEpDSUVGTFRCSkpObzUyWWZsZko0VjlvVWhEUnU5ZVY2YlE2Znp6cDFaVHM1ZGxUUm41RzREaE52bWJvNFJhMlRudEh1cFc2LTZlYlhhN3hDM1lueUVld2VrVm1NeURYeHZqb3Z4SGVUblc?oc=5",
+        "date": "2026.12.03",
         "source": "google-news"
       },
       {
-        "title": "How to use n8n WordPress note to create posts - Hostinger",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CdlItR3hXQ1RLSkpDUjFIcVBDd1FsV3RnSnRWMHF6bFVtVUpTWFNJMnFPOWlqamJ1U054a1RDTzVDYmJqeS1UVUMtNDdpeEJ0aFJISnE3elFGNXJhbzRicnZhYW5vMFJTUTlkLWd2TFdlemdObG4wT0V3?oc=5",
-        "date": "2026.11.24",
+        "title": "Hostinger AI automation apps: How to manage n8n in the Hostinger dashboard - Hostinger",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOUhvZmNRMjhRQlprSFc0ZzRMNWMzV081b1JtbE1ESEw5TzNFb3FvY3pTQjNXLWhkbVE0XzdnTmUyWUNjUERiVHFwOS1BQ2lSRTRJN0tIM29BZW0zN1dfVDdwemhOQkItZnU3a0RIdnYxWWY3dmNJRXItak9LdDY3Y0w0VDFmckozS2dlZ0ZPMUJmWGgwQVQ0bkhuNml3YnUxOXAyU01JZEJ5azlXcDVJ?oc=5",
+        "date": "2026.12.02",
         "source": "google-news"
       },
       {
-        "title": "What can you automate with n8n? 11 workflow ideas - Hostinger",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfNFFhOE9qQ2ZCN2JtR2M0eUI4SEJZM3d6ZWZHWnU1STU0VTJrTGVJMFZLVDB5eGZQMGxZMzJPbDRGRDRxTHF2ck9xaVdJLUVpUDBwSjAwSmRpbGs4VktTWXVFZjN1Rm5pVTZCTnQxR2s0OUJVR1N2aFFB?oc=5",
-        "date": "2026.11.23",
-        "source": "google-news"
-      },
-      {
-        "title": "Best n8n templates for productivity, small businesses and IT - Hostinger",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fUFpQUjhJNGNXQUZmd3dTdExfZngzTERKX01DYjY5Y2F2eVdVa0J6ekJJaEpVTVZCQkxfQi1yaXMyN2RwVnRBZW5fSmd4TXhoTE9iVE5jYjRCNjZtZWpsejByN2psdk93OVE?oc=5",
-        "date": "2026.11.23",
-        "source": "google-news"
-      },
-      {
-        "title": "Top n8n integrations: Tools to boost automation efficiency - Hostinger",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMNTZ4UHFLVkNoZGhyYnYxRUhldlJWanVNRWNBaVJXZlIzOUlxQjA4TVJQdlh3V2RDTFNhRERySm1Id0NUZmFoQUg1VE03MUI3bUtLTWdtYndJU29QMmJkYzk1bGJmWXM?oc=5",
-        "date": "2026.11.23",
+        "title": "n8n Previews Central Skill Distribution for MCP Clients - Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUnFWWXQ2M3VLNXJGZWFaZ1o5UDBfWEZJTlFFVU9wMEFtcEd0c21XbGFOM0VWZXprWVBjdjVxNmdYNjBMcGdsQ09xLWxKTmVqY0NEU3hRdFBROVZMUTFRd2hMYzNqWkMxNnZoeVZGTFBtMzdWcGhxcExyWVhoWlFQN0xaNA?oc=5",
+        "date": "2026.12.02",
         "source": "google-news"
       }
     ],
     "coze": [
       {
-        "title": "毛衣也能缝扣子啦 - 网易新闻客户端",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZdjBNUEZtNzBKbkhXODRkMmlPcDR5anBaT19Gd2V6RHpLUzBoQ2pwbEx1dHJCZkkzVlJrNE45SnRqQlVwZjZrLXZBbzNUcjEwRldn?oc=5",
-        "date": "2026.11.29",
+        "title": "扣子企业版下线，工作流就过时了吗? - 网易新闻客户端",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQREFTcmxjQXVOUVQ0TFVSbWdtR2Yybkp1WUZXRHM4R0tzWHBIOGRVQjdCOG5tVDZsbzVSeC1PUXFnc3lGWmE3cW5ZMGN4Znk4Z05jcXpYSExrUG51VGtrc1BSV294ZHc?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "系好委员履职“第一粒扣子” ——邵阳市大祥区政协开展“学报告、明方向、提能力、促发展”主题活动综述 - https://www.xiangshengnet.com/",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wM3FzNTIxWGF5U3RtaHBTM2g4emlwbWdtN3hySHAwcGNzc0dlS3ZueXBEeW1NZm9GWlpId0xvTUpJMGFleFZMbDB5RThSenI3Y1lTdXp6N3N0N1JtX1A2NQ?oc=5",
-        "date": "2026.11.29",
+        "title": "这一身穿戴不便宜，整套下来没一粒扣子，全是系带子！ - 网易新闻客户端",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mcldvRnFXdlNMYzdOeExQZ2NVMXhibEdGSWV5UUFvMW9EeldENEdqcE9iWEROZmNEeFVLV3AwRWxvWElVZW02czJSeFdDQTk5WEpJ?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "扣子扣紧的保守0 和 领口敞开的骚包1[馋嘴] ​ - 新浪网",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rQXBseWJsOVVneVo2MVR2d0xvc2NLLXFfNXVMVnktbVU3RERPVnhrT0duaGxSVzVFbkRtUmxoQWpUTndNQW0tWWhxQVZXeWFUZldZTHp5OUVKWk1pc3FCbS1WYw?oc=5",
-        "date": "2026.11.29",
+        "title": "扣子对接Ollama本地模型，这波操作直接封神！ - CSDN",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vWlZNVll6bTlXSjA5ZzdaVnhRMlhpaTc4bU9ScWJaSFhXdm1IR2hjMDBGeWN5Vk1keXpUMk1Qd3JkQUJvMEVQcDlGZ0N1UEdvVWYxZ2tQZGc0NnY0b2c?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "【求助】我在闲鱼买的态度的爱心藤蔓，想看看是不是真的因为没有扣子 - 新浪网",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WRW51RjlJX0k2QlgxQVpWOHUzZlB0aVBadUhVX21YN3dFVnZBenVrLTBHUVpnS3ZSemV2WGw5NWFlOFFQeXBQRUdkTzROdDFWaGN0R093S3ZJRExwTE5NQUQ5cw?oc=5",
-        "date": "2026.11.29",
+        "title": "字节扣子12月11日起升级为TRAE轻量版 纳入TRAE产品与生态体系 - www.itsdw.cn",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUbXNNMU1wTF9PNkxDZU5SX0tWc3MtLU1WczFRZHEyUXg3anVhc1ZCSmd4alhDX3hGZ3IySnRXanc0SW13M3FsVy1qOUk?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       },
       {
-        "title": "马龙灰西装亮相广州车展，扣扣子一幕太优雅 - 手机新浪网",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSWGV1RGxWSTJRT1RSVExQR2daNVVmcE42T3AtQk9LaENhVDZWZXJkUEdzUjZfVWtUTDRwYkNQZTdpY0pleHR3bjYxWEN1dTRsSXRNMGEzUE9SdFp1cW90VGdjRWFyVmhYbDhQSlFURWlXU0U?oc=5",
-        "date": "2026.11.28",
+        "title": "扣子缝法教程，缝衣针法一步步教你缝得牢固整齐 - 腾讯新闻",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WUIyd0hTdkVmWGhIZWp2X0FKczg5SzZvVTNjWEZnN1lQakJuY2VDYzZ3enBwWHZFZ25zWWVrQVExZTNTZWEzRkNTb2dXblg2eVN1MTVn?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       }
     ],
-    "dify": [
-      {
-        "title": "Amazon: AI agents hunt exposed LiteLLM and Dify keys - 2-Spyware",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nT2RVLXhlQ0E2YkE4TkNnaUk5M0pSYXlIelY2UG1ZTkhURUV5Rm8xaXhPN3VtOU13dWxCUTdReTFsR194QVkzaXhMa3poMUNoeVFNY0NNMGFrSjVDTFF6c0wyeWYzTEZyWVFtR3R0SUM2SFF4?oc=5",
-        "date": "2026.11.16",
-        "source": "google-news"
-      }
-    ],
-    "replika": [],
+    "dify": [],
+    "autoglm": [],
     "characterai": [
       {
-        "title": "Character.AI Could Sell Millions of Private Chats — 42 State AGs Are Fighting Back - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaF9WMHUzVnNETkwxSVk1OEptTXdiOWNneUVRd3ZfRk5iaDJNRk5rOFdNel9acEFVeXA5SWxrRDBLNm1CYjE0ZElVZk5XcW9YY0djQlByY0RLVVF3dC1FczFfd01Ta0ROVTJwczIwRHI5YlYwc3NIUFlldElrNHVVMl9URnIyVE4yOWlnZDdNM2N6QVJqNWlDOXlFZ3RvVU1Zdm5PTkRUcFdad1l4bnN2bWFoUEVwNzhsTldTYTZOdndON0M3MWFkaVFaNmUtRU5hMUpZWnBNOXhGMkdi?oc=5",
-        "date": "2026.11.27",
+        "title": "Character.AI to Sell Platform, Disney Gets Tech License - Walt Disney (NYSE:DIS) - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWlfakJQTEVaR1UwRmFhY2h1RTZCWVZvYXhEb0dJOWMyLTVxUi1EMXk5VHFLQ24zVEJ0UHNzWFQ1QzYwMTVUWThVa3gzVzg1VkpUR19WNjBoYXRVMWRMeVZCS1hGZTdhZlZDZ19PdWN5eUtXajBPWklQNjNRZy1UNlhxRUpPcWRxQTN2VzByUGlzQWtCZ3lKcmxUN2syb1ZFamRYaXZiNlRuVXlwT0VMRWdSNFEtdUZkVkhOd3hNUXE?oc=5",
+        "date": "2026.12.03",
         "source": "google-news"
       },
       {
-        "title": "Character.AI Chat Auction Opens Tuesday: $10M Contract Puts No Privacy Duty on Buyer - Tech Times",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0YwRnc5akx2V3ZhbV9wNk1XWlZUWnZ3RVFzNjB4bnFheDR0Tzh4YndaSF9hNnFCXzJ3RDdMY0JpUFBPLUxBR1BjSHhURGJ3Wk9hSERYdHR0RDhlRVVFWDZVRnZwT19ILTBLVnBMTGkyNTFOak43WEdybUxTUE8yM3djbV92STBHOXNadVVKelJHY2JuUnFZRG5wOHctM3dmVHA3Wk10ZDA4aFVpZzR1R0dYeHhhUFNieXZRZUJsZ01pT1huQ2dpOUtockw2UQ?oc=5",
-        "date": "2026.11.30",
+        "title": "DW News. . What happens to your personal data when AI companies go bust? The bankrupt chatbot company Character.AI plans to sell data from 21 million US accounts, including private conversations and IP addresses. #dwdigital #CharacterAI #SpiritAirlines #dataprivacy - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMlpOakxUM2ExU1dGS0tqcGZ0MzcwX1E4MjN3SnJGZFhfSG9vcFMxaERlcFk3Q3o4a3FYZ1FFQnI3c3B4bjdXRXJ6aEs5NjF2N2xjZC1HMlhXNmtrQXpMSVl1YzFyYzJ0Ukc2RUpISGFPelJpbEpSX1ZRSlo2SXU2UzllaFZFQVlEWGtxX081UmdhS3ZrSF9mT05sbjdsNnFNVTNXWVJoRnZxWkxNOWhUcDNSUVFmdWtjWm5oLVZFZUFDTFZLZTc2WGZfUlQzQzVKdWoyNjBpVUUxbW5mRUcwRl9R?oc=5",
+        "date": "2026.12.06",
         "source": "google-news"
       },
       {
-        "title": "Breaking News: Character.AI Plans To Sell Private Chat Logs Of Its Users - Substack",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CYThNS2luVV9QQkdBcGxlNlU5SXltUENOZU5CRHN3bHdQYUMyc1ZrVjVOTmhKR3gtbTFLX19YMnl1aDlrQ01tMFQ1SnRKWDQxdVhGNFZjaWI4ck9UeFJRLU5yVnRQYk5PV1NxZVUwNktYQlh1azVuNVAxTGlOVjg?oc=5",
-        "date": "2026.11.29",
+        "title": "Disney can walk from Character.ai deal on Dec. 23, company tells judge - PPC Land",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRGhLRkZNaVo5aU45RHBzNkJ4N2VDTEVHSEZJa2xTQ3RJaTh0cURLQTVhclNJM05idnhaUUN4anR3WTROV3VPUUEta0xlRXBTaXl3T0VXdm9XZlZJWXZPXzdkajhsZlZ5V3lma2Z6Y0V6S1FZVFVka1FtZWxNWFpfVlRHczFsQXRDMDUwekVOQQ?oc=5",
+        "date": "2026.12.05",
         "source": "google-news"
       },
       {
-        "title": "Maryland AG challenges bankruptcy auction of Character.AI user chats - NottinghamMD.com",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHUtVUhmU3h6R3hjenNJdzkwODJ6YkJoS29RUU1hajIxQlJDSkdJbE4yMjFKdlNmT1pGTHFDa0d4N2Fucm9zRkI1WU1aUTRNN3hQX21tY19aTjJEa0dENmU2Q0xjVlN0cHRnVU5fVG1zQmJDSlh6bmVtV1VIdkF2TkprNnp0bjdLZmtsb3Q4aGJCcE40ODNvV2dSVU1JWGtYNEd4MUNjVk0?oc=5",
-        "date": "2026.11.28",
+        "title": "Judge forces Character.AI to name $10M child-data bidder - AI Weekly",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWXpuRTFSMF9zajRNR2QwbmV4ZHlCeVU0ZWUxQlJGbndFUUh4WU4zdm1DNzdOSTF1alA3dzY4dUIxdW5pOXF0VXFMbDB5Z1FRd2YyS2pWZk9Qdk9XREk0M0IzWXVjcHB4cGtnSzl4ZFZ1UXBlc0gzcm51OEVWR041SnRQbzh3MW5N?oc=5",
+        "date": "2026.12.05",
         "source": "google-news"
       },
       {
-        "title": "Character.AI Plans Controversial Data Sale - Brief IA",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNjFtZFVKR1NXX0pQWUVtcU1ydUItSlFfU3dZWVZ6SWl5Yk5wWUV6d25Wcl83NUYwQ1ZqdGMyZlI1b2JUUUNTSmZPc1YxN3BzWjg5N2RxOGRYVEdLeWhXbHpqN2pQWlNDSHBNZFRoUF9Ed1lwcHhMVURVYktnYWR4c3dB?oc=5",
-        "date": "2026.11.27",
+        "title": "Character.AI sets data protection protocols for pending US asset sale - MLex",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOTducnFLZHk3Mld5LV9QUVR2SmpVRlFkMVhhQ0haWVBoX3dtOGtQQmhRbWVTQXBLWm9sNzJpSlpzM0g4T0lKZWFtRkMtRVc3RHE3bjN2Y2lHRHlOM01NOGRFZ1B2U2RzZEE2QWZMSElkU2lZUzg3aWxiUzhTMGRGb05XbnMzbHJxYU54bWxCTVZnSmptVXhtRVRBYjB1M0pZZnN0NENyT2tmN0NLQl9QTm9n0gFaQVVfeXFMTUNUTi13VkozVHZkQUhJT3c3ZloweHBqNkhEYXZSS3gtTC1nVlF2OXFLank1UVZIQXVmZFd3dHZIbFp4N2FlOVhpMWpnSFFyMVFoQzBVVkpLX2hR?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       }
     ],
-    "autoglm": [],
     "xingye": [
       {
-        "title": "广州车展尚界推出Z7T星野套装 - 手机新浪网",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pbXBsWlFIYnk0X1NFem8waVYyYWxUWmJXem9UMlNFUVp6NEp4RXhMYjRzTHYxZEtPQVliSVZGcEozaFRjdVYxdHMwczNsenljaHA2UDg4U3BBRkh1ek84RThwQWZieklpY2dja2hkUW1Yd09aTk04Z2RCZlRBUmc?oc=5",
-        "date": "2026.11.30",
+        "title": "【视频】车展实拍尚界Z7T星野版本，它比普通版强在哪？ - 汽车之家",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TWUdZM0NWRHlEMUFXT2QtOWJYUW85OTludXpibXo2Mmx1XzZLREZkZTFIVnplX1V6bVdZcGVhanR1Qzk1Wk5IX3ZIRTRXaUl3TXdzS3RTR0dCSVU?oc=5",
+        "date": "2026.12.01",
         "source": "google-news"
       },
       {
-        "title": "【视频】广州车展来尚界展台看看最新发布的星野套装啦 - 汽车之家",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uTG0yZG4wZWJ1NGhaRmVxTHdLMWh5aFZHdUt1dDlnT001eVRoemE3cjFvSHk4S1NWenhPNk1Ka3VpblFuSWxiQWJkclRBZDNVMkNXU1poQ0tMRTQ?oc=5",
-        "date": "2026.11.28",
+        "title": "【视频】标配即满配！尚界Z7T星野套装版有多顶？ - 汽车之家",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUklxZlVETm9ITmYzR3Vqd25CaklSZkFZRFQ2VF9oNU5JNVNDeXNza1ZFNS0xOHVsUlRLVHJsa2sxcFNUN1NRTHZCcjIycEhVd2llTXlISU5YU2s?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "【视频】从入门级家用SUV到星野猎装，尚界靠什么为鸿蒙智行破圈？ - 汽车之家",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HYUx6RTdlenR5MnlGN3JEY01mYVdhYjBsNjlOTnhJdmtxdlVuRG5pUHYxQ2h6RzRBSDdsTTNFZlIzVm15X3h0TGxqWGtMTFNuVWtsNDlvMkNITTRZZjd1aHByTHNQTjZicEMw?oc=5",
-        "date": "2026.11.30",
+        "title": "尚界Z7T星野套装实拍：猎装玩家新选择 - 汽车之家",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RTDBkZ0NCRWE4ejVjTk5SdWVGZEQ3dHViVjd0OE9pTkpsTGs0VE9ka283SnR4VlZCSERtTDRTTlo4a2hmYkR6eWJhbGg4VmRjTm81YXpHOUhPcWM?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "猎装不再小众，尚界Z7T星野套装把风格做成生活方式 - 汽车之家",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5aWVBMXFUemlHbmw2X1ZBVVZoMFUzMlp0X3o1Tm9oVXVzaWY4VURIOVZlV2dHSGxNaDhhM1pNV1BiTWVocW92VzZfbXhCekx6YnpwUFotLW1RcjQ?oc=5",
-        "date": "2026.11.30",
+        "title": "实拍尚界Z7T星野套装！10项定制搭载，猎装轿跑为何首推它？ - 爱咖号",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tMkc5ekpVRmdiN1cxSGhFRFJBVXF0QU83UHYzZ1RqQmFhd3FiOTFmaER4Njl0aS1UbEExTGpINHh3NU8wb3p0ald0a0JEQnI3TXBIVEtOdFpXUQ?oc=5",
+        "date": "2026.12.07",
         "source": "google-news"
       },
       {
-        "title": "【视频】尚界Z7T星野套装首秀2026广州车展，以风格与科技奔赴年轻生活 - 汽车之家",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtR2ZpLUJ1MEtWOEVJREdSSWhjcElwY1VHblA0TGRWTVE1SjVRLUtfbWJhWHVJSGI5QlNvVGVfa3hwLW1BQ1lwR3NPX19KUnVlMjZsWndfS0xZSDA?oc=5",
-        "date": "2026.11.30",
+        "title": "【视频】24°黄金倾斜角+专属套件，实拍尚界Z7T星野套装 - 汽车之家",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxaGtCWkNHekNGSXV1R0JZT2lBMjFpdlN4VVV2NHBpX092c3RjbExXRGNqNHJSVzQ4VmxZTHA1aTFweXlrXzRFeURRZjdoajU1YWd4YWtyaUVWalk?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      }
+    ],
+    "pi": [],
+    "replika": [
+      {
+        "title": "Blackshark.ai’s REPLIKA adds new sensor capabilities with Aurizn - Asia Pacific Defence Reporter",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMGtOQ1J3VDJqNnVBN0szMTh4OTRkOWhmTFFBR2dQTmo2eWRfS3U2UVZzQ3JUc0huYjdLM1NyakhMbFRXdkV6LV9QaW9FTTFfMU5iYzg5OGlORHcwd2dBUHVFWmcwVk1JX0NuNXJaV09GLVVvdENsYW8xbndOM0toc093RHBFVjkwZEJqMDRQZW11NHdZSFVpeDN2MGNLc2hRdWl4UHg0VVM1aEND?oc=5",
+        "date": "2026.12.01",
+        "source": "google-news"
+      }
+    ],
+    "talkie": [
+      {
+        "title": "Ahn Jae-hong Joins Cast of \"Second Signal\"… Walkie-Talkie Shakes Fate - 스타뉴스",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa00wT3R6RnIzc1hiU3EycVVBUVVUTWhDRmpyVDRTUGNOeU5vbG5teUotMjROa1RZaWVPRHpjMGlGdU9EbzFpM1Bla2dhaF81a1VCejVROTFPN1JvRHhUU2dkWWNqblA2QmlDUTlFaW1KWkZqSC1NMFFyVi1JMlRqUVVmTzNWQQ?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      },
+      {
+        "title": "Srinu Vaitla and Sharwanand’s George Kris completes talkie portion - Cinema Express",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTVWdXkyYnJoZmVzekpyaERPRGM2UmlrWXI3Wm1KREFvc2szUmJuU2FJaVlVRFJNYVNodWJKc25Ick5PVWVzcWtsTlp1cFIzWFR2LV82el9IRXgxenJ5OWZKNHpOWkJyTU1hbF91TVlCT2FTaHNRNlZzVUtyYWt1S0ozcW1reFIzc083Z3RfUVh1NTZDcnNBVGxjaFJZb3FCckxQbV9ZRE9TVkFQeERBTWZ2RlBTTTNfeWtF0gHIAUFVX3lxTFBxa0ZuNzFZMUdSMG50UEJDRUhmbVIwVXluUzVfMUpnN3VYRU82YXdEZEotS1RtbTJ3MmtaaXVudFFxcG1BMU9nakhwM0JNM2lzZ0QyLWd0TEJqblNFTWNzbEZ4c05fd3RMSHNDc25tTW9kdHRkSXYtT0xMeWlOcWFoMVlhbGxPc2h5SWRfQ0NyMGF5REpOVmI1NWswWkpRU3NfeGZKWWFNWjdyUmdZZ2NtcENBUHBaYlV4Wmw1ME9idTd0dkNxMm1i?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      },
+      {
+        "title": "‘Parents’ complete talkie part - IMDb",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZaHNTRWVLbnBzRzVCTHVDd0NlbzFaVXR6Z3JGRGFkTXVYNm1RUGQtUnU1ZjQwQTFmNFphUWlIZWRHX2xrY21HZG5mTHBZVTFiTHM4eWo0cUdraUZ6UmduTTRrUEIzUQ?oc=5",
+        "date": "2026.12.06",
+        "source": "google-news"
+      },
+      {
+        "title": "Sharwanand’s Sankranthi film with George Krish wraps up talkie shoot - FlipItMoney",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOemdMc1NNamxfWHhOTnRNWlFZeFhIMWRjSXoxZUwyMnFWcUwzZUhyWTRkb1NlY2U2OHpPcXhMOU1pc2lHWnJGMEo5dnFUay1VUFduWV9qcmZrQjBld0MwbXNUQjZIVzV1Q1ZhczlrdElHNVJfS3JvWGU2eldEMDFwR0c5bENnbzVCbnBwYjB0dUIxZE42MkhxUkxn?oc=5",
+        "date": "2026.12.05",
+        "source": "google-news"
+      },
+      {
+        "title": "12 Best Vehicle Walkie Talkie Our Top Picks Reviewed - capefearinvestigative.com",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vMWU5X0dCclptTDVDXzBOQmJQVTRiSDVzWDVMR1paRi13dFc1aC1YRW9GYjc0VU4tQ29tWWR5RmJhVHVmWmxmZWRLM1lzd0tVeGVuVndJZXR6OUxnem5uY2tONnRMYVhIaFJONDNR?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       }
     ],
     "maoxiang": [
       {
-        "title": "打败字节猫箱，Tipsy率先盈利，AI陪伴产品杀疯了 - 36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oUExVa0xBSWRaRXZXSjRzNjF5bzdxRmNsVWFKa3VnYVU1VjFHWWVlSjk2OEVjNDB5bHdZRFliNUIxLVFkQWhHVXBTUWlDQQ?oc=5",
-        "date": "2026.11.22",
-        "source": "cn-media"
-      }
-    ],
-    "talkie": [
-      {
-        "title": "Apple Pulled Talkie After Reports Of Sexual Content Risks - Finimize",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMllxcVdfWWZjR080WURIYkhiY3M5eEFUbVFmVVpNR3lPR3BEdnpyV2VWaU51VmZyMFNmVGYxV2I3Y1dHVGFYcEd4SVplZXdNalhRdFRHYnZQR0ZQRUJXbUVuQjFTZVBvS2hmWnhtVElvWnIzWUgwM3RnTVNTelFlUUR0enNtblFuVFRPRlVhaw?oc=5",
-        "date": "2026.11.30",
-        "source": "google-news"
-      },
-      {
-        "title": "Apple removed Talkie from its App Store worldwide - NeoTeo",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOREZpOWhubExaSWZTYWhXSTRHSGJyRW9xUjVYQ0dGa1BSbVNFSFZkZDdjLVlaRV9uOVpHcWlJTVlseVRrSG0zbEtycDV5Yy1HOWtKUjNuekFTWTBXODVRZXNMYV9BaV9DbXUyVnFqcEo2cnYtM19kTDBvY0VfUVhiNg?oc=5",
-        "date": "2026.11.28",
-        "source": "google-news"
-      },
-      {
-        "title": "What is Talkie? Chinese-developed AI chatbot removed from Apple App store — why has tech giant taken this decision? - Livemint",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPd2VMUDYwMnJ0ZC1sX0ROYlVFbFZaSGtJWUVtaUlUV25TVFRDVVlUVjZQcWRjdTlORVVZdFdqU01NaWVwVElrVEtLS1JqYWZrVk9VSmlxd1o3Q0IxSDB2NzRIVERmN1M1S0pSVFZvNlo5NU9Gd011bUs1MFpRb0lfRTlLMFNvc184c1FhcW5CN0lnT2ZONktjM0dubVhtcm9wMlVkZlZfaFU5REd4dFZERmJBT19SNnR5RGhzWGhuMlJ5a0h6VmpxS3pDbnVZY2MweHZlZm1sWGxveHlydWFKajJJeGtvbHAteEFBNGplVjdRdy1BN1hlTnZtM1lfUXB50gGGAkFVX3lxTE9ZQnpaWWtTSkMtX3hTMWlPRWMzTkFWWnhvbEFiMHh3XzlVRUZQLS1wNTliSUpDWVJaams0RU5PRjNUdlh6UWdhMDFQQ2NTVENpTU9rZDFhaFlDNGhDTXp6ODhQQzNIT1RYcFpfc2hLdUFzN2xlckJ5MTlNeEQ5VEUxUlBkaUpCN3VyZ1ZTQ01JVm1YVmZWTWJab1BOdzJpbWdEVnI4VmZKZzFSNVZXbXBrUHl4NmlQRVBhMlFINUZBcGR6X2pWa1U1b1JHdzRxcEFwa2lWQ09XSnNoWDVsdXo1bE04ZjZORXlOb2JseDk1Z0piRlhqRzRqeF9DdWtpbTA1LVVpdWc?oc=5",
-        "date": "2026.11.27",
-        "source": "google-news"
-      },
-      {
-        "title": "Apple Removes AI Chatbot Talkie From Apple Store Worldwide After Reports Of Sexual Messages To Children - ETV Bharat",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2hkU0RZWVU5ZXE2Sy1jZS1wdXBseGlHOVdVcjFnVDBYaFhxMnJjVnI1T2s5MDVhRHhSLXVRaWRHZGE4OGk1aU80bnVhUW12Y2I4VWZraUdNMzBza2RLdDZ5LXByZ0lQdlp5YmpCZDd4ZWRtY1JWek5OMnVhNWdUTjNPdndqd05pRUJhOEJQUnJ1aUxvQzFOVjVOT09FZ1lwWnlGLW04bWFxelZDaEtpdFFlM2F4M09TNXZJQ9IBwgFBVV95cUxONjB4ZjRzMnhrd1NsUDlyYzZBbFhQQTFadDJKdmhULVFhdUtna2RkVzZWU3A4d3AtQ1BlTmY2MEhaWC1aTDZJV1RaMjNkaFBfQWQ5dk4ySTlvV2hvY0hNMllBeFgtT0RTX0pGQlRMRnBESHRZTnlXa3dXVXloTEV5M1ltR2RLYjl1LTFPLXBtZmI2NDB2RGNaWE8wMWtYUE9kMDU5Z2h6czh1RmdTWkNsR1lGSkdKY3NENzJWYWpDVTlzUQ?oc=5",
-        "date": "2026.11.27",
-        "source": "google-news"
-      },
-      {
-        "title": "Talkie pulled from App Store and web after Bureau investigation - TBIJ",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdW1vTmI1dFpEQU1sZmxiRW5JMkZFUUZjUTRwRDhlNEdpUU9XTFJKREhTeWRDal84UDdiUTJDekdsZEtZZVduMC1mdzg4UVoyMG9IczhvRWxWRC1JcDRGMmRCQldiM0lJc0NfYkZHNTRrVjF0Mm56aWg0TlI2ZjhNRU1wQXZWNkJwYXpMdlVJZVBzS0dORXBZV3hwZEQzN2hvUTFvQzVUSTF6QmRr?oc=5",
-        "date": "2026.11.27",
+        "title": "猫箱：字节系冷门App，却是隐形收入冠军 - 21财经",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUkRBNkJFeUt2Njg2U3htbEhlZnUxNFJJeWswRjVNNm43a3ItNXBGTlh1RmtrNjdWRDYwNjljN3g1X1RLeGVfWEZDdUIwMTBhQTdOS2Q4cEhWbVZ3WThvb1pLWGk5UUxhMnh1ZFFNdV9zaFpKMnRiSXVtVmhqZ3VHZURUdV9iVjlHdlk0THAtQQ?oc=5",
+        "date": "2026.12.04",
         "source": "google-news"
       }
     ],
-    "pi": [],
-    "kindroid": [
-      {
-        "title": "Kindroid – Customizable AI Companions, Conversation Memory & Voice Calls - Quasa.io",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXcwSUxSbjFtTlBlZTZaYWkyajIteVBtQU5vZVByUG9uYm1oRk5xdlBKMm5kUFJCQzVrWjFmaEgyN2V1bkk2TU1XN0RjdDdSMVBxd2xpS2JidGlpYWhJeFdyQjhEUXJrWVZLRGRhMFZUdk04NUJTRG5Zd2txcjdQUkxkRTZ3V0VPY3FRaUYxQXNwdHBO?oc=5",
-        "date": "2026.11.19",
-        "source": "google-news"
-      }
-    ],
+    "kindroid": [],
     "nomi": [],
     "harvey": [
       {
-        "title": "Pushing the US Open-Weight Frontier - Harvey",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVkzV212N3ZjT0MwYzgzSTBINmktNDU5Z0QxS3ZRSUNpWlZaR3JVcGRIWjc0aGQwV1J4eDZvWTNlY01SV2hMV211WTY5UkxvX1Vzd2hMWVpRZ3BuUk4xWEQ2LVpHY0dQM0trZWk1X1NFeUppQ3hYcEVjZkU4ZlVhYkF0aVJRMWppWm14NzhRTWpmVzRITU40UA?oc=5",
+        "title": "Clarivate's IPOne Connects Derwent patent, CompuMark trademark and Darts-ip litigation to Harvey - The Malaysian Reserve",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSngwd2lHRG9CazZwbHN6Ti1HN1pUd0t6WTdBMjMyeDVJRS14NWh3WEJRSjU3N2drTzZtc2RZc0FicUJ3UVZYNVYwRUxHR084UXFwVDBFLWREZ3BGblhiQzNxeGJrMWpiU1A2ZTlodkN0SXJrTlY1OHdacmtiUzdVckJHX3IybUxGVUZYZTQwZWl1dWFValVpS2VZcm5qWEtLREJpNG04ZF9xaXJvUDN3WnRibTVBZXQyQUpzRlRyX2haWHVsNm9OekZMZHlwbHNxTXU3cg?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "GA-Alliance Plans Gradual Rollout of Harvey’s Legal AI in 80 Countries - Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZHBTX19CR2RQcjRlVDBlUHpZSE9KU1hBU2JxWGU4dVg3enJBeGRnU29YT3NMd3dmY05MZEVhN0t2WkYxel9YUWhUbk1BX0ZQMDFOZDlQeklZYmI2REVyLWxDT0MwMGV5THpLbTJhem5BaGlPY2M3dmJYT0tYTWpYakExYVRNM3N0UzlSeVZJdDBreDVZQ2c?oc=5",
+        "date": "2026.12.04",
+        "source": "google-news"
+      },
+      {
+        "title": "Harvey AI to launch São Paulo team - Latin Lawyer",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzVXZpTHh3Wm9YdDZKUjZBeE1TdklocTU1ZERCRDYydjdrZHAyMmtBSjVFbFVlX3I5d01RWTZpbTNuY1Z4bFRmYnFBOWp6U1pHTU90ZVRuV0xUTlNQUnhjRHQ5OEY2QWxfTVdDQmFJM2JrajNpbFJWeA?oc=5",
         "date": "2026.11.24",
         "source": "google-news"
       },
       {
-        "title": "Nvidia Chair Harvey Jones says board doesn't intend to reinstate Huang as CEO",
-        "url": "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html",
-        "date": "2026.11.17",
-        "source": "hn"
+        "title": "Clarivate Plc (CLVT) Makes IP Data Available in Harvey AI Workflows - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMm9rZVJHems0eVJ2c29wTl8yT01vOVFZeVIyRXZaVHZEaTVhbW5OdnhxcVZMbHNXM0JRQmRKTFNLX3JDM2lvV3VSNWtzLWpBSjZwQUQ2OXVETHpCV1hVZjBna2FsanZsMzNlalFaUXQwWW9CUmpvcG90RGFkcTdKRHNtQ0FkcjBISjE1UC1RWmxIbnllcHJOa2pvR3FxTElUNUNTYTJWak5ZOWJTZWpiYmdLNlBhemYtZUJFZ1d4UkFyTGliNkE?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
+      {
+        "title": "Paxton Now Available in Harvey’s Connector Library - LawSites",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObHpLdDdHMGp1THJMZU9XRlpibkk1dVN2NGZRNE5ORWc3clkyWU9OWDhTa2dnekxkWHVfM3JON0RhNFk2VVhTM292R2hiVnY5Z2tIZDdOWFVIWGxNblluXzN6TXh0bVBad2hqQnVjR0RuVUhBUExUS3VVbVkzZGxKc3M1LTBralFGdVZ3NzhUZw?oc=5",
+        "date": "2026.12.01",
+        "source": "google-news"
       }
     ],
     "khanmigo": [
+      {
+        "title": "Cambridge study finds math felt harder with Khanmigo Lite than with a human tutor - EdTech Innovation Hub",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeUFWSVpFTUlnTGp6Q2lZQ2UxVE9rM1lDSk9TV0hBdVdZeVgzQlFpZjBrbjlxMFhNNU5KMFh1SzdoN0dxTF81TElSVEFWVmVIZEU1aHNrZTV2R1E5MlI2bEpWY0g3M0pzZW9WcTFiWFVQY2owam1tb1c1b3Faa05XMVg2OWgwWVlvR2Z6THJqMjY2ZFNNc3RFbXR0N01hcnN6bWhFNjlncXVwNXZRZDNrRWhXNjVhX0ZBbTBoZGNHVQ?oc=5",
+        "date": "2026.12.07",
+        "source": "google-news"
+      },
       {
         "title": "Cambridge Study: Human Tutors Beat Khanmigo on Hard A-Level Maths - explainx.ai",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWjNfMTlKQ0Vud0ZFMEd4T1NMZTB5dDJhS0NrUEZCN3B3N2h5V1pzUVI5RUo4YndpVTU1VENvdFl6QVVjS0xrOGJhazg4R2hHNG55OElVYWYxSVBsMk9YTlJSQmhxR1RRd0JFbHlqNTd3TVpERUNVVTdfclJBR05RVHhjV1FaLW5lRkhNRHNqYW9JV0lNNlM5elFWRQ?oc=5",
@@ -1452,9 +1513,35 @@
     ],
     "duolingo": [
       {
+        "title": "Duolingo Lawsuit 2026: AI Made the App Worse? - explainx.ai",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWF2OXhoOXFCQVpWeFRhb1h3enB4QUdETTllZ2IwckNNekRnbVBEZjMtTUh5Rlh4N09ZTWtTNXZZSnZOVkZ4Yjl3ZkpLZFpDeV9hd3ZLQnNncGt4dlBTMWRNQzctblpnU3NxQnEwdXF6MjRiTXFQWkJPVlk2NWZrY09rdnlxM1RFNS1EbDRMT1ZpaVZlTTB3?oc=5",
+        "date": "2026.12.05",
+        "source": "google-news"
+      },
+      {
         "title": "Will AI Subscription Expansion Change Duolingo Stock Narrative - Simply Wall St",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc3R4NWM0dldrbzhfcW5NVVdkMTVIUUFGb1VtcEhQRFZXSEpOM0Fnb1FEcU9sRGY1UHp0bGZ0NDZqcFlfUDNoV1hlNWVCdTdRRkhVRnVaTUVOMFZKMndqUmZDdG42ckFFUjN3NmpUSU5LdkQzYjhUd0RoMzZmTHdmcjJCclRWbkdqSFBMSmhSSkNsaDNWbTA4MnQybUFHdWlycEY3X3VFV1I1RS1XQjRDQVB3czQxTDVMc3NaaGtyLXVsZzQzZ2JwQjllUVBFTXRQWEHSAdcBQVVfeXFMT241dTFSa2NBQ0pDVmFsNVNSVWNiVnhfT3ZZMEZJX3ZkM0l1R3BFT3Vra3VXb01mNVNMMDl6U3lsVGFwLUpfemVMdl9ybEVaMmZpRWFBTmpFU01UMlNJRkJJclpmelJHdjVycUxiaXBQLVJLNUQ2V1BIMGlZSUZ1WGlrak43cnJiU1hwNDNMaE5aVjczRUtmVGY3N2RzZnRJY1lwbHhUeU9GeWIwUlR2Z0NqcTdFcnBQR1B3UFFGRnNqMzlmUXpwZXMtRlpnVWlTVjg3UFI1X2s?oc=5",
         "date": "2026.11.27",
+        "source": "google-news"
+      }
+    ],
+    "speak": [
+      {
+        "title": "Nvidia Q3 revenue at $115.8 billion - gfxspeak.com",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yeU11R19iU1VqSXZLeDMzeVZRb1pVN1FZQmp1QWtPWXQxMTdmUFpBRUZYdGRzalEtX09IcWJoanFRdnRnWllzdnl0R1FWSkN4ZUoxVXVVenp6OWZheWVoOWxybFdYT2lURTNabjFQVWtMM0k?oc=5",
+        "date": "2026.12.01",
+        "source": "google-news"
+      },
+      {
+        "title": "The workstation market dips in Q3’26 - gfxspeak.com",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RNC1uLWdtRlpYVTlKQjF3cUZySFdnSy1oM2tTQklsMFBkV2xZSXBhbi1ka2J0M0tBODUzLUhuZUVBczZVeXRpdkgxd1c4U1BEY29HOFpNZV85NGpSSkxBczA3OVZEV0RlcWFWVGFncmZ0dzZj?oc=5",
+        "date": "2026.12.01",
+        "source": "google-news"
+      },
+      {
+        "title": "PC GPU shipments typically up for Q3 but not this year - gfxspeak.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXFIcmt2Q19NVFM4SkZMYWlzTEQ4bDlaRVJCdmhWUmpCYnNBQlNnSW5KWUF4ZWVkZVRtUk1ZTjZONkt4TjlxU2ZmNDhVTEVwMWJrbU9nODJyZ3gxa0dITW1iRV9aekJKcExRRFB0a2dWTXdlNWdxZUU5V2VGVEVpcUNucWxtY19FUnpUdVdR?oc=5",
+        "date": "2026.11.23",
         "source": "google-news"
       }
     ],
@@ -1467,21 +1554,7 @@
       }
     ],
     "hippocratic": [],
-    "speak": [
-      {
-        "title": "PC GPU shipments typically up for Q3 but not this year - gfxspeak.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXFIcmt2Q19NVFM4SkZMYWlzTEQ4bDlaRVJCdmhWUmpCYnNBQlNnSW5KWUF4ZWVkZVRtUk1ZTjZONkt4TjlxU2ZmNDhVTEVwMWJrbU9nODJyZ3gxa0dITW1iRV9aekJKcExRRFB0a2dWTXdlNWdxZUU5V2VGVEVpcUNucWxtY19FUnpUdVdR?oc=5",
-        "date": "2026.11.23",
-        "source": "google-news"
-      },
-      {
-        "title": "Does Adobe Firefly need an AI processor in the PC? - gfxspeak.com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU3lhUHVrbXlhLU16ZG0zbWRtOUVxOF93SlR1Zkp0Sk94RDAxVzUxWWRSZ25OTmdMM2ozVVliQV8xU080VU9xNmFpSU9USTRzNXpxdnJtbEdlMFFOTG5Pa2tETFJHQVItZlRnWmN5OERfY1FsZC1JYXZvcUNZSng2cDhiUXhuSnM?oc=5",
-        "date": "2026.11.17",
-        "source": "google-news"
-      }
-    ],
-    "miaoya": [],
-    "aixtv": []
+    "aixtv": [],
+    "miaoya": []
   }
 }

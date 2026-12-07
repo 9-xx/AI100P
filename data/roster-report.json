@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "dryRun": false,
   "totals": {
     "products": 100,
     "auto": 0,
-    "suggest": 12
+    "suggest": 14
   },
   "auto": [],
   "suggest": [
@@ -23,7 +23,7 @@
         "name": "bouncemarket",
         "origin": "hn",
         "score": 24,
-        "evidence": "Hacker News Show HN 427 分",
+        "evidence": "Hacker News Show HN 433 分",
         "desiredTier": "watch"
       },
       "auto": false,
@@ -36,8 +36,8 @@
         "id": "felo",
         "name": "Felo",
         "tier": "watch",
-        "score": 1,
-        "quietWeeks": 0
+        "score": 0,
+        "quietWeeks": 1
       },
       "in": {
         "id": "quark",
@@ -66,11 +66,11 @@
       "why": "该分类没有观察档席位，不能无人值守换人"
     },
     {
-      "cat": "image",
-      "catName": "图像生成",
+      "cat": "audio",
+      "catName": "音频语音",
       "out": {
-        "id": "recraft",
-        "name": "Recraft",
+        "id": "murf",
+        "name": "Murf",
         "tier": "watch",
         "score": 0,
         "quietWeeks": 1
@@ -87,11 +87,11 @@
         "name": "网易天音",
         "tier": "watch",
         "score": 0,
-        "quietWeeks": 12
+        "quietWeeks": 13
       },
       "in": null,
       "auto": false,
-      "why": "观察档已 12 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
+      "why": "观察档已 13 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
     },
     {
       "cat": "writing",
@@ -101,11 +101,11 @@
         "name": "秘塔写作猫",
         "tier": "watch",
         "score": 0,
-        "quietWeeks": 10
+        "quietWeeks": 11
       },
       "in": null,
       "auto": false,
-      "why": "观察档已 10 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
+      "why": "观察档已 11 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
     },
     {
       "cat": "video",
@@ -115,11 +115,11 @@
         "name": "TapNow",
         "tier": "watch",
         "score": 0,
-        "quietWeeks": 4
+        "quietWeeks": 5
       },
       "in": null,
       "auto": false,
-      "why": "观察档已 4 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
+      "why": "观察档已 5 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
     },
     {
       "cat": "design",
@@ -129,11 +129,11 @@
         "name": "Looka",
         "tier": "watch",
         "score": 0,
-        "quietWeeks": 4
+        "quietWeeks": 5
       },
       "in": null,
       "auto": false,
-      "why": "观察档已 4 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
+      "why": "观察档已 5 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
     },
     {
       "cat": "design",
@@ -143,11 +143,39 @@
         "name": "Lovart",
         "tier": "watch",
         "score": 0,
-        "quietWeeks": 4
+        "quietWeeks": 5
       },
       "in": null,
       "auto": false,
-      "why": "观察档已 4 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
+      "why": "观察档已 5 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
+    },
+    {
+      "cat": "agent",
+      "catName": "AI 智能体",
+      "out": {
+        "id": "autoglm",
+        "name": "智谱 AutoGLM",
+        "tier": "watch",
+        "score": 0,
+        "quietWeeks": 13
+      },
+      "in": null,
+      "auto": false,
+      "why": "观察档已 13 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
+    },
+    {
+      "cat": "companion",
+      "catName": "AI 陪伴",
+      "out": {
+        "id": "kindroid",
+        "name": "Kindroid",
+        "tier": "watch",
+        "score": 0,
+        "quietWeeks": 1
+      },
+      "in": null,
+      "auto": false,
+      "why": "观察档已 1 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
     },
     {
       "cat": "companion",
@@ -157,11 +185,11 @@
         "name": "Nomi",
         "tier": "watch",
         "score": 0,
-        "quietWeeks": 5
+        "quietWeeks": 6
       },
       "in": null,
       "auto": false,
-      "why": "观察档已 5 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
+      "why": "观察档已 6 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
     },
     {
       "cat": "vertical",
@@ -171,11 +199,11 @@
         "name": "Hippocratic AI",
         "tier": "watch",
         "score": 0,
-        "quietWeeks": 5
+        "quietWeeks": 6
       },
       "in": null,
       "auto": false,
-      "why": "观察档已 5 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
+      "why": "观察档已 6 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
     },
     {
       "cat": "video",
@@ -185,11 +213,11 @@
         "name": "AIXTV",
         "tier": "watch",
         "score": 0,
-        "quietWeeks": 7
+        "quietWeeks": 8
       },
       "in": null,
       "auto": false,
-      "why": "观察档已 7 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
+      "why": "观察档已 8 周几乎无资讯，下周若同分类出现强信号新品将自动替换"
     }
   ],
   "rules": [
